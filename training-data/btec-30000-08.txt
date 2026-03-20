@@ -1,0 +1,99 @@
+btec-nict-pos030000: តើ/QT ការ~ធ្វើ_ដំណើរ_កម្សាន្ត/NN នេះ/DT ត្រូវ/VB ចំណាយ/VB ពេល/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030001: តើ/QT ការ~ធ្វើ_ដំណើរ_កំសាន/NN ទេសចរណ៍/NN កន្លះ/JJ ថ្ងៃ/NN មាន/VB ប្រភេទ/NN អ្វី/PRO ខ្លះ/DT ?/? 
+btec-nict-pos030002: តើ/QT ការ~ធ្វើ_ដំណើរ_កំសាន្ត/NN ទេសចរណ៍/NN មួយ/CD ណា/PRO ដែល/RPN ខ្ញុំ/PRO អាច/VB មើល/VB ជ្រលង/NN ភ្នំ/NN បាន/VCOM ?/? 
+btec-nict-pos030003: តើ/QT ការ~ធ្វើ_ដំណើរ/NN តាម/IN តាក់ស៊ី/NN ទៅ/IN ផ្ទះ_សំណាក់/NN អស់/RB តម្លៃ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030004: តើ/QT ការ~ធ្វើ_ដំណើរ/NN តាម/IN ឡាន_ក្រុង/NN ល្អ/JJ ជាង/RB តាម/IN ឡាន/NN តាម/IN ផ្លូវ/NN ឬ/IN ?/? 
+btec-nict-pos030005: តើ/QT ការ~ធ្វើ_ដំណើរ/NN ទស្សន^កិច្ច/NN គេ/PRO មាន/VB អាហារ/NN ឲ្យ/VB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos030006: តើ/QT ការ~ធ្វើ_ដំណើរ/NN ទស្សន^កិច្ច/NN ទៅ/VB ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos030007: តើ/QT ការ~ធ្វើ_ដំណើរ/NN ទេសចរណ៍/NN រួម_បញ្ចូល/VB ការ~ប្រណាំង/NN សេះ/NN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos030008: តើ/QT ការ~ធ្វើ_ដំណើរ/NN ទៅ/IN ក្រចេះ/PN ត្រូវ/VB ចំណាយ/VB ពេល/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030009: តើ/QT ការ~ធ្វើ_ដំណើរ/NN ទៅ/IN បាត់_ដំបង់/PN  អស់/VB រយៈ_ពេល/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030010: តើ/QT ការ~ធ្វើ_ដំណើរ/NN ទៅ/IN ក្រុង/NN លីវឺផូល/PN ចំណាយ/VB ពេល/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030011: តើ/QT ការ~ធ្វើ_ដំណើរ/NN ទៅ/IN ទីក្រុង/NN ដោយ/IN តាក់ស៊ី/NN ចំណាយ/VB រយៈ_ពេល/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030012: តើ/QT ការ~ធ្វើ_ដំណើរ/NN ទៅ/IN ទីក្រុង/NN ដោយ/IN តាក់ស៊ី/NN មាន/VB តម្លៃ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030013: តើ/QT ការ~ធ្វើ_ដំណើរ/NN នេះ/DT ទៅ_កាន់/VB ស្ទឹង_ត្រង់/PN ឬ/IN ?/? 
+btec-nict-pos030014: តើ/QT ការ~ធ្វើ_ដំណើរ/NN ពេញ/JJ មួយ/CD ថ្ងៃ/NN ប្រភេទ/NN ណា/PRO ដែល/RPN អ្នក/PRO មាន/VB ?/? 
+btec-nict-pos030015: តើ/QT ការ~ធ្វើ_ដំណើរ/NN មាន/VB ចំណាយ/VB ទៅ_ក្នុង/IN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos030016: តើ/QT ការ~ធ្វើ_ដំណើរ/NN មួយ/CD មាន/VB មនុស្ស/NN ប៉ុន្មាន/PRO នាក់/M ?/? 
+btec-nict-pos030017: តើ/QT ការ~ធ្វើ_ដំណើរ/NN របស់/IN អ្នក/PRO ឆ្ងាយ/JJ ប៉ុណ្ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos030018: តើ/QT ការ~ធ្វើ/NN បទ_បង្ហាញ/NN ទទួល_បាន/VB អ្វី/PRO ខ្លះ/DT ?/? 
+btec-nict-pos030019: តើ/QT ការ~ធ្វើ/NN បទ_បង្ហាញ/NN នៅ/IN ល្ងាច/NN នេះ/DT ចាប់ផ្តើម/VB ពី/IN អ្វី/PRO និង/CC ពេល_ណា/PRO ?/? 
+btec-nict-pos030020: តើ/QT ការ~នាំ_ចេញ/NN សំខាន់/JJ ជាង/RB គេ/PRO នៃ/IN ប្រទេស/NN នេះ/DT គឺ/VB អ្វី/PRO ?/? 
+btec-nict-pos030021: តើ/QT ការ~និយាយ/NN របស់/IN វិចិត្រ_ករ/NN នៅ/VB ពេល_ណា/PRO ?/? 
+btec-nict-pos030022: តើ/QT ការ/NN នេះ/DT បាន/AUX ចង/VB សម្រាប់/IN ស្ថានីយ៍/NN កណ្តាល/JJ ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030023: តើ/QT ការ/NN នេះ/DT បាន/AUX ធ្វើ/VB ពី/IN ដី_ឥដ្ឋ/NN ?/? 
+btec-nict-pos030024: តើ/QT ការ/NN នេះ/DT បាន/AUX ធ្វើ_ឡើង/VB នៃ/IN សែល/PN ?/? 
+btec-nict-pos030025: តើ/QT ការ~បង្ហាញ/NN នេះ/DT គឺ_ជា/VB អ្វី/PRO ?/? 
+btec-nict-pos030026: តើ/QT ការ~បង្ហាញ/NN ល្ងាច/NN នេះ/DT គឺ/VB អ្វី/PRO ?/? 
+btec-nict-pos030027: តើ/QT ការ~បង្ហាញ/NN សិល្បៈ/NN គួរ_ឲ្យ/VB_JJ ចាប់_អារម្មណ៍/VB_JJ នៅ/VB ឯ_ណា/PRO ?/? 
+btec-nict-pos030028: តើ/QT ការ~បង្ហាញ/NN អ្វី/PRO ពួក_គេ/PRO ធ្វើ/VB នៅ/VB ទី_នោះ/NN ?/? 
+btec-nict-pos030029: តើ/QT ការ~បង្ហាញ/NN អ្វី/PRO ពួក_គេ/PRO មាន/VB នៅ/VB ទី_នោះ/NN ?/? 
+btec-nict-pos030030: តើ/QT ការ~បង់/NN ចូល/PA ម្តង/RB ថ្លៃ/VB ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030031: តើ/QT ការ~បង់/NN ជា/IN មធ្យម/JJ ថ្លៃ/VB ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos030032: តើ/QT ការ~បង់_ប្រាក់/NN បន្ថែម/JJ សំរាប់/IN ការ~ប្រើប្រាស់/NN ម្តង/RB គឺ/VB ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030033: តើ/QT ការ~បង់_លុយ/NN កក់/VB_JJ ចាំបាច់/JJ ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030034: តើ/QT ការ~បញ្ចាំង/NN ចុង_ក្រោយ/JJ នេះ/DT បាន/AUX ចាប់ផ្តើម/VB ?/? 
+btec-nict-pos030035: តើ/QT ការ~បញ្ចាំង/NN បឺត/PN មាន/VB នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ខ្លះ/DT ?/? 
+btec-nict-pos030036: តើ/QT ការ~បញ្ចូល/NN ដែល/RPN អាច/VB ប្រើ/VB បាន/VCOM ?/? 
+btec-nict-pos030037: តើ/QT ការ~បញ្ចេញ/NN សម្លេង/NN របស់/IN ខ្ញុំ/PRO មិន/RB អី/PRO ទេ/PA មែន/RB ទេ/PA ?/? 
+btec-nict-pos030038: តើ/QT ការ~បម្រើ/NN ធំ/JJ ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos030039: តើ/QT ការ~បម្រើ/NN របស់/IN អ្នក/PRO ពង្រីក/VB ទៅ_កាន់/IN អឺរ៉ុប/PN និង/CC អាស៊ី/PN ទេ/PA ?/? 
+btec-nict-pos030040: តើ/QT ការ~បម្រើ/NN របស់/IN អ្នក/PRO មាន/VB កំណត់/VB ដល់/IN អាមេរិក/PN ខាង_ជើង/NN ទេ/PA ?/? 
+btec-nict-pos030041: តើ/QT ការ~បរិច្ឆេទ/NN គឺ/VB អ្វី/PRO ខ្លះ/DT ?/? 
+btec-nict-pos030042: តើ/QT ការ~ប៉ាន់_ស្មាន/NN ពេល_វេលា/NN ហោះ_ហើរ/VB_JJ ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos030043: តើ/QT ការ~បាត់_បង់/NN នឹង/AUX រក_ឃើញ/VB នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030044: តើ/QT ការ~បោក_គក់/NN របស់/IN ខ្ញុំ/PRO បាន/AUX ធ្វើ/VB អ្វី/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030045: នេះ/DT គឺ_ជា/VB ប័ណ្ណ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos030047: តើ/QT ការ~ប្ដូរ/NN នេះ/DT មិន/RB គិត/VB ថ្លៃ/NN ឬ/IN ?/? 
+btec-nict-pos030048: តើ/QT ការ~ប្រកាស/NN ហ្នឹង/DT គឺ/VB អ្វី/PRO ?/? 
+btec-nict-pos030049: តើ/QT ការ~ប្រកួត/NN ចាប់ផ្ដើម/VB នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos030050: តើ/QT ការ~ប្រកួត/NN ចាប់ផ្តើម/VB នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos030051: តើ/QT ការ~ប្រកួត/NN ចាប់ផ្តើម/VB ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030052: តើ/QT ការ~ប្រកួត/NN ត្រូវ_បាន/VB បង្អាក់/VB យូរ/JJ ប៉ុណ្ណា/PRO ហើយ/RB ?/? 
+btec-nict-pos030053: តើ/QT ការ~ប្រកួត/NN ថ្ងៃ/NN នេះ/DT អាច/VB ផ្អាក/VB ទេ/PA ?/? 
+btec-nict-pos030054: តើ/QT ការ~ប្រកួត/NN នេះ/DT មាន/VB ភ្លៀង/NN នៅ/IN ថ្ងៃ/NN នេះ/DT ?/? 
+btec-nict-pos030055: តើ/QT ការ~ប្រកួត_ប្រជែង/NN មួយ/CD ណា/PRO ដែល/RPN ល្អ/JJ ជាង/RB គេ/PRO បំផុត/RB ?/? 
+btec-nict-pos030056: តើ/QT ការ~ប្រកួត/NN មាន/VB ប្រជាប្រិយ/NN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos030057: តើ/QT ការ~ប្រកួត/NN មាន/VB រយៈ_ពេល/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030058: តើ/QT ការ~ប្រកួត/NN យ៉ាង_ម៉េច/JJ ទៅ_ហើយ/RB ?/? 
+btec-nict-pos030059: តើ/QT ការ~ប្រកួត/NN ហ្គុល៍/PN របស់/IN អ្នក/PRO យ៉ាង_ម៉េច/JJ ហើយ/RB ?/? 
+btec-nict-pos030060: តើ/QT ការ~ប្រកួត/NN អ្វី/PRO កំពុង/AUX លេង/VB នៅ_ឯ/IN ពហុ_កីឡា_ដ្ឋាន/NN ?/? 
+btec-nict-pos030061: តើ/QT ការ~ប្រកួត/NN អ្វី/PRO ដែល/RPN ពួក_យើង/PRO អាច/VB លេង/VB នៅ/IN ទី_នោះ/NN បាន/VCOM ?/? 
+btec-nict-pos030062: តើ/QT ការ~ប្រគំ/NN ដន្ត្រី/NN ចាប់ផ្តើម/VB ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030063: តើ/QT ការ~ប្រគំ/NN ដន្ត្រី/NN បញ្ចប់/VB នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030064: តើ/QT ការ~ប្រគំ/NN តន្ត្រី/NN ចាប់ផ្តើម/VB នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos030065: តើ/QT ការ~ប្រគំ/NN តន្ត្រី/NN នឹង/AUX ប្រារព្ធ/VB នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos030066: តើ/QT ការ~ប្រគំ/NN តន្ត្រី/NN នេះ/DT បាន/AUX បញ្ចប់/VB ពេល_ណា/PRO ?/? 
+btec-nict-pos030067: តើ/QT ការ~ប្រគំ/NN តន្ត្រី/NN មួយ/CD ណា/PRO ដែល/RPN អ្នក/PRO ចង់/VB ណែនាំ/VB ?/? 
+btec-nict-pos030068: តើ/QT ការ~ប្រគំ/NN តន្ត្រី/NN អ្វី/PRO ?/? 
+btec-nict-pos030069: តើ/QT ការ~ប្រគំ/NN អូប៉េរ៉ា/PN ចាប់ផ្តើម/VB នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030070: តើ/QT ការ~ប្រឆាំង/NN របស់/IN ប្រទេស/NN ជប៉ុន/PN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030071: តើ/QT ការ~ប្រជុំ/NN នេះ/DT នឹង/AUX ចប់/VB នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos030072: តើ/QT ការ~ប្រជុំ/NN នេះ/DT នឹង/AUX បញ្ចប់/VB នៅ/IN ពេល_ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos030073: តើ/QT ផាក_ពិន័យ/VB ទេ/PA ប្រសិន_បើ/CC ចាក_ចេញ/VB ហួស/RB ពេល/NN កំណត់/VB_JJ ?/? 
+btec-nict-pos030074: តើ/QT ការ~ផ្ញើរ/NN កាត/NN ប្រៃសណីយ៍/NN ទៅ/IN ជប៉ុន/PN ដោយ/IN យន្ត_ហោះ/NN ថ្លៃ/VB ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030075: តើ/QT ការ~ផ្ញើរ/NN តាម/IN ប៉ុស្តិ៍/NN នេះ/DT ថ្លៃ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030076: តើ/QT ការ~ផ្ញើរ/NN នេះ/DT អស់/RB ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos030077: តើ/QT ការ~ផ្ញើ/NN សំបុត្រ/NN ដែល/RPN មាន/VB ចុះ_បញ្ជី/VB ទៅ/IN ប្រទេស/NN បារាំង/PN អស់/VB ថ្លៃ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030078: តើ/QT ការ~ផ្ញើ/NN សំបុត្រ/NN នេះ/DT តាម/IN ផ្លូវ/NN អាកាស/NN ត្រូវ/VB ចំណាយ/VB អស់/RB ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030079: តើ/QT ការ~ផ្ញើ/NN សំបុត្រ/NN ប្រៃសណីយ៍/NN ទៅ/IN ប្រទេស/NN ជប៉ុន/PN អស់/RB ថ្លៃ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030080: តើ/QT ការ~ផ្លាស់_ប្ដូរ/NN បរទេស/NN បាន/VB ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030081: តើ/QT ការ~ពន្យា/NN លិខិត/NN ឆ្លង/JJ ដែន/NN ត្រូវ/VB ចំណាយ/VB ពេល/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030082: តើ/QT ការ~ពិការ/NN របស់/IN អ្នក/PRO ជា/VB អ្វី/PRO ?/? 
+btec-nict-pos030083: តើ/QT ការ~ពិនិត្យ/NN ថែទាំ/VB_JJ ប្រចាំ/JJ មាន/VB រយៈ_ពេល/NN យូរ/JJ ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030084: តើ/QT ការ~ពិនិត្យ/NN ថ្លៃ/VB ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos030085: តើ/QT ការ~ពិនិត្យ/NN វត្ដមាន/NN អ្នក~ដំណើរ/NN ធ្វើ/VB នីតិ_វិធី/NN ការ~ចាក_ចេញ/NN ហើយ/RB ឬ/IN នៅ/RB ?/? 
+btec-nict-pos030086: តើ/QT ការ~ពិន័យ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030087: តើ/QT ការ~ព្យាករណ៍/NN អាកាស_ធាតុ/NN យ៉ាង_ម៉េច/JJ ដែរ/PA ?/? 
+btec-nict-pos030088: តើ/QT ការ~ព្យាករណ៍/NN អាកាស_ធាតុ/NN សំរាប់/IN ថ្ងៃ_ស្អែក/NN គឺ/VB យ៉ាង_ដូច_ម្តេច/RB ដែរ/PA ?/? 
+btec-nict-pos030089: តើ/QT ការ~ព្យាបាល/NN បែប/NN ណា/PRO ដែល/RPN អាច/VB ជួយ/VB បាន/VCOM ?/? 
+btec-nict-pos030090: តើ/QT ការ~ព្យាបាល/NN អ្វី/PRO ?/? 
+btec-nict-pos030091: តើ/QT ការ~ភ្នាល់/NN ១/CD រ៉ូឡែត/PN មាន/VB តម្លៃ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030092: តើ/QT ការ~ភ្នាល់/NN ដែល/RPN ទាប/JJ បំផុត/RB គឺ/VB ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030093: តើ/QT ការ~ភ្នាល់/NN តិច/JJ ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos030094: តើ/QT ការ~មក_ដល់/NN ត្រូវ/VB តាម/IN កាល/IN កំណត់/VB_JJ ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030095: តើ/QT ការ~មក_ដល់/NN នៃ/IN ការ~ហោះ_ហើរ/NN នេះ/DT នឹង/AUX ត្រូវ_បាន/VB ពន្យា/VB ពេល/NN យូរ/JJ ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos030096: តើ/QT ការ~ម៉ាស្សា/NN ប្រភេទ/NN អ្វី/PRO ដែល/RPN អ្នក/PRO ចង់/VB ធ្វើ/VB ?/? 
+btec-nict-pos030097: តើ/QT ការ~ម៉ាស្សា/NN មុខ/NN ជាមួយ/IN ម៉ាស/NN សារាយ/NN សមុទ្រ/NN មាន/VB តម្លៃ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030098: តើ/QT ម៉ោង/NN ការ~សំដែង/NN បន្ទាប់/JJ គឺ/VB ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030099: តើ/QT ការ~រង់ចាំ/NN ដូច_ម្ដេច/RB ទៅ/PA ?/? 

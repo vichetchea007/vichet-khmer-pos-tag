@@ -1,0 +1,99 @@
+btec-nict-pos030700: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB មើល/VB អ្វី/PRO នៅ/IN ប្រទេស/NN អាហ្វ្រិក/PN ?/? 
+btec-nict-pos030701: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB យក/VB ថ្នាំ/NN មក/VB ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos030702: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB យក/VB ថ្នាំ/NN មួយ/CD ថ្ងៃ/NN ?/? 
+btec-nict-pos030703: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB យក/VB ម៉ាស/NN បិទ/VB_JJ ភ្នែក/NN ទៅ/IN ទេ/PA ?/? 
+btec-nict-pos030704: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB យក/VB អាវ/NN ក្រៅ/JJ មក/IN ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos030705: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB យក/VB អាវ/NN ទំហំ/NN ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos030706: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB យក/VB អ្វី/PRO មក/IN ទៅ/PA ?/? 
+btec-nict-pos030707: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB រង់ចាំ/VB នៅ_ឯ/IN កន្លែង/NN រង់ចាំ/VB_JJ នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO នៅ/IN ព្រឹក/NN ស្អែក/NN ?/? 
+btec-nict-pos030708: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB លាង/VB ចាន/NN ឬ_ក៏/IN ធ្វើ/VB អី/PRO ផ្សេង/JJ ?/? 
+btec-nict-pos030709: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB លាង_សំអាត/VB កាមេរ៉ា/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030710: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB លេប/VB ថ្នាំ/NN ក្នុង/IN កម្រិត/NN ណា/PRO ?/? 
+btec-nict-pos030711: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB លេប/VB ថ្នាំ/NN ប៉ុន្មាន/PRO ដង/NN ក្នុង/IN មួយ/CD ថ្ងៃ/NN ?/? 
+btec-nict-pos030712: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB លេប/VB វា/PRO បន្ទាប់_ពី/IN អាហារ/NN ?/? 
+btec-nict-pos030713: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB លេប/VB វា/PRO មុន/IN ឬ/IN ក្រោយ/IN អាហារ/NN ?/? 
+btec-nict-pos030714: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB សរសេរ/VB ឈ្មោះ/NN របស់/IN ខ្ញុំ/PRO នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030715: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB សាក/VB អ្វី/PRO ?/? 
+btec-nict-pos030716: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB សួរ/VB នៅ/IN ណា/PRO ពាក់ព័ន្ធ/VB_JJ នឹង/IN ការ~ជិះ/NN អូប័រ/NN ?/? 
+btec-nict-pos030717: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB សួរ/VB អ្នក~ណា/PRO ?/? 
+btec-nict-pos030718: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ស្នាក់/VB នៅ/IN ទី_នេះ/NN ?/? 
+btec-nict-pos030719: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ស្នាក់/VB នៅ/IN មន្ទីរ_ពេទ្យ/NN ភ្លាម/RB ៗ/DBL មែន/RB ទេ/PA ?/? 
+btec-nict-pos030720: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ស្នាក់/VB នៅ_លើ/IN គ្រែ/NN ទេ/PA ថ្ងៃ/NN នេះ/DT ?/? 
+btec-nict-pos030721: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ស្នើ_សុំ/VB យក/VB ទិដ្ឋាការ/NN នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos030722: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ស្លៀក_ពាក់/VB បែប/NN ណា/PRO ?/? 
+btec-nict-pos030723: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ហៅ/VB ទៅ_កាន់/IN សហ_ការី/NN ជា_មុន/RB សិន/PA ឬ/IN ?/?
+btec-nict-pos030724: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ហៅ/VB ពេទ្យ/NN ទេ/PA ?/? 
+btec-nict-pos030725: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ហៅ/VB មក_វិញ/RB ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030726: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ឡើង_ជិះ/VB រថ_ភ្លើង/NN នៅ/IN ស្ថានីយ៍/NN មួយ/CD ណា/PRO ដើម្បី/IN ទៅ_កាន់/VB អគារ/NN រដ្ឋ/NN កប់/JJ ពពក/NN ?/? 
+btec-nict-pos030727: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ឡើង_ជិះ/VB ឡាន/NN ក្នុង/IN មួយ/CD ណា/PRO ?/? 
+btec-nict-pos030728: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ឱ្យ/IN គាត់/PRO ថ្នាំ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030729: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ឱ្យ/IN ដំណឹង/NN ទៅ/IN នរណា/PRO ប្រសិន_បើ/CC អ្វី/PRO មួយ/CD នៅ/IN ខាង_ក្នុង/NN ខូច/JJ ?/? 
+btec-nict-pos030730: តើ/QT ខ្ញុំ/PRO គួរ_តែ/VB ឱ្យ/VB អ្នក/PRO នូវ/IN រឿង/NN អ្វី/PRO មួយ/CD ដែល/RPN ធ្វើ_ឱ្យ/VB អ្នក/PRO យំ/VB ?/? 
+btec-nict-pos030731: តើ/QT ខ្ញុំ/PRO គួរ/VB ត្រលប់/VB មក_វិញ/RB នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos030732: តើ/QT ខ្ញុំ/PRO គួរ/VB ត្រលប់/VB មក_វិញ/RB ពេល_ណា/PRO ?/? 
+btec-nict-pos030733: តើ/QT ខ្ញុំ/PRO គួរ/VB ត្រលប់/VB មក/IN ឡាន_ក្រុង/NN វិញ/RB នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos030734: តើ/QT ខ្ញុំ/PRO គួរ/VB ត្រូវ/VB ផ្ទេរ/VB នៅ/IN ទី_ណា/PRO ដើម្បី/IN ទៅ_កាន់/IN ខេត្ត/NN កំពង់_ធំ/PN ?/? 
+btec-nict-pos030735: តើ/QT ខ្ញុំ/PRO គួរ/VB ត្រួត_ពិនិត្យ/VB ប្រេង/NN ផង_ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030736: តើ/QT ខ្ញុំ/PRO គួរ/VB ថែទាំ/VB វា/PRO ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos030737: តើ/QT ខ្ញុំ/PRO គួរ/VB ថែ_រក្សា/VB វា/PRO ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos030738: តើ/QT ខ្ញុំ/PRO គួរ/VB ទម្រេត/VB ខ្លួន/NN ចុះ/IN ទេ/PA ?/? 
+btec-nict-pos030739: តើ/QT ខ្ញុំ/PRO គួរ/VB ទាក់ទង/VB អ្នក~ស្រី/PRO ម៉ារីម៉ា/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030740: តើ/QT ខ្ញុំ/PRO គួរ/VB ទិញ/VB សំបុត្រ/NN បម្រុង_ទុក/VB_JJ មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos030741: តើ/QT ខ្ញុំ/PRO គួរ/VB ទិញ/VB ឲ្យ/IN អស់/RB ចំនួន/NN ប៉ុន្មាន/PRO ដើម្បី/IN ទទួល_បាន/VB ការ~លើកលែង/NN ពន្ធ/NN ?/? 
+btec-nict-pos030742: តើ/QT ខ្ញុំ/PRO គួរ/VB ទុក/VB កាបូប/NN ខ្ញុំ/PRO នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030743: តើ/QT ខ្ញុំ/PRO គួរ/VB ទុក/VB កាបូប/NN របស់/IN ខ្ញុំ/PRO នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030744: តើ/QT ខ្ញុំ/PRO គួរ/VB ទុក/VB កាបូប/NN អ្នក/PRO ?/? 
+btec-nict-pos030745: តើ/QT ខ្ញុំ/PRO គួរ/VB ទុក/VB តែម/NN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030746: តើ/QT ខ្ញុំ/PRO គួរ/VB ទុក/VB របស់/NN នេះ/DT នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030747: តើ/QT ខ្ញុំ/PRO គួរ/VB ទុក/VB វ៉ាលី/NN របស់/IN ខ្ញុំ/PRO នៅ/IN ខាង_ក្រៅ/NN ទ្វារ/NN ទេ/PA ?/? 
+btec-nict-pos030748: តើ/QT ខ្ញុំ/PRO គួរ/VB ទុក/VB វា/PRO នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030749: តើ/QT ខ្ញុំ/PRO គួរ/VB ទុក/VB វា/PRO ឬ/IN ?/? 
+btec-nict-pos030750: តើ/QT ខ្ញុំ/PRO គួរ/VB ទុក/VB សំបុត្រ/NN មួយ/CD ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030751: តើ/QT ខ្ញុំ/PRO គួរ/VB ទុក/VB អាវ/NN ក្រៅ/JJ វែង/JJ របស់/IN ខ្ញុំ/PRO នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030752: តើ/QT ខ្ញុំ/PRO គួរ/VB ទូរសព្ទ/VB ទៅ/IN ណា/PRO ក្នុង/IN ករណី/NN មាន/VB អាសន្ន/NN ?/? 
+btec-nict-pos030753: តើ/QT ខ្ញុំ/PRO គួរ/VB ទូរស័ព្ទ/VB ទៅ/IN នរណា/PRO ?/? 
+btec-nict-pos030754: តើ/QT ខ្ញុំ/PRO គួរ/VB ទូរស័ព្ទ/VB ទៅ/IN ប៉ុស្តិ៍/NN ប៉ូលីស/NN មួយ/CD ណា/PRO អោយ/IN ត្រូវ/JJ កន្លែង/NN ?/? 
+btec-nict-pos030755: តើ/QT ខ្ញុំ/PRO គួរ/VB ទូរស័ព្ទ/VB ទៅ/IN លេខ/NN ប៉ុន្មាន/PRO ពេល/NN អាសន្ន/NN ?/? 
+btec-nict-pos030756: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB កន្លែង_ណា/PRO ?/? 
+btec-nict-pos030757: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB កន្លែង/NN មួយ/CD ណា/PRO ?/? 
+btec-nict-pos030758: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB កន្លែង/NN ហាម/RB ជក់/VB_JJ បារី/NN ទេ/PA ?/? 
+btec-nict-pos030759: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB ឈរ/VB ចាំ/VB នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030760: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB ណា/PRO ដែរ/RB ?/? 
+btec-nict-pos030761: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB តាម/IN ផ្លូវ/NN មួយ/CD ណា/PRO ទៅ_កាន់/IN ព្រលាន_យន្ត_ហោះ/NN ?/? 
+btec-nict-pos030762: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB ត្រង់/RB ឬ/IN ?/? 
+btec-nict-pos030763: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB ទទួល/VB ការ~បង្វិល/NN សង/VB_NN ប្រាក់/NN ដោយ/IN ឥត/RB គិត/VB ថ្លៃ/NN ពន្ធ/NN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030764: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB ទស្សនា/VB អ្វី/PRO នៅ/IN ទី_នេះ/NN ?/? 
+btec-nict-pos030765: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB ទី_ណា/PRO ឥឡូវ_នេះ/RB ?/? 
+btec-nict-pos030766: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB ទី_នោះ/NN ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos030767: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB ទី_នោះ/NN យ៉ាង_ម៉េច/RB ?/? 
+btec-nict-pos030768: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB បង់_ប្រាក់/VB នៅ/IN កន្លែង_ណា/PRO ?/? 
+btec-nict-pos030769: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB ផ្លូវ/NN ណា/PRO ?/? 
+btec-nict-pos030770: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB មន្ទីរ_ពេទ្យ/NN ទេ/PA ?/? 
+btec-nict-pos030771: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB យក/VB នៅ/IN ទី_ណា/PRO ?/? 
+btec-nict-pos030772: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB យក/VB វា/PRO នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030773: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB សុំ/VB ការ~អនុញ្ញាត/NN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos030774: តើ/QT ខ្ញុំ/PRO គួរ/VB ទៅ/VB ហើយ/RB មើល_ឃើញ/VB នាង/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos030775: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB ?/? 
+ខ្ញុំ/PRO រក្សា/VB និយាយ/VB ថា/IN "/SYM វ៉ានីយ៍/PN "/SYM ប៉ុន្តែ/CC ពួក_គេ/PRO មិន/RB យល់/VB ពី/IN ខ្ញុំ/PRO 
+btec-nict-pos030776: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB ការ~ណាត់/NN សំរាប់/IN ថ្ងៃ_ស្អែក/NN ពេល_រសៀល/NN ទេ/PA ?/? 
+btec-nict-pos030777: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB ដូច_ម្តេច/RB ?/? 
+btec-nict-pos030778: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB ដូច_ម្តេច/RB ប្រសិន_បើ/CC ខ្ញុំ/PRO មិន/RB អាច/VB ដាក់/VB ឈ្មោះ/NN អ្វី/PRO ដែល/RPN ខ្ញុំ/PRO ចង់_បាន/VB ?/? 
+btec-nict-pos030781: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB អ្វី/PRO បន្ទាប់/RB ?/? 
+btec-nict-pos030782: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB  អ្វី/PRO បន្ទាប់_មក/RB ?/? 
+btec-nict-pos030783: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB ម៉េច/RB ជាមួយ/IN ចាន/NN ក្រោយ_ពេល/IN ខ្ញុំ/PRO ញ៉ាំ/VB ហើយ/RB ?/? 
+btec-nict-pos030784: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB ម៉េច/RB ទៅ/PA ?/? 
+btec-nict-pos030785: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB យ៉ាង_ណា/PRO ?/? 
+btec-nict-pos030786: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB យ៉ាង_ណា/PRO ជាមួយ/IN វា/PRO ?/? 
+btec-nict-pos030787: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB យ៉ាង_ម៉េច/RB ?/? 
+btec-nict-pos030788: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB យ៉ាង_ម៉េច/RB ជាមួយ/IN កាក់/NN អង់គ្លេស/PN ដែល/RPN នៅ_សល់/VB ?/? 
+btec-nict-pos030789: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB យ៉ាង_ម៉េច/RB ជាមួយ/IN របស់/NN មាន/VB_NN តំលៃ/NN ខ្ញុំ/PRO ?/? 
+btec-nict-pos030790: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB យ៉ាង_ម៉េច/RB ទៅ/PA ?/? 
+btec-nict-pos030791: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB  អ្វី/PRO សម្រាប់/IN នីតិ_វិធី/NN ការ~ចាក_ចេញ/NN នេះ/DT ?/? 
+btec-nict-pos030792: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB អ្វី/PRO ខ្ញុំ/PRO ចង់/VB ឈប់/VB ឡាន/NN នៅ/IN កន្លែង/NN នោះ/DT ?/? 
+btec-nict-pos030793: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB អ្វី/PRO ?/? 
+btec-nict-pos030794: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB អ្វី/PRO ខ្លះ/DT លោក/PRO វេជ្ជ_បណ្ឌិត/NN ?/? 
+btec-nict-pos030795: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB អ្វី/PRO ដែរ/RB ?/? 
+btec-nict-pos030796: តើ/QT ខ្ញុំ/PRO អាច/VB ធ្វើ/VB អ្វី/PRO ដោយ/IN គ្មាន/RB អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos030797: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB អ្វី/PRO នៅ_ក្នុង/IN ករណី/NN គ្រោះថ្នាក់/NN នេះ/DT ?/? 
+btec-nict-pos030798: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB អ្វី/PRO ប្រសិន_បើ/CC ឡាន/NN បុក/VB គ្នា/PRO ?/? 
+btec-nict-pos030799: តើ/QT ខ្ញុំ/PRO គួរ/VB ធ្វើ/VB អ្វី/PRO បើសិន/CC វា/PRO ខូច/JJ ឬ/IN មាន/VB គ្រោះថ្នាក់/NN ?/? 

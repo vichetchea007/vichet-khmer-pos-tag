@@ -1,0 +1,496 @@
+﻿btec-nict-pos063586: ទៅ/VB ត្រង់/JJ តាម/IN ផ្លូវ/NN នេះ/DT ប្រហែល_ជា/IN ពីរ/CD រយ/CD ម៉ែត្រ/NN 
+btec-nict-pos063589: ទៅ/VB ត្រង់/JJ តាម/IN សាល/NN នេះ/DT ហើយ/RB បត់/VB ឆ្វេង/JJ ត្រង់/JJ កាច់_ជ្រុង/NN 
+btec-nict-pos063617: ទៅ/VB ត្រង់/JJ បន្ទាប់_មក/RB បត់/VB ឆ្វេង/JJ នៅ/IN ស្តុប/NN ទី/NN បី/CD 
+btec-nict-pos063635: ទៅ/VB ត្រង់/JJ ហួស/JJ ទៅ/VB ២/CD ប្លុក/NN 
+btec-nict-pos063637: ទៅ/VB ត្រង់/JJ ហើយ/RB បត់/VB ស្ដាំ/JJ នៅ/IN កាច់_ជ្រុង/NN ទី/NN ពីរ/CD 
+btec-nict-pos063642: ទៅ/VB ត្រង់/JJ 
+btec-nict-pos063646: ទៅ/IN ទីក្រុង/NN មាន/VB ចំណត/NN ចំនួន/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos063647: ទៅ/IN ទីក្រុង/NN សាលបឺដ/PN
+btec-nict-pos063648: ទៅ/IN ទីក្រុង/NN ឡូស/PN អ៊ែនជាឡែស/PN លេខ/NN ប្រាំ/CD មួយ/CD មួយ/CD ប្រាំ_ពីរ/CD ពីរ/CD ប្រាំ_ពីរ/CD បី/CD 
+btec-nict-pos063650: ទៅ/IN ទីក្រុង/NN អាល់កឺគ្យូ/PN ,/SYM ប្រទេស/NN ម៉ិចស៊ីកូ/PN 
+btec-nict-pos063653: ទៅ/IN ទីក្រុង/NN ឡុងដ៍/PN ត្រូវការ/VB រយៈ_ពេល/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos063657: ទៅ/VB ទី_នោះ/NN គ្រោះថ្នាក់/NN ទេ/PA ?/? 
+btec-nict-pos063659: ទៅ/VB ទី_នោះ/NN ដើម្បី/IN អង្គុយ/VB ទៅ/PA 
+btec-nict-pos063661: ទៅ/IN ទៀម/NN កាហ្វេ/NN នៅ_ជាប់/IN កន្លែង/NN ទទួល/VB_JJ ភ្ញៀវ/NN 
+btec-nict-pos063669: ទៅ/IN ប៉ារីស/PN 
+btec-nict-pos063677: ទៅ/IN ផ្លូវ/NN កែង/NN យូនៀន/PN បាទ/UH 
+btec-nict-pos063679: ទៅ/VB ផ្លូវ/NN ខាង_ឆ្វេង/NN ទើប/RB អាច/VB ទៅ_ដល់/VB ស្ថានីយ៍/NN រថ_ភ្លើង/NN 
+btec-nict-pos063687: ទៅ/IN ផ្លូវ/NN បំបែក/VB_JJ ទី/NN មួយ/CD 
+btec-nict-pos063688: ទៅ/IN ពហុ_កីឡា_ដ្ឋាន/NN ជិះ/VB អ្វី/PRO ល្អ/JJ បំផុត/RB ?/? 
+btec-nict-pos063691: ទៅ/VB ពីរ/CD ផ្លូវ/NN ហើយ/RB បត់/VB ស្តាំ/JJ 
+btec-nict-pos063692: ទៅ/VB ពីរ/CD អាគារ/NN បន្ទាប់_មក/RB ទី/NN មួយ/CD ខាង_ឆ្វេង/NN 
+btec-nict-pos063701: ទៅ/IN ភិតបឺក/PN ត្រូវ/VB ឈប់/VB ប៉ុន្មាន/PRO ដង/NN ?/? 
+btec-nict-pos063705: ទៅ/IN មជ្ឈមណ្ឌល/NN ធំ/JJ 
+btec-nict-pos063706: ទៅ/VB មជ្ឈមណ្ឌល/NN អូវហ្វត/PN សីហ្គូស/PN បន្ទាប់_មក/RB ដូរ/VB ទៅ/IN បាកើរ/PN ហើយ/RB ជា/VB ចំណត/NN ទី/NN មួយ/CD ពី/IN ទី_នេះ/NN 
+btec-nict-pos063716: ទៅ/VB មុខ/RB ត្រង់/JJ ហើយ/RB បត់/VB ស្តាំ/JJ នៅ/IN ភ្លើង/NN សញ្ញា/NN ចរាចរ/NN 
+btec-nict-pos063719: ទៅ/VB មុខ/RB ត្រង់/JJ តាម/IN ទន្លេ/NN ប្រហែល_ជា/IN កន្លះ/JJ ម៉ែល/PN 
+btec-nict-pos063720: ទៅ/VB មុខ/RB ត្រង់/JJ តាម/IN ផ្លូវ/NN នេះ/DT ហើយ/RB អ្នក/PRO នឹង/AUX ដល់/VB ហាង/NN លក់/VB_JJ ថ្នាំ/NN មួយ/CD 
+btec-nict-pos063721: ទៅ/VB មុខ/RB ត្រង់/JJ តាម/IN ផ្លូវ/NN នោះ/DT ហើយ/RB អ្នក/PRO នឹង/AUX រក/VB វា/PRO ឃើញ/VCOM  
+btec-nict-pos063723: ទៅ/VB មុខ/RB ត្រង់/JJ ហើយ/RB អាគារ/NN ពណ៌/NN ស/JJ ហ្នឹង/DT នៅ/VB មុខ/JJ គេ/PRO 
+btec-nict-pos063737: ទៅ/VB មើល/VB ឥវ៉ាន់/NN របស់/IN អ្នក/PRO នៅ_ក្នុង/IN ស្នាក់ការ/NN បណ្ដឹង/NN មើល/RB 
+btec-nict-pos063738: ទៅ/VB ម្ដង/PRO ទៀត/RB 
+btec-nict-pos063740: ទៅ/VB យ៉ាង_ម៉េច/RB 
+btec-nict-pos063745: ទៅ/VB រោង_កុន/NN ប្រចាំ/JJ រដ្ឋ/NN នៅ/IN ម៉ោង/NN ប្រាំ_មួយ/CD 
+btec-nict-pos063748: ទៅ/VB លេង/VB មិត្ត/NN ខ្ញុំ/PRO 
+btec-nict-pos063749: ទៅ/VB លេង/VB មិត្ត_ភក្តិ/NN 
+btec-nict-pos063754: ទៅ/IN សណ្ឋាគារ/NN តើ/QT ខ្ញុំ/PRO គួរ/VB ចេញ_ដំណើរ/VB នៅ/IN ចំណត/NN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos063755: ទៅ/IN សណ្ឋាគារ/NN ហ្រ្គេន/PN 
+btec-nict-pos063760: ទៅ/IN សណ្ឋាគារ/NN ផៃអើ/PN 
+btec-nict-pos063767: ទៅ/IN ស៊ីធីហាល/PN តម្លៃ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos063774: ទៅ/IN សួន/NN សត្វ/NN ?/? 
+btec-nict-pos063776: ទៅ/IN សួរ/VB នៅ/IN កន្លែង/NN តុ/NN ផ្ដល់/VB_JJ ព័ត៌មាន/NN នោះ/DT ទៅ/PA 
+btec-nict-pos063777: ទៅ/VB ស្តាំ/JJ ពេល/NN ខាង_មុខ/NN 
+btec-nict-pos063778: ទៅ/VB ស្តាំ/JJ ហើយ/RB នៅ/IN កាច់_ជ្រុង/NN ទី/NN ៣/CD 
+btec-nict-pos063779: ទៅ/VB ស្តាំ/JJ 
+btec-nict-pos063783: ទៅ/IN ស្ថានីយ៍/NN ផ្លូវ/NN សែ_សិប/CD ពីរ/CD តើ/QT ខ្ញុំ/PRO គួរ/VB ប្ដូរ/VB រថ_ភ្លើង/NN នៅ/IN កន្លែង_ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos063785: ទៅ/VB ស្ថានីយ៍/NN អោយ/IN បាន/VCOM លឿន/JJ បន្តិច/JJ 
+btec-nict-pos063793: ទៅ/IN ហៅ/VB គាត់/PRO ត្រឡប់_មក/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos063798: ទៅ/VB ឯ_ណា/PRO លោក/PRO ?/? 
+btec-nict-pos063801: ទៅ/VB អោយ/IN ឆ្ងាយ/JJ ទៅ/PA 
+btec-nict-pos063804: ទៅ/VB អោយ/IN ស្រួល/JJ 
+btec-nict-pos063807: ទៅ/VB ឲ្យ/IN ឆ្ងាយ/JJ ពី/IN ខ្ញុំ/PRO 
+btec-nict-pos063808: ទៅ/VB ឱ្យ/IN ឆ្ងាយ/JJ ពីរ/CD ឡាន/NN នោះ/DT 
+btec-nict-pos063818: ទ្រិបបើល/PN ខេស/PN គឺ_ជា/VB ប្រភេទ/NN នៃ/IN កម្មវិធី/NN មួយ/CD ស្មុគ្រស្មាញ/JJ យ៉ាង/RB ខ្ពស់/JJ ដែល/RPN អាច/VB បង្កើន/VB ល្បឿន/NN ការ~បង្ហាញ/NN ក្រាហ្វិក/NN ពណ៌/NN មាន/VB_JJ គុណ^ភាព/NN ខ្ពស់/JJ មួយ/CD 
+btec-nict-pos063836: ទ្វារ/NN នោះ/DT ខូច/JJ ហើយ/RB 
+btec-nict-pos063839: ទ្វារ/NN បន្ទប់/NN មិន/RB បាន/AUX ចាក់_សោរ/VB 
+btec-nict-pos063843: ទ្វារ/NN បន្ទប់/NN របស់/IN យើង/PRO មិន/RB អាច/VB ដោះ_សោរ/VB បាន/VCOM ទេ/PA 
+btec-nict-pos063862: ទំនិញ/NN នោះ/DT លក់/VB អស់/RB ហើយ/RB 
+btec-nict-pos063863: ទំនិញ/NN របស់/IN ពួក_យើង/PRO មិន/RB នៅ/VB ក្នុង/IN ស្តុក/NN ទេ/PA បច្ចុប្បន្ន/RB នេះ/DT 
+btec-nict-pos063866: ទំនៀម_ទម្លាប់/NN មាន/VB ភាព~ខុស_គ្នា/NN ពី/IN ប្រទេស/NN មួយ/CD ទៅ/IN ប្រទេស/NN មួយ/CD ហើយ/RB ទំនៀម_ទំលាប់/NN ជប៉ុន/PN ហាក់បី_ដូច_ជា/RB ខុស_គ្នា/JJ យ៉ាង_ច្រើន/JJ បើ/CC ប្រៀប/VB នឹង/IN ពួក/NN បស្ចឹម/NN ប្រទេស/NN 
+btec-nict-pos063868: ទំនៀម_ទំលាប់/NN ជន_ជាតិ/NN ជប៉ុន/PN គឺ/VB ដោះ/VB_JJ ស្បែក_ជើង/NN នៅ/IN ខាង_ក្រៅ/NN ផ្ទះ/NN 
+btec-nict-pos063869: ទំពាំងបាយជូរ/NN នេះ/DT មាន/VB រស_ជាតិ/NN ឆ្ងាញ់/JJ 
+btec-nict-pos063870: ទំពាំងបាយជូរ/NN នេះ/DT មាន/VB រស_ជាតិ/NN ផ្អែម/JJ 
+btec-nict-pos063875: ទំហំ/NN ១០/CD ,/SYM លោក~ស្រី/PRO 
+btec-nict-pos063880: ទំហំ/NN ខ្ញុំ/PRO គឺ/VB លេខ/NN ប្រាំ_មួយ/CD 
+btec-nict-pos063881: ទំហំ/NN គឺ/VB ត្រឹមត្រូវ/JJ តែ/RB ម្តង/RB 
+btec-nict-pos063882: ទំហំ/NN តូច/JJ ជាង/RB នេះ/DT 
+btec-nict-pos063884: ទំហំ/NN តូច/JJ 
+btec-nict-pos063886: ទំហំ/NN ធម្មតា/JJ 
+btec-nict-pos063887: ទំហំ/NN ធំ/JJ ជាង/RB នេះ/DT មួយ/CD លេខ/NN 
+btec-nict-pos063894: ទំហំ/NN នេះ/DT វា/PRO សម/JJ ហ្នឹង/DT ខ្ញុំ/PRO 
+btec-nict-pos063899: ទំហំ/NN ផ្ទៃ_ដី/NN ប្រទេស/NN ជប៉ុន/PN គឺ/VB ប្រហែល/IN មួយ/CD ភាគ/NN ម្ភៃ/CD ប្រាំ/CD នៃ/IN ផ្ទៃ/NN ដី/NN សហ_រដ្ឋ/NN អាមេរិក/PN 
+btec-nict-pos063901: ទំហំ/NN មធ្យម/JJ ពណ៌/NN ខៀវ/JJ និង/CC ខ្សែ_ក្រវ៉ាត់/NN ពណ៌/NN ស/JJ និង/CC មាន/VB ឈ្មោះ/NN បិត/VB_JJ ជាប់/VCOM 
+btec-nict-pos063905: ទំហំ/NN របស់/IN ខ្ញុំ/PRO គឺ/VB ប្រាំ_មួយ/CD កន្លះ/JJ 
+btec-nict-pos063906: ទំហំ/NN របស់/IN ខ្ញុំ/PRO គឺ/VB លេខ/NN ប្រាំ_ពីរ/CD 
+btec-nict-pos063907: ទំហំ/NN របស់/IN ខ្ញុំ/PRO គឺ/VB សាម_សិប/CD ប្រាំ_មួយ/CD 
+btec-nict-pos063908: ទំហំ/NN របស់/IN ខ្ញុំ/PRO លេខ/NN ប្រាំ_បី/CD 
+btec-nict-pos063920: ទាំង_នេះ/DT ១២៥/CD ផោន/PN ទម្ងន់/NN កំណត់/VB_JJ 
+btec-nict-pos063925: ទាំង_នេះ/DT គឺ/VB បណ័្ណ/NN សំរាប់/IN បរិភោគ/VB អាហារ/NN 
+btec-nict-pos063932: ទាំង_នោះ/DT កាដូ/NN សម្រាប់/IN មិត្ត/NN ខ្ញុំ/PRO 
+btec-nict-pos063935: ទាំង_នោះ/DT គឺ_ជា/VB ផ្លែ/NN ភីច/PN ដែល/RPN ខ្ញុំ/PRO បាន/AUX ទិញ/VB ទុក/RB ជា/IN កាដូ/NN 
+btec-nict-pos063943: ទាំង_នោះ/DT ស្រួយ/JJ ខ្លាំង/JJ ណាស់/RB 
+btec-nict-pos063945: ទាំង/DT ពីរ/CD 
+btec-nict-pos063957: ទាំងអស់/DT យើង/PRO មាន/VB គ្នា/PRO ប្រាំ_មួយ/CD នាក់/M យើង/PRO ត្រូវការ/VB អង្គុយ/VB ជាមួយ_គ្នា/RB 
+btec-nict-pos063960: ធនាគារ/NN យូអេស/PN ទៅ_ដល់/VB គ្រប់/DT ទី_កន្លែង/NN 
+btec-nict-pos063961: ធនាគារ/NN កិច្ច/NN អន្តរ_ជាតិ/NN 
+btec-nict-pos063963: ធនាគារ/NN ដែល/RPN នៅ/VB ជិត/JJ បំផុត/RB គឺ/VB នៅ_លើ/IN ផ្លូវ/NN វ៉ាស៊ីនតោន/PN អេវើនូ/PN 
+btec-nict-pos063965: ធនាគារ/NN អាមេរិក/PN នៅ/IN តូក្យូ/PN 
+btec-nict-pos063966: ធនាគារ/NN អេប៊ីស៊ី/PN នៅ/VB តំបន់/NN ខាង/NN ខាង_ឆ្វេង/NN ផ្លូវ/NN នេះ/DT 
+btec-nict-pos063968: ធម្ម_ជាតិ/NN ធ្វើ_ឱ្យ/VB ខ្ញុំ/PRO បំភ្លេច/VB បញ្ហា/NN របស់/IN ខ្ញុំ/PRO នៅ_ក្នុង/IN លោក/PRO នេះ/DT 
+btec-nict-pos063979: ធម្មតា/JJ ៗ/DBL 
+btec-nict-pos063989: ធាតុ_អាកាស/NN ថ្ងៃ/NN នេះ/DT គួរ_អោយ/VB ខ្លាច/VB 
+btec-nict-pos063990: ធាតុ_អាកាស/NN ថ្ងៃ/NN នេះ/DT គួរ_អោយ/VB ស្អប់/VB 
+btec-nict-pos063997: ធាតុ_អាកាស/NN ថ្ងៃ/NN នេះ/DT មាន/VB ពន្លឺ/NN ថ្ងៃ/NN ចែងចាំង/VB_JJ 
+btec-nict-pos064000: ធាតុ_អាកាស/NN ថ្ងៃ/NN នេះ/DT មិន/RB ល្អ/JJ សោះ_ឡើយ/PA 
+btec-nict-pos064001: ធាតុ_អាកាស/NN ថ្ងៃ/NN នេះ/DT មិន/RB ល្អ/JJ សោះ/PA 
+btec-nict-pos064003: ធាតុ_អាកាស/NN ថ្ងៃ/NN នេះ/DT មិន/RB អាច/VB ទាយ/VB ទុក/RB បាន/VCOM ឡើយ/PA 
+btec-nict-pos064005: ធាតុ_អាកាស/NN ថ្ងៃ/NN នេះ/DT ល្អ/JJ ណាស់/RB 
+btec-nict-pos064017: ធាតុ_អាកាស/NN យ៉ាង_ម៉េច/JJ ទៅ/PA ?/? 
+btec-nict-pos064023: ធានា_រ៉ាប់រង/NN របស់/IN ខ្ញុំ/PRO នឹង/AUX ចេញ_ថ្លៃ/VB ឲ្យ/IN 
+btec-nict-pos064033: ធូ/JJ បន្តិច/JJ 
+btec-nict-pos064034: ធូលី/NN ចូល/VB ភ្នែក/NN ខាង_ស្តាំ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064035: ធូលី/NN បាន/AUX លិច/VB ចុះ/RB 
+btec-nict-pos064040: ធ្ងន់/JJ ប៉ុណ្ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos064048: ធ្មេញ/NN ខ្ញុំ/PRO មួយ/CD នៅ/IN ខាង_ក្រោយ/NN ឈឺ/JJ 
+btec-nict-pos064052: ធ្មេញ/NN នេះ/DT កំពុង_តែ/AUX ចង់/VB សម្លាប់/VB ខ្ញុំ/PRO ហើយ/PA 
+btec-nict-pos064063: ធ្មេញ/NN នៅ/IN ខាង_លើ/NN នេះ/DT ឈឺ/JJ 
+btec-nict-pos064071: ធ្មេញ/NN មួយ/CD នេះ/DT កំពុង_តែ/AUX រង្គើ/VB 
+btec-nict-pos064076: ធ្មេញ/NN របស់/IN ខ្ញុំ/PRO រង្គើ/VB 
+btec-nict-pos064077: ធ្មេញ/NN ស្រោប/VB_JJ របស់/IN ខ្ញុំ/PRO មួយ/CD ជ្រុះ/VB ចេញ_មក/VB ក្រៅ/RB 
+btec-nict-pos064079: ធ្មេញ/NN ស្រោប/VB_JJ របស់/IN ខ្ញុំ/PRO ឈប់/VB ប្រើ/VB 
+btec-nict-pos064080: ធ្មេញ/NN ហ្នឹង/DT ខូច/JJ ហើយ/RB 
+btec-nict-pos064081: ធ្មេញ/NN ហ្នឹង/DT រង្គើ/VB ហើយ/RB 
+btec-nict-pos064091: ធ្វើ/VB ការ~ហៅ_ទូរស័ព្ទ/NN អន្តរ_ជាតិ/NN ដែល/RPN គិត/VB លុយ/NN ពេល/NN ដែល/RPN ភាគី/NN ម្ខាង/JJ ទៀត/RB លើក/VB ទូរស័ព្ទ/NN 
+btec-nict-pos064092: ធ្វើ/VB ក្រចក/NN ខ្ញុំ/PRO មួយ/CD 
+btec-nict-pos064098: ធ្វើ_ជា/VB ភ្ញៀវ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064100: ធ្វើ/VB ដូច_ម្ដេច/RB ដើម្បី_ឱ្យ/IN អ្នក~បើក_បរ/NN ដឹង/VB ថា/IN ខ្ញុំ/PRO ត្រូវការ/VB ចុះ/VB ?/? 
+btec-nict-pos064105: ធ្វើ_ដំណើរ/VB ទៅ/IN ត្រង់/JJ តាម/IN ផ្លូវ/NN នេះ/DT រហូត/RB អ្នក/PRO មក_ដល់/VB កន្លែង/NN ធ្វើ/VB_JJ អាហារ/NN ពណ៌/NN ខៀវ/JJ បន្ទាប់_មក/RB អ្នក/PRO បត់/NN ស្តាំ/JJ 
+btec-nict-pos064106: ធ្វើ_ដំណើរ/VB កាត់/IN ភ្លើង/NN ស្តុប/NN ចំនួន/NN បី/CD ហើយ/RB បត់/VB ស្ដាំ/JJ ត្រង់/IN ភ្លើង/NN ស្តុប/NN ទី/NN បួន/CD 
+btec-nict-pos064108: ធ្វើ_ដំណើរ/VB ដោយ/IN រថ/NN ក្រោម/IN ដី/NN 
+btec-nict-pos064110: ធ្វើ_ដំណើរ/VB តាម/IN រថ_ភ្លើង/NN ក្រោម/IN ដី/NN ខ្សែ/NN ទៅ/IN ផ្លូវ/NN ហាយវ៉េ/PN
+btec-nict-pos064112: ធ្វើ_ដំណើរ/VB ទៅ/IN ស្ពាន/NN ចរាចរណ៍/NN កំពុង_តែ/AUX កក_ស្ទះ/JJ 
+btec-nict-pos064114: ធ្វើ_ដំណើរ/VB ទៅ/IN តាម/IN តាក់ស៊ី/NN ត្រូវ/VB ចំណាយ/VB ប្រាក់/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos064116: ធ្វើ_ដំណើរ/VB ទៅ/IN ទិស/NN ខាង_ជើង/NN ហើយ/RB បត់/VB ត្រង់/IN ធនាគារ/NN ជាតិ/NN ទី/NN មួយ/CD 
+btec-nict-pos064121: ធ្វើ/VB តាម/IN វិធី/NN របស់/IN អ្នក/PRO ចុះ/PA 
+btec-nict-pos064132: ធ្វើ/VB បែប/NN ណា/PRO ទើប/RB ខ្ញុំ/PRO អាច/VB បើក_បរ/VB លើ/IN ផ្លូវ/NN ហ្វ្រី/PN បាន/VCOM ?/? 
+btec-nict-pos064135: ធ្វើ/VB ពិនិត្យ/VB 
+btec-nict-pos064138: ធ្វើ/VB ពី/IN សរសៃ/NN សូត្រ/NN អំបោះ/NN ដូច_នេះ/RB វា/PRO អាច/VB បោក/VB បាន/VCOM 
+btec-nict-pos064142: ធ្វើ/VB យឺត/RB ៗ/DBL 
+btec-nict-pos064145: ធ្វើ/VB វា/PRO ខ្លួន/PRO អ្នក/PRO ផ្ទាល់/JJ 
+btec-nict-pos064150: ធ្វើ/VB វា/PRO ទៅ/PA ធ្វើ/VB វា/PRO ទៅ/PA 
+btec-nict-pos064151: ធ្វើ/VB វា/PRO ពីរ/CD មក/PA 
+btec-nict-pos064160: ធ្វើ/VB អោយ/IN បាន/VCOM ច្រើន/JJ ជាង/RB និយាយ/VB 
+btec-nict-pos064166: ធ្វើ/VB ឱ្យ/IN ខ្ញុំ/PRO មើល_ទៅ/VB ស្តើង/JJ 
+btec-nict-pos064170: ធ្វើ_ឲ្យ/VB ជ្រុល/RB ទៅ/IN បុក/VB ខាង_មុខ/NN 
+btec-nict-pos064172: ធ្វើ_ឱ្យ/VB ពិនិត្យ/VB ហ្មត់ចត់/RB 
+btec-nict-pos064179: ធ្វើ/VB អំពី/IN ?/? 
+btec-nict-pos064180: ធ្វើ/VB អំពី/IN សូត្រ/NN សុទ្ធ/JJ ហើយ/RB សម្រាប់/IN យក/VB ទៅ/IN លក់/VB 
+btec-nict-pos064181: ធ្វើ/VB អំពី/IN សូត្រ/NN 
+btec-nict-pos064183: ធំ/JJ ខ្លាញ់/NN និង/CC អូឆេសត្រា/PN ប្រសើរ/JJ ជាង/RB 
+btec-nict-pos064184: ធំ/JJ ជាង/RB គេ/PRO នៅ_លើ/IN ពិភព_លោក/NN 
+btec-nict-pos064187: ធំ/JJ ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos064202: នរណា/PRO ក៏/RB បាន/VCOM អោយ_តែ/RB ល្អ/JJ 
+btec-nict-pos064204: នរណា/PRO ខ្លះ/DT បាន/AUX លួច/VB ឡាន/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064216: នរណា/PRO ជា/VB អ្នក/PRO ធ្វើ/VB ?/? 
+btec-nict-pos064222: នរណា/PRO ដែល/RPN នឹង/AUX និយាយ/VB ?/? 
+btec-nict-pos064223: នរណា/PRO ដែល/RPN អ្នក/PRO ចង់/VB និយាយ/VB ជាមួយ/IN ?/? 
+btec-nict-pos064232: នរណា/PRO ម្នាក់/DT ត្រូវ_បាន/VB របួស/JJ 
+btec-nict-pos064236: នរណា/PRO ម្នាក់/DT បាន/AUX ឆក់/VB វា/PRO ទៅ/RB 
+btec-nict-pos064238: នរណា/PRO ម្នាក់/DT បាន/AUX ទូរសព្ទ_ហៅ/VB ឡាន/NN សង្រ្គោះ/VB_JJ បន្ទាន់/RB 
+btec-nict-pos064244: នរណា/PRO ម្នាក់/DT បាន/AUX យក/VB កាបូប/NN របស់/IN ខ្ញុំ/PRO ទៅ/RB បាត់/RB ហើយ/RB 
+btec-nict-pos064253: នរណា/PRO ម្នាក់/DT 
+btec-nict-pos064254: នរណា/PRO ហ្នឹង/DT ?/? 
+btec-nict-pos064255: នរណា/PRO អាច/VB ទៅ/VB ហៅ/VB គាត់/PRO បាន/VCOM ?/? 
+btec-nict-pos064261: នាង/PRO កំពុង_តែ/AUX និយាយ/VB 
+btec-nict-pos064264: នាង/PRO កំពុង/AUX រំខាន/VB ខ្ញុំ/PRO 
+btec-nict-pos064276: នាង/PRO គឺ/VB ហូរ/VB ឈាម/NN ខ្លាំង/JJ 
+btec-nict-pos064283: នាង/PRO គឺ_ជា/VB តារា/NN ដ៏/RB អស្ចារ្យ/JJ មិន/RB ដែល/RB មាន/VB ?/? 
+btec-nict-pos064286: នាង/PRO គឺ/VB ប្រភេទ/NN ខ្ញុំ/PRO 
+btec-nict-pos064291: នាង/PRO គួរ_តែ/VB ត្រឡប់/VB មក_វិញ/RB នៅ/IN ពេល_ល្ងាច/NN 
+btec-nict-pos064301: នាង/PRO ចេញ/VB ទៅ/RB ក្រៅ/RB មុន/RB នេះ/DT បន្តិច/JJ 
+btec-nict-pos064302: នាង/PRO ចេញ/VB ទៅ/RB ហើយ/RB 
+btec-nict-pos064305: នាង/PRO ជា/VB កូន_កាត់/NN អាមេរិក/PN អាហ្រ្វិក/PN 
+btec-nict-pos064319: នាង/PRO ជា/VB អ្នក~ការ_ទូត/NN ម្នាក់/DT មិន/RB អីចឹង/RB ?/? 
+btec-nict-pos064320: នាង/PRO ជា/VB អ្នក~ចំរៀង/NN ភ្លេង/NN ហ្សាស/PN 
+btec-nict-pos064324: នាង/PRO ឈឺ/JJ ពោះ/NN 
+btec-nict-pos064328: នាង/PRO ដាក់/VB គ្រឿង/NN សម្ល/NN ជាមួយ/IN ខ្លឹម/NN ស/JJ 
+btec-nict-pos064331: នាង/PRO តែងតែ/RB និយាយ/VB អួត/VB 
+btec-nict-pos064332: នាង/PRO តែងតែ/RB បើក_បរ/VB 
+btec-nict-pos064336: នាង/PRO ត្រូវ_បាន/VB ត្រឡប់/VB មក_វិញ/RB កាល_ពី/IN ថ្ងៃ_ចន្ទ/PN 
+btec-nict-pos064337: នាង/PRO ត្រូវ_បាន/VB ត្រឡប់/VB មក_វិញ/RB នៅ/IN សប្ដាហ៍/NN ក្រោយ/IN នេះ/DT 
+btec-nict-pos064340: នាង/PRO ទាប/JJ ហើយ/CC មាន/VB សក់/NN ពណ៌/NN ត្នោត/JJ 
+btec-nict-pos064345: នាង/PRO ទៅ/VB ក្លឹប/NN កីឡា/NN ហាត់_ប្រាណ/VB_JJ ពីរ/CD ដង/NN ក្នុង/IN មួយ/CD សប្ដាហ៍/NN 
+btec-nict-pos064346: នាង/PRO ទៅ/VB ក្លឹប/NN នៅ/IN រៀង_រាល់/DT ថ្ងៃ_អាទិត្យ/PN 
+btec-nict-pos064355: នាង/PRO នឹង/AUX ក្លាយ_ជា/VB កូន_ក្រមុំ/NN នៅ/IN ខែ_មិថុនា/PN 
+btec-nict-pos064359: នាង/PRO នឹង/AUX ផ្លាស់_ប្ដូរ/VB បទ/NN ភ្លេង/NN របស់/IN នាង/PRO 
+btec-nict-pos064360: នាង/PRO នឹង/AUX មក_ដល់/VB ផ្ទះ/NN នៅ/IN ខ្ទង់/NN ប្រហែល/IN សាម_សិប/CD នាទី/NN 
+btec-nict-pos064361: នាង/PRO នឹង/AUX មក_ដល់/VB ផ្ទះ/NN នៅ/IN ម៉ោង/NN ប្រហែល/IN បី/CD 
+btec-nict-pos064364: នាង/PRO នៅ/VB ក្នុង/IN ផ្លូវ/NN មួយ/CD ទៀត/RB 
+btec-nict-pos064365: នាង/PRO នៅ/VB ក្នុង/IN សភាព/NN សន្លប់/VB_JJ ធំ/JJ 
+btec-nict-pos064370: នាង/PRO នៅ/VB ម៉ានីឡា/PN 
+btec-nict-pos064374: នាង/PRO បាន/AUX ច្រាន_ចោល/VB សំណើ/NN នេះ/DT 
+btec-nict-pos064392: នាង/PRO បាន/AUX ឡើង/VB ទំងន់/NN ច្រើន/JJ ណាស់/RB ឆ្នាំ/NN មុន/JJ 
+btec-nict-pos064398: នាង/PRO ពាក់/VB អាវ/NN យឺត/JJ ពណ៌/NN ផ្កា_ឈូក/JJ 
+btec-nict-pos064403: នាង/PRO ព្យាយាម/VB ឆ្លង_កាត់/VB 
+btec-nict-pos064404: នាង/PRO ភ្ចង់/VB កាំភ្លើង/NN ដាក់/IN ខ្ញុំ/PRO 
+btec-nict-pos064405: នាង/PRO ភ្ញាក់_ផ្អើល/VB ពេល/IN ឃើញ/VB គាត់/PRO ប្រើ/VB ភាសា/NN អង់គ្លេស/PN យ៉ាង/RB ស្ទាត់_ជំនាញ/JJ 
+btec-nict-pos064408: នាង/PRO មាន/VB គត៌/NN 
+btec-nict-pos064412: នាង/PRO នៅ/IN ខែ/NN ក្រោយ/IN ត្រឡប់/VB មក_វិញ/RB 
+btec-nict-pos064415: នាង/PRO មាន/VB មាឌ/NN ធាត់/JJ ដោយ/IN មាន/VB សក់/NN ពណ៌/NN ត្នោត/JJ 
+btec-nict-pos064417: នាង/PRO មាន/VB រូប_រាង/NN ស្គម/JJ ស្តើង/JJ ដោយ/IN មាន/VB សក់/NN ពណ៌/NN ត្នោត/JJ 
+btec-nict-pos064422: នាង/PRO មាន/VB សំលេង/NN ចំឡែក/JJ 
+btec-nict-pos064425: នាង/PRO មាន/VB អ្វី/PRO មួយ/CD ខុស/JJ ជាមួយ_និង/IN ពោះ/NN របស់/IN នាង/PRO 
+btec-nict-pos064426: នាង/PRO មិន/RB ចូល_ចិត្ត/VB ធ្វើ/VB ម្ហូប/NN ទេ/PA 
+btec-nict-pos064429: នាង/PRO មិន/RB ដឹង_ខ្លួន/VB នោះ/DT ទេ/PA 
+btec-nict-pos064434: នាង/PRO មិន/RB នៅ/VB ទេ/PA ឥលូវ_នេះ/RB 
+btec-nict-pos064435: នាង/PRO មិន/RB នៅ/VB ផ្ទះ/NN ទេ/PA ពេល_នេះ/RB 
+btec-nict-pos064440: នាង/PRO មិន/RB មែន/RB ជា/VB មិត្ត/NN ស្រី/NN របស់/IN ខ្ញុំ/PRO ទេ/PA 
+btec-nict-pos064443: នាង/PRO មិន/RB អី/PRO ទេ/PA តែ/RB នាង/PRO រវល់/JJ ណាស់/RB 
+btec-nict-pos064458: នាង/PRO សុខ_សប្បាយ/JJ ជា/JJ ទេ/PA 
+btec-nict-pos064459: នាង/PRO សុខ_សប្បាយ/JJ ទេ/PA 
+btec-nict-pos064466: នាង/PRO ស្អាត/JJ ជាង/RB បង/NN ស្រី/NN របស់/IN នាង/PRO 
+btec-nict-pos064470: នាង/PRO អាច/VB ចូល/VB ទៅ_កាន់/IN កិច្ច~ប្រជុំ/NN ភ្លាម/RB ទេ/PA ?/? 
+btec-nict-pos064474: នាង/PRO អាយុ/NN ហុក_សិប/CD ឆ្នាំ/NN 
+btec-nict-pos064475: នាទី/NN ដែល/RPN ខ្ញុំ/PRO ទៅ_ដល់/VB ក្រុង/NN តូក្យូ/PN ខ្ញុំ/PRO នឹង/AUX សរសេរ/VB មក/IN អ្នក/PRO អំពី/IN រឿងរ៉ាវ/NN គ្រប់/DT យ៉ាង/NN អំពី/IN ការ~ធ្វើ_ដំណើរ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064476: នា/IN ពេល/NN ចុង_ក្រោយ/JJ នេះ/DT ជន_ជាតិ/NN ជប៉ុន/PN ជា_ច្រើន/JJ បាន/AUX ចាប់ផ្តើម/VB ធ្វើ_ដំណើរ/VB ទៅ/IN ក្រៅ/IN ប្រទេស/NN សម្រាប់/IN វិស្សមកាល/NN របស់/IN ពួក_គេ/PRO 
+btec-nict-pos064479: នា/IN ពេល/NN បច្ចុប្បន្ន/RB នេះ/DT ?/? 
+btec-nict-pos064481: នាម/NN ខ្លួន/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos064482: នាម/NN ត្រកូល/NN របស់/IN ខ្ញុំ/PRO គឺ/VB សាតូ/PN អែស/PN អេ/PN ធី/PN អូ/PN 
+btec-nict-pos064483: នាយក_រដ្ឋ_មន្ត្រី/NN ត្រូវ_បាន/VB តែងតាំង/VB ដោយ/IN ព្រះ~រាជ/NN ក្រឹត្ស/NN 
+btec-nict-pos064485: នារី/NN មាន/VB អទិភាព/NN 
+btec-nict-pos064494: នាឡិកា/NN ខ្ញុំ/PRO ត្រូវ_បាន/VB គេ/PRO យក/VB ចេញ_ពី/IN បន្ទប់/NN ខ្ញុំ/PRO 
+btec-nict-pos064499: នាឡិកា_ដៃ/NN នេះ/DT ដើរ/VB លឿន/JJ ជាង/RB បី/CD នាទី/NN ក្នុង/IN មួយ/CD ថ្ងៃ/NN 
+btec-nict-pos064501: នាឡិកា_ដៃ/NN នេះ/DT ដំណើរការ/NN មិន/RB ស្រួល/JJ ទេ/PA 
+btec-nict-pos064505: នាឡិកា_ដៃ/NN របស់/IN ខ្ញុំ/PRO បាន/AUX បាត់/VB ខណះ/NN ខ្ញុំ/PRO នៅ/VB ឆ្ងាយ/JJ ពី/IN កៅអី/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064509: នាឡិកា_ដៃ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064517: នាឡិកា/NN នេះ/DT ជា/VB នាឡិកា/NN ពេញ_និយម/JJ បំផុត/RB ជាមួយ_និង/IN ស្ត្រី/NN សព្វ/DT ថ្ងៃ/NN 
+btec-nict-pos064534: នាឡិកា/NN របស់/IN ខ្ញុំ/PRO ម៉ោង/NN បី/CD សាម_សិប/CD នាទី/NN 
+btec-nict-pos064535: នាឡិកា/NN របស់/IN ខ្ញុំ/PRO យឺត/JJ 
+btec-nict-pos064536: នាឡិកា/NN របស់/IN ខ្ញុំ/PRO លឿន/JJ 
+btec-nict-pos064542: នាំ/VB ខ្ញុំ/PRO ទៅ/VB ជួប/VB គ្រូ_ពេទ្យ/NN 
+btec-nict-pos064544: នាំ/VB ខ្ញុំ/PRO ទៅ/VB ផ្លូវ/NN ឃីង/PN 
+btec-nict-pos064545: នាំ/VB ខ្ញុំ/PRO ទៅ/VB សួន_ច្បារ/NN ផ្លូវ/NN លេខ/NN ម្ភៃ/CD ប្រាំ/CD 
+btec-nict-pos064546: នាំ_គ្នា/RB ទាក់ទង/VB ទៅ/IN ក្រុមហ៊ុន/NN តាក់ស៊ី/NN 
+btec-nict-pos064554: នាំ_យក/VB ដប/NN ស្រា/NN មួយ/CD 
+btec-nict-pos064558: និង/CC ប្រើ/VB ជណ្តើរ/NN យន្ត/JJ 
+btec-nict-pos064561: និង/CC មិត្ត/NN ស្រី/NN របស់/IN គាត់/PRO មិន/RB ប្រើ/VB អ៊ីម៉ែល/NN ច្រើន/JJ ទេ/PA 
+btec-nict-pos064574: និង/CC ទម្ងន់/NN របស់/IN អ្នក/PRO 
+btec-nict-pos064579: និង/CC មាន/VB ការ~ទាស់_ទែង/NN គ្នា/PRO បើ/CC អ្នក/PRO ធ្វើ/VB បែប/NN នោះ/DT 
+btec-nict-pos064583: និង/CC លិខិត/NN ឆ្លង/JJ ដែន/NN ផង_ដែរ/RB 
+btec-nict-pos064584: និង/CC លេខ/NN បន្ទប់/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos064588: និង/CC ស្រី/NN មួយ/CD មែន/RB ?/? 
+btec-nict-pos064595: និយាយ/VB តាម/IN ច្រក/NN តូច/JJ អញ្ចឹង/RB អាច/VB ធ្វើ_ឱ្យ/VB កើត/VB បញ្ហា/NN ធ្ងន់ធ្ងរ/JJ ណាស់/RB 
+btec-nict-pos064597: និយាយ/VB ជា_ទូទៅ/RB បាទ/UH 
+btec-nict-pos064605: និយាយ/VB ថា/IN "/SYM ពេល_ណា/PRO "/SYM ?/? 
+btec-nict-pos064606: និយាយ/VB ថា/IN លោក/PRO អាត្រែន/PN អ្នក/PRO មិន/RB គិត/VB ថា/IN អាវ/NN នៅ/IN ទី_នេះ/NN ត្រូវ_បាន/VB ប៉ោង/JJ ពេក/RB អ្នក/PRO ដឹង/VB ទេ/PA ?/? 
+btec-nict-pos064607: និយាយ/VB ថា/IN "/SYM ឈប់/VB "/SYM 
+btec-nict-pos064609: និយាយ/VB ថា/IN ឈីស/NN 
+btec-nict-pos064610: និយាយ/VB ថា/IN នេះ/DT ជា/VB សញ្ញា/NN សម្ងាត់/JJ តូច/JJ មួយ/CD នៃ/IN ការ~អរគុណ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064620: និយាយ/VB ពី/IN អ្នក~បក_ប្រែ/NN ខ្ញុំ/PRO ទុក/VB វា/PRO អោយ/IN អ្នក/PRO 
+btec-nict-pos064621: និយាយ/VB ពី/IN អ្វី/PRO ?/? 
+btec-nict-pos064633: និយាយ/VB អញ្ចឹង/RB ខ្ញុំ/PRO គឺ/VB 
+btec-nict-pos064638: និយាយ/VB អញ្ចឹង/RB តើ/QT អ្នក/PRO ស្គាល់/VB កន្លែង/NN ល្អ/JJ សំរាប់/IN ញ៉ាំ/VB នៅ_ជិត/IN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos064647: និយាយ/VB ឲ្យ/IN យឺត/JJ បន្តិច/JJ 
+btec-nict-pos064651: និយាយ/VB អំពី/IN ផ្ទះ/NN លោក/PRO ចេក/PN ទើប_នឹង/RB ទិញ/VB មួយ/CD ថ្មី/JJ ៗ/DBL 
+btec-nict-pos064654: និស្សិត/NN ភាគ/NN ច្រើន/JJ នៅ/IN សកល_វិទ្យាល័យ/NN របស់/IN ខ្ញុំ/PRO មាន/VB កុំព្យូទ័រ/NN ដែល/RPN ងាយ_ស្រួល/JJ យក/VB តាម/IN ខ្លួន/NN និង/CC ទូរស័ព្ទ_ដៃ/NN ផ្ទាល់_ខ្លួន/JJ 
+btec-nict-pos064658: នីត/PN 
+btec-nict-pos064660: នឹង/CC ៩/CD ដុល្លារ/PN ក្នុង/IN មួយ/CD ថ្ងៃ/NN 
+btec-nict-pos064678: នឹង/AUX ពុំ/RB មាន/VB ការ~លើកលែងង/NN ទេ/PA ត្រូវ/JJ ទេ/PA ?/? 
+btec-nict-pos064682: នឹង/AUX មាន/VB ២៦/CD ដុល្លារ/PN ៧៥/CD សេន/PN ក្នុង/IN ការ~ធានា/NN 
+btec-nict-pos064683: នឹង/AUX មាន/VB ការ~គិត_ប្រាក់/NN បន្ថែម/JJ ចំពោះ/IN ការ~ចាក_ចេញ/NN យឺត/JJ មួយ/CD ម៉ោង/NN បន្ទាប់_ពី/IN ពេល/NN ធម្មតា/JJ 
+btec-nict-pos064691: នឹង/AUX មាន/VB ជើង_ហោះ_ហើរ/NN ផ្សេង/JJ ទៀត/RB ឆាប់/RB ៗ/DBL 
+btec-nict-pos064693: នឹង/AUX មាន/VB តារាង/NN បង្ហាញ/VB_JJ មួយ/CD នៅ_ក្នុង/IN បន្ទប់/NN ប្រជុំ/VB_JJ នោះ/DT ?/? 
+btec-nict-pos064695: នឹង/AUX មាន/VB បទ/NN បង្ហាញ/VB_JJ ជា_ច្រើន/JJ នៅ/IN ម៉ោង/NN ដប់/CD មួយ/CD មួយ/CD ដប់/CD បី/CD ម្ភៃ/CD ប្រាំ/CD សាម_សិប/CD និង/CC ប្រាំ_ពីរ/CD សែ_សិប/CD 
+btec-nict-pos064697: នឹង/AUX មាន/VB មួយ/CD ផ្សេង/JJ ទៀត/RB ?/? 
+btec-nict-pos064702: នឹង/AUX យើង/PRO ញ៉ាំ/VB អាហារ/NN ថ្ងៃ_ត្រង់/NN ?/? 
+btec-nict-pos064719: នេះ/DT និង/CC នេះ/DT 
+btec-nict-pos064721: នេះ/DT បណ្ណ/NN ឡើង/VB_JJ យន្ត_ហោះ/NN របស់/IN ខ្ញុំ/PRO ប្រាប់/VB ថា/IN ហា_សិប/CD ប្រាំ/CD 
+btec-nict-pos064725: នេះ/DT ម្ភៃ/CD មួយ/CD ដុល្លារ/PN 
+btec-nict-pos064727: នេះ/DT លោក/PRO 
+btec-nict-pos064732: នេះ/DT វា/PRO គឺ/VB រលុង/JJ ខ្លាំង/JJ បន្តិច/JJ ហើយ/RB 
+btec-nict-pos064733: នេះ/DT វា/PRO គឺ/VB រលុង/JJ ពេក/RB ហើយ/RB 
+btec-nict-pos064742: នេះ/DT ១០/CD ដុល្លារ/PN 
+btec-nict-pos064744: នេះ/DT ១/CD ផោន/PN 
+btec-nict-pos064745: នេះ/DT ៥០/CD ដុល្លារ/PN 
+btec-nict-pos064750: នេះ/DT កាតាប/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064752: នេះ/DT កាហ្សូ/PN មូតូគី/PN នៅ/IN បន្ទប់/NN លេខ/NN ២៥៣៨/CD 
+btec-nict-pos064754: នេះ/DT គឺ_ជា/VB លោក/PRO ពិសិដ្ឋ/PN ហើយ/RB ខ្ញុំ/PRO ទើប_តែ/RB ទូរស័ព្ទ/VB ទៅ/IN អ្នក/PRO យួរ/VB_JJ ឥវ៉ាន់/NN 
+btec-nict-pos064766: នេះ/DT គឺ/VB ដំណាប់/NN ផ្លែ/NN ប៉ោម/NN ដែល/RPN ខ្ញុំ/PRO បាន/AUX ធ្វើ/VB 
+btec-nict-pos064767: នេះ/DT គឺ/VB នាង/PRO កណ្យាណ/PN
+btec-nict-pos064772: នេះ/DT គឺ_ជា/VB រថ_យន្ត/NN ដែល/RPN មាន/VB ចង្កូត/NN ស្វ័យ_ប្រវត្តិ/JJ 
+btec-nict-pos064793: នេះ/DT គឺ/VB អីដេកា/PN កំពុង/AUX និយាយ/VB 
+btec-nict-pos064795: នេះ/DT គឺ/VB កញ្ញា/PRO អ៊ីវាន់/PN ជា/VB អ្នក/PRO និយាយ/VB 
+btec-nict-pos064802: នេះ/DT គឺ/VB កាដូ/NN គ្រឿង_អលង្កាល/NN រឺ/IN ?/? 
+btec-nict-pos064812: នេះ/DT គឺ/VB កាណេដា/PN កំពុង/AUX និយាយ/VB 
+btec-nict-pos064813: នេះ/DT គឺ/VB កាត/NN ធានា_រ៉ាប់រង/NN ថ្នាំ/NN ពេទ្យ/NN 
+btec-nict-pos064820: នេះ/DT គឺ/VB ការ~ប្រាប់/NN ចុង_ក្រោយ/JJ សម្រាប់/IN ៨២៨/CD ទៅ/IN ប៉ៃលិន/PN 
+btec-nict-pos064824: នេះ/DT គឺ/VB កូន/NN ចាន/NN ចង្កឹះ/NN សម្រាប់/IN ជ្រលក់/VB លាង/VB ម្រាម_ដៃ/NN 
+btec-nict-pos064826: នេះ/DT គឺ/VB កូន_សោរ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064827: នេះ/DT គឺ/VB កូន_សោរ/NN របស់/IN អ្នក/PRO 
+btec-nict-pos064846: នេះ/DT គឺ/VB គ្រប់_គ្រាន់/JJ សម្រាប់/IN ដប់/CD ថ្ងៃ/NN 
+btec-nict-pos064869: នេះ/DT គឺ_ជា/VB បន្ទប់/NN លេខ/NN មួយ/CD រយ/CD ម្ភៃ/CD បី/CD 
+btec-nict-pos064873: នេះ/DT គឺ_ជា/VB ហ្គាធី/PN 
+btec-nict-pos064885: នេះ/DT គឺ_ជា/VB កាដូ/NN សំរាប់/IN មិត្ត_ភក្តិ/NN ម្នាក់/DT របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064888: នេះ/DT គឺ_ជា/VB កាដូ/NN 
+btec-nict-pos064896: នេះ/DT គឺ_ជា/VB ការ~កត់ត្រា/NN 
+btec-nict-pos064897: នេះ/DT គឺ_ជា/VB ការ~កុម្ម៉ង់/NN ខុស/JJ ហើយ/RB 
+btec-nict-pos064900: នេះ/DT គឺ_ជា/VB ការ~គូស_បញ្ជាក់/NN របស់/IN ដំណើរ_កំសាន្ត/NN ហ្នឹង/DT 
+btec-nict-pos064905: នេះ/DT គឺ_ជា/VB ការ~ជ្រមុជ_ទឹក/NN លើក/NN ទី/NN មួយ/CD របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064906: នេះ/DT គឺ_ជា/VB ការ/NN ដ៏/RB ស្រស់_ស្អាត/JJ ខ្លាំង/JJ ណាស់/RB 
+btec-nict-pos064910: នេះ/DT គឺ_ជា/VB ការ/NN តែ/NN នៅ/IN ប្រទេស/NN ជប៉ុន/PN 
+btec-nict-pos064918: នេះ/DT គឺ_ជា/VB ការ~បញ្ជាក់/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064921: នេះ/DT គឺ_ជា/VB ការ/NN បន្ទាន់/JJ 
+btec-nict-pos064931: នេះ/DT គឺ_ជា/VB ការ~រាប់អាន/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064932: នេះ/DT គឺ_ជា/VB ការ~លេង/NN ប្រោនវេ/PN ជា/IN លើក/NN ដំបូង/JJ របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064933: នេះ/DT គឺ_ជា/VB ការ/NN ល្អ/JJ ដើម្បី/IN បរិភោគ/VB អាហារ/NN នេះ/DT ?/? 
+btec-nict-pos064935: នេះ/DT គឺ_ជា/VB ការ/NN ល្អ/JJ 
+btec-nict-pos064936: នេះ/DT គឺ_ជា/VB ការ~សង្គ្រោះ/NN បន្ទាន់/JJ មួយ/CD 
+btec-nict-pos064937: នេះ/DT គឺ_ជា/VB ការ~សេព/NN គ្រឿង_ស្រវឹង/NN ដោយ/IN ឥត/RB គិត/VB ថ្លៃ/NN ដូច្នេះ/RB អ្នក/PRO អាច/VB សម្រាក/VB ដោយសារ_តែ/CC មាន/VB ការ~រលាក/NN តិចតួច/JJ 
+btec-nict-pos064943: នេះ/DT គឺ_ជា/VB ការ~អំពាវនាវ/NN ចុង_ក្រោយ/JJ 
+btec-nict-pos064944: នេះ/DT គឺ_ជា/VB ការ~អះអាង/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064945: នេះ/DT គឺ_ជា/VB ការ៉េម/NN លាប/VB_JJ មាត់/NN ទិញ/VB_JJ ពី/IN បារាំង/PN 
+btec-nict-pos064948: នេះ/DT គឺ_ជា/VB ការិយាល័យ/NN សម្រាប់/IN ទំនាក់ទំនង/NN ជើង_ហោះ_ហើរ/NN មែន/RB ទេ/PA ?/? 
+btec-nict-pos064952: នេះ/DT គឺ_ជា/VB កាំបិត/NN ស្អាត/JJ មួយ_ចំនួន/DT លោក/PRO 
+btec-nict-pos064963: នេះ/DT គឺ_ជា/VB កូន_សោ/NN របស់/IN អ្នក/PRO សម្រាប់/IN ការ~រក្សា/NN ប្រាក់/NN សុវត្ថិភាព/NN 
+btec-nict-pos064965: នេះ/DT គឺ_ជា/VB ក្រដាស/NN ថត_ចំលង/VB_JJ សំបុត្រ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos064966: នេះ/DT គឺ_ជា/VB ក្រណាត់/NN ខ្លះ/DT 
+btec-nict-pos064974: នេះ/DT គឺ_ជា/VB គេហ_ដ្ឋាន/NN របស់/IN លោក/PRO មែន/RB ទេ/PA ?/? 
+btec-nict-pos064979: នេះ/DT គឺ_ជា/VB គំរូ/NN កាល_បរិច្ឆេទ/NN ច្រើន/JJ បំផុត/RB មែន/RB ទេ/PA ?/? 
+btec-nict-pos064982: នេះ/DT គឺ_ជា/VB ច្រក/NN ខ្សែ/NN រថ_ភ្លើង/NN ត្រឹមត្រូវ/JJ សម្រាប់/IN ធ្វើ_ដំណើរ/VB ទៅ/IN ហើយ/RB មែន/RB ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos065026: នេះ/DT គឺ_ជា/VB ទិស_ដៅ/NN ទៅ/VB_JJ ផ្ទុយ_គ្នា/JJ 
+btec-nict-pos065033: នេះ/DT គឺ_ជា/VB បង្កាន់_ដៃ/NN បង់_ប្រាក់/VB_JJ របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065034: នេះ/DT គឺ_ជា/VB បង្កាន់_ដៃ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065044: នេះ/DT គឺ_ជា/VB បន្ទប់/NN បួន/CD រយ/CD ចិត_សិប/CD ពីរ/CD 
+btec-nict-pos065045: នេះ/DT គឺ_ជា/VB បន្ទប់/NN ប្រាំ/CD សូន្យ/CD ពីរ/CD 
+btec-nict-pos065052: នេះ/DT គឺ_ជា/VB បន្ទប់/NN លេខ/NN ប្រាំ_ពីរ/CD សូន្យ/CD ពីរ/CD 
+btec-nict-pos065053: នេះ/DT គឺ_ជា/VB បន្ទប់/NN លេខ/NN ប្រាំ_ពីរ/CD អូ/CD បី/CD 
+btec-nict-pos065055: នេះ/DT គឺ_ជា/VB បវរ_កញ្ញា/NN 
+btec-nict-pos065059: នេះ/DT គឺ_ជា/VB ប្រតិបត្តិករ/NN សំរាប់/IN សេវា^កម្ម/NN ទូរស័ព្ទ/NN អន្តរ_ជាតិ/NN 
+btec-nict-pos065060: នេះ/DT គឺ_ជា/VB ប្រតិបត្តិករ/NN ហើយ/RB តើ/QT អ្វី/PRO ដែល/RPN អ្នក/PRO ចង់/VB ហៅ/VB ?/? 
+btec-nict-pos065061: នេះ/DT គឺ_ជា/VB ប្រតិបត្តិករ/NN អន្តរ_ជាតិ/NN 
+btec-nict-pos065076: នេះ/DT គឺ_ជា/VB ពន្ធ/NN លើ/IN គ្រឿង/NN ឧបភោគ/NN បរិភោគ/NN 
+btec-nict-pos065082: នេះ/DT គឺ_ជា/VB ភោជនីយ_ដ្ឋាន/NN វិល/JJ ណា/PA លោក/PRO 
+btec-nict-pos065091: នេះ/DT គឺ_ជា/VB យន្ត_ហោះ/NN ខុស/JJ ទេ/PA 
+btec-nict-pos065093: នេះ/DT គឺ_ជា/VB រថ_ភ្លើង/NN ខុស/JJ ទេ/PA 
+btec-nict-pos065095: នេះ/DT គឺ_ជា/VB រថ_ភ្លើង/NN ទៅ/IN ញ៉ូវយ៉ក/PN មែន/RB ទេ/PA ?/? 
+btec-nict-pos065100: នេះ/DT គឺ_ជា/VB រថ_យន្ត/NN ជួល/VB_JJ 
+btec-nict-pos065101: នេះ/DT គឺ_ជា/VB រថ_យន្ត/NN ដែល/RPN មិន/RB ជក់/VB បារី/NN 
+btec-nict-pos065108: នេះ/DT គឺ_ជា/VB រវាង/IN អ្នក/PRO និង/CC ខ្ញុំ/PRO 
+btec-nict-pos065110: នេះ/DT គឺ_ជា/VB រោង/NN សម្តែង/VB មហោស្រព/NN ដ៏/RB ពិត_ជា/RB ល្អ/JJ មួយ/CD 
+btec-nict-pos065112: នេះ/DT គឺ_ជា/VB លិខិត/NN ឆ្លង/JJ ដែន/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065114: នេះ/DT គឺ_ជា/VB លិខិត/NN ណែនាំ/VB_JJ 
+btec-nict-pos065118: នេះ/DT គឺ_ជា/VB លិខិត/NN បើក_បរ/VB_JJ ជា/IN អន្តរ_ជាតិ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065124: នេះ/DT គឺ_ជា/VB លើក/NN ដំបូង/JJ របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065135: នេះ/DT គឺ_ជា/VB លោក/PRO តាកាហាហ្សិ/PN នៅ/IN បន្ទាប់/JJ ប្រាំ/CD រយ/CD សែ_សិប/CD ប្រាំ_បួន/CD 
+btec-nict-pos065138: នេះ/DT គឺ_ជា/VB លំនៅ_ដ្ឋាន/NN ក្រោម/IN ទឹក/NN សម្រាប់/IN កាមេរ៉ា/NN មួយ/CD 
+btec-nict-pos065143: នេះ/DT គឺ_ជា/VB វិក្ក័យបត្រ/NN 
+btec-nict-pos065144: នេះ/DT គឺ_ជា/VB វិក័យបត្រ/NN 
+btec-nict-pos065156: នេះ/DT គឺ_ជា/VB សាឡុង/NN មាន/VB ផាសុខភាព/NN 
+btec-nict-pos065159: នេះ/DT គឺ_ជា/VB សៀវភៅ/NN រាយ/JJ ឈ្មោះ/NN ផលិត_ផល/NN ថ្មី/JJ ៗ/DBL របស់/IN ពួក_យើង/PRO 
+btec-nict-pos065168: នេះ/DT គឺ_ជា/VB ស្លាក/NN ទាមទារ/VB_JJ របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065179: នេះ/DT គឺ_ជា/VB សំបុត្រ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065182: នេះ/DT គឺ_ជា/VB ហ៊ីរ៉ូស៊ី/PN សាតូ/PN នៃ/IN វិស្វ^កម្ម/NN ជប៉ុន/PN 
+btec-nict-pos065183: នេះ/DT គឺ_ជា/VB ហ៊ែមប័រហ្គឺរ/PN 
+btec-nict-pos065191: នេះ/DT គឺ_ជា/VB ឧបករណ៍/NN ការ~តុបតែង/NN មុខ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065198: នេះ/DT គឺ_ជា/VB អាហារ/NN សូដ្យូម/PN ទាប/JJ ?/? 
+btec-nict-pos065208: នេះ/DT គឺ_ជា/VB អ្វី/PRO ដែល/RPN ខ្ញុំ/PRO បាន/AUX នាំ_យក/VB មក_ពី/IN ប្រទេស/NN ជប៉ុន/PN 
+btec-nict-pos065216: នេះ/DT គឺ_ជា/VB អំណោយ/NN 
+btec-nict-pos065219: នេះ/DT គឺ/VB ឈ្មោះ/NN ពេញ/JJ របស់/IN ខ្ញុំ/PRO និង/CC អាស័យ_ដ្ឋាន/NN 
+btec-nict-pos065222: នេះ/DT គឺ/VB ដើម្បី/IN សុខភាព/NN របស់/IN អ្នក/PRO 
+btec-nict-pos065224: នេះ/DT គឺ/VB ដំណើរ/NN ទេសចរណ៍/NN កន្លះ/JJ ថ្ងៃ/NN នៅ/IN ប្រទេស/NN ជប៉ុន/PN មែន/RB ទេ/PA ?/? 
+btec-nict-pos065226: នេះ/DT គឺ/VB ណាកៃ/PN 
+btec-nict-pos065229: នេះ/DT គឺ/VB តម្លៃ/NN ទាប/JJ បំផុត/RB របស់/IN យើង/PRO ហើយ/RB 
+btec-nict-pos065232: នេះ/DT គឺ/VB តាកាហាស៊ី/PN កំពុង/AUX និយាយ/VB 
+btec-nict-pos065235: នេះ/DT គឺ/VB តុ/NN មុខ/NN 
+btec-nict-pos065237: នេះ/DT គឺ/VB ត្រជាក់/JJ ណាស់/RB 
+btec-nict-pos065238: នេះ/DT គឺ/VB ត្រូវ/JJ ជាមួយ/IN ទំហំ/NN របស់/IN ខ្ញុំ/PRO តែ/RB ម្តង/RB 
+btec-nict-pos065241: នេះ/DT គឺ/VB ថ្ងៃ_ទី/NN មួយ/CD ខែ_កក្កដា/PN 
+btec-nict-pos065247: នេះ/DT គឺ/VB ទូរសព្ទ/NN បន្ទប់/NN លេខ/NN ១៥/CD 
+btec-nict-pos065250: នេះ/DT គឺ/VB ធំ/JJ ណាស់/RB ហើយ/RB មិន/RB ត្រូវ/JJ ទេ/PA 
+btec-nict-pos065253: នេះ/DT គឺ/VB នាម_ប័ណ្ណ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065256: នេះ/DT គឺ/VB បង/NN ស្រី/NN របស់/IN ខ្ញុំ/PRO ម៉ារី/PN 
+btec-nict-pos065258: នេះ/DT គឺ/VB បង្កាន់_ដៃ/NN ទទួល/VB_JJ ប្រាក់/NN 
+btec-nict-pos065262: នេះ/DT គឺ/VB បង្កាន់_ដៃ/NN 
+btec-nict-pos065265: នេះ/DT គឺ/VB បញ្ជី/NN មុខ/NN ម្ហូប/NN 
+btec-nict-pos065270: នេះ/DT គឺ/VB បន្ទប់/NN ប្រាំ/CD សូន្យ/CD ប្រាំ/CD 
+btec-nict-pos065278: នេះ/DT គឺ/VB បន្ទប់/NN ប្រាំ_បួន/CD ហុក_សិប/CD 
+btec-nict-pos065285: នេះ/DT គឺ/VB បន្ទប់/NN របស់/IN អ្នក/PRO លោក/PRO 
+btec-nict-pos065290: នេះ/DT គឺ/VB បន្ទប់/NN លេខ/NN បី/CD សូន/CD ប្រាំ/CD 
+btec-nict-pos065291: នេះ/DT គឺ/VB បន្ទប់/NN លេខ/NN ប្រាំ/CD សូន្យ/CD មួយ/CD 
+btec-nict-pos065295: នេះ/DT គឺ/VB បន្ទប់/NN លេខ/NN ប្រាំ_ពីរ/CD 
+btec-nict-pos065299: នេះ/DT គឺ/VB បន្ទប់/NN លេខ/NN ម្ភៃ/CD បី/CD មួយ/CD រយ/CD ប្រាំ/CD ?/? 
+btec-nict-pos065307: នេះ/DT គឺ/VB ប្រភេទ/NN ថ្មី/JJ ស្រឡាង/RB 
+btec-nict-pos065321: នេះ/DT គឺ/VB ផលមឺ/PN កំពុង/AUX និយាយ/VB 
+btec-nict-pos065325: នេះ/DT គឺ/VB ផ្លូវ/NN ខុស/JJ ហើយ/PA 
+btec-nict-pos065330: នេះ/DT គឺ/VB ពាក្យ_សុំ/NN និង/CC ប្រាក់/NN មួយ/CD រយ/CD ដុល្លារ/PN 
+btec-nict-pos065331: នេះ/DT គឺ/VB ពីរ/CD ដុល្លារ/PN 
+btec-nict-pos065337: នេះ/DT គឺ/VB ម៉ៃក៍/PN 
+btec-nict-pos065340: នេះ/DT គឺ/VB មិត្ត/NN ប្រុស/NN របស់/IN ខ្ញុំ/PRO កូជី/PN 
+btec-nict-pos065342: នេះ/DT គឺ/VB មិត្ត_ភ័ក្តិ/NN របស់/IN ខ្ញុំ/PRO ឈ្មោះ/NN 
+btec-nict-pos065343: នេះ/DT គឺ/VB មិត្ត/NN របស់/IN ខ្ញុំ/PRO ខេរកុ/PN 
+btec-nict-pos065346: នេះ/DT គឺ/VB មិត្ត/NN ស្រី/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065350: នេះ/DT គឺ/VB មិន/RB អាច/VB ទទួល_យក/VB បាន/VCOM ទេ/PA 
+btec-nict-pos065351: នេះ/DT គឺ/VB មីគី/PN 
+btec-nict-pos065352: នេះ/DT គឺ/VB មីង/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065356: នេះ/DT គឺ/VB ម្តាយ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065362: នេះ/DT គឺ/VB យប់/NN ចុង_ក្រោយ/JJ របស់/IN ខ្ញុំ/PRO នៅ/IN ទី_នេះ/NN ហើយ/RB 
+btec-nict-pos065363: នេះ/DT គឺ/VB យ៉ាម៉ាម៉ូតូ/PN បន្ទប់/NN លេខ/NN មួយ/CD រយ/CD 
+btec-nict-pos065370: នេះ/DT គឺ/VB របស់/IN រាង/RB ថោក/JJ បន្តិច/JJ 
+btec-nict-pos065374: នេះ/DT គឺ/VB លិខិត/NN ឆ្លង/JJ ដែន/NN និង/CC សំបុត្រ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065378: នេះ/DT គឺ/VB លិខិត/NN បញ្ជាក់/VB របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065385: នេះ/DT គឺ/VB លេខ/NN ទូរសព្ទ/NN នៃ/IN ក្រុមហ៊ុន/NN ជួល/VB_JJ ឡាន/NN 
+btec-nict-pos065387: នេះ/DT គឺ/VB លេខ/NN មួយ/CD ពីរ/CD បី/CD ប្រាំ_បី/CD ប្រាំ_ពីរ/CD ប្រាំ_មួយ/CD ប្រាំ/CD 
+btec-nict-pos065390: នេះ/DT គឺ/VB លោក/PRO ក្នុង/IN បន្ទប់/NN ដប់/CD ប្រាំ/CD ហា_សិប/CD ប្រាំ_បី/CD 
+btec-nict-pos065396: នេះ/DT គឺ/VB លោក/PRO តាគុមិ/PN លិយ៉ាម៉ា/PN 
+btec-nict-pos065400: នេះ/DT គឺ/VB លោក/PRO ម៉ាសៅ/PN កូបា/PN យ៉ាស៊ី/PN នៅ/IN បន្ទប់/NN លេខ/NN ប្រាំ_បួន/CD សូន្យ/CD មួយ/CD 
+btec-nict-pos065409: នេះ/DT គឺ/VB លោក/PRO ចូច/PN ម៉ាទីន/PN 
+btec-nict-pos065413: នេះ/DT គឺ/VB លោក/PRO ថាណាកា/PN កំពុង/AUX និយាយ/VB 
+btec-nict-pos065417: នេះ/DT គឺ/VB លោក/PRO វីលៀម/PN មែន/RB ទេ/PA ?/? 
+btec-nict-pos065421: នេះ/DT គឺ/VB លោក/PRO សាណូ/PN ជា/VB មិត្ត_ភក្តិ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065422: នេះ/DT គឺ/VB លោក/PRO សាតូ/PN នៅ/IN បន្ទប់/NN លេខ/NN មួយ/CD ពីរ/CD បី/CD បួន/CD 
+btec-nict-pos065423: នេះ/DT គឺ/VB លោក/PRO សាតូ/PN នៅ/IN បន្ទប់/NN លេខ/NN មួយ/CD សូន្យ/CD ពីរ/CD 
+btec-nict-pos065424: នេះ/DT គឺ/VB លោក/PRO សាតូ/PN 
+btec-nict-pos065425: នេះ/DT គឺ/VB លោក/PRO ស្មីត/PN នេះ/DT គឺ/VB អ្នក~នាង/PRO ហារ៉ាដា/PN 
+btec-nict-pos065433: នេះ/DT គឺ/VB ល្វីង/JJ ពេក/RB 
+btec-nict-pos065439: នេះ/DT គឺ/VB វាត់ស៊ុន/PN មែន/RB ទេ/PA ?/? 
+btec-nict-pos065442: នេះ/DT គឺ/VB វិកយប័ត្រ/NN ថ្មី/JJ 
+btec-nict-pos065451: នេះ/DT គឺ/VB សន្លឹក/NN ប័ណ្ណ/NN ដែល/RPN បង្ហាញ/VB នូវ/IN ការ~បញ្ជាក់/NN អះអាង/VB បន្ថែម/JJ 
+btec-nict-pos065454: នេះ/DT គឺ/VB សម្រាប់/IN អ្នក/PRO 
+btec-nict-pos065455: នេះ/DT គឺ/VB សហ_ការី/NN ក្រៅ/JJ ប្រទេស/NN 
+btec-nict-pos065461: នេះ/DT គឺ/VB សែក/NN របស់/IN លោក/PRO 
+btec-nict-pos065462: នេះ/DT គឺ/VB សែក/NN របស់/IN អ្នក/PRO 
+btec-nict-pos065479: នេះ/DT គឺ/VB សំបុត្រ/NN រថ_ភ្លើង/NN របស់/IN អាមេរីផាស/PN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065487: នេះ/DT គឺ/VB សំរាប់/IN ប្រទេស/NN ជប៉ុន/PN 
+btec-nict-pos065497: នេះ/DT គឺ/VB ហឺរ/JJ ពេក/RB 
+btec-nict-pos065499: នេះ/DT គឺ/VB ឡាន/NN ជួល/VB 
+btec-nict-pos065500: នេះ/DT គឺ/VB ឯកសារ/NN អំនះអំណាង/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065503: នេះ/DT គឺ/VB អត្តលេខ/NN កូន_សិស្ស/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065506: នេះ/DT គឺ/VB អាក្រក់/JJ ណាស់/RB 
+btec-nict-pos065507: នេះ/DT គឺ/VB អាក្រក់/JJ ពេក/RB 
+btec-nict-pos065509: នេះ/DT គឺ/VB អាគីកុ/PN អូនូ/PN មិត្ត/NN របស់/IN ច៉ច/PN 
+btec-nict-pos065521: នេះ/DT គឺ/VB អ្នក/PRO រួម/VB ការងារ/NN របស់/IN ខ្ញុំ/PRO លោក/PRO យ៉ាម៉ាម៉ូតូ/PN 
+btec-nict-pos065543: នេះ/DT ជា/VB ពី/IN ប្រទេស/NN ជប៉ុន/PN 
+btec-nict-pos065545: នេះ/DT ជា/VB សារ_ព័ត៌មាន/NN តាន់/PN យកូហ្សា/PN 
+btec-nict-pos065550: នេះ/DT ជា/VB កន្លែង/NN ដែល/RPN ខ្ញុំ/PRO ត្រូវ/VB យក/VB កាបូប/NN ខ្ញុំ/PRO សម្រាប់/IN ជើង_ហោះ_ហើរ/NN បី/CD សូន្យ/CD មួយ/CD ឬ/IN ?/? 
+btec-nict-pos065556: នេះ/DT ជា/VB កន្លែង/NN ហ្នឹង/DT ហើយ/PA 
+btec-nict-pos065558: នេះ/DT ជា/VB កន្លែង/NN អង្គុយ/VB_JJ របស់/IN ខ្ញុំ/PRO មែន/RB ទេ/PA ?/? 
+btec-nict-pos065559: នេះ/DT ជា/VB កន្លែង/NN អង្គុយ/VB_JJ របស់/IN អ្នក/PRO 
+btec-nict-pos065562: នេះ/DT ជា/VB កម្រៃ/NN សេវា/NN សម្រាប់/IN ការ~ជួល/NN ឈុត/NN មុជ/VB_JJ មួយ/CD និង/CC កន្សែង/NN មួយ/CD នៅ/IN ពេល/NN ដែល/RPN អ្នក/PRO បាន/AUX ប្រើ/VB អាង/NN ហែល_ទឹក/VB_JJ របស់/IN យើង/PRO កាល_ពី/IN ម្សិល_មិញ/NN នេះ/DT 
+btec-nict-pos065576: នេះ/DT ជា/VB កាត/NN ធានា_រ៉ាប់រង/NN 
+btec-nict-pos065578: នេះ/DT ជា/VB កាត/NN បញ្ជាក់/VB_JJ របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065579: នេះ/DT ជា/VB កាត/NN បញ្ជាក់/VB_JJ 
+btec-nict-pos065587: នេះ/DT ជា/VB ការ~កុម៉្មង់/NN របស់/IN លោក/PRO 
+btec-nict-pos065597: នេះ/DT ជា/VB ការ~ប្រកាស/NN ពន្ធ/NN គយ/NN 
+btec-nict-pos065598: នេះ/DT ជា/VB ការ~ប្រើ/NN ថ្នាំ/NN ជា/IN ទម្លាប់/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065599: នេះ/DT ជា/VB ការ~ប្លន់/NN 
+btec-nict-pos065603: នេះ/DT ជា/VB ការ~មក/NN ទស្សនា/VB_JJ សហ_រដ្ឋ/NN អាមេរិក/PN លើក/NN ដំបូង/JJ របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065627: នេះ/DT ជា/VB ក្តី~រីករាយ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065634: នេះ/DT ជា/VB កំណាត់/NN ដែល/RPN នៅ_សល់/VB 
+btec-nict-pos065640: នេះ/DT ជា/VB កំហុស/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065642: នេះ/DT ជា/VB ខេនតារ៉ូ/PN 
+btec-nict-pos065644: នេះ/DT ជា/VB ខ្សែ/NN ត្រឹមត្រូវ/JJ សំរាប់/IN រថ_ភើ្លង/NN ទៅ/IN កំពត/PN ឬ/IN ?/? 
+btec-nict-pos065646: នេះ/DT ជា/VB គណនេយ្យ/NN ចំណាយ/NN របស់/IN ក្រុមហ៊ុន/NN យើង/PRO 
+btec-nict-pos065647: នេះ/DT ជា/VB គូ/NN ពណ៌/NN ត្នោត/JJ ចាស់/JJ 
+btec-nict-pos065649: នេះ/DT ជា/VB គោល_ការណ៍/NN នៃ/IN ការ~ធានា_រ៉ាប់រង/NN 
+btec-nict-pos065650: នេះ/DT ជា/VB ចម្រៀង/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065651: នេះ/DT ជា/VB ចិញ្ចៀន/NN គឺ_ជា/VB មាស/NN ដប់/CD ប្រាំ_បី/CD ការ៉ាត់/NN 
+btec-nict-pos065655: នេះ/DT ជា/VB ច្បាប់/NN ជា_ទូទៅ/JJ 
+btec-nict-pos065669: នេះ/DT ជា/VB ឈុត/NN ស្អាត/JJ ប៊ិក/NN មួយ/CD ដើម/NN និង/CC ខ្មៅ_ដៃ/NN មួយ/CD ដើម/NN 
+btec-nict-pos065675: នេះ/DT ជា/VB ដំណើរ_ទស្សន^កិច្ច/NN លើក/NN ដំបូង/JJ របស់/IN ខ្ញុំ/PRO ទៅ_កាន់/IN ទីក្រុង/NN ប៊ូស្ទុន/PN 
+btec-nict-pos065678: នេះ/DT ជា/VB ដំណើរ_ទស្សន^កិច្ច/NN លើក/NN ដំបូង/JJ របស់/IN ខ្ញុំ/PRO នៅ/IN ទី_នេះ/NN 
+btec-nict-pos065701: នេះ/DT ជា/VB ថ្លៃ/NN ឈ្នួល/NN 
+btec-nict-pos065703: នេះ/DT ជា/VB ទស្សនៈ/NN របស់/IN អ្នក/PRO ជា/IN មធ្យម/JJ អ្នក~ធ្វើ_ការ/NN ឲ្យ/VB ក្រុមហ៊ុន/NN ជប៉ុន/PN អាច/VB មាន/VB លទ្ធ^ភាព/NN ទិញ/VB ទំនិញ/NN ដែល/RPN ពួក_គេ/PRO ចង់/VB ?/? 
+btec-nict-pos065704: នេះ/DT ជា/VB ទីក្រុង/NN ដ៏/RB ស្អាត/JJ មួយ/CD 
+btec-nict-pos065713: នេះ/DT ជា/VB ទំនិញ/NN ដែល/RPN មាន/VB គុណ^ភាព/NN ល្អ/JJ បំផុត/RB ដែល/RPN យើង/PRO មាន/VB 
+btec-nict-pos065718: នេះ/DT ជា/VB ទំហំ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065720: នេះ/DT ជា/VB ធាតុ/NN ខុស/JJ 
+btec-nict-pos065725: នេះ/DT ជា/VB នំ/NN ឃុគឃី/PN ធ្វើ/VB ដោយ/IN ខ្លួន_ឯង/PRO 
+btec-nict-pos065726: នេះ/DT ជា/VB នំ/NN ប្រៃ/JJ ជប៉ុន/PN 
+btec-nict-pos065733: នេះ/DT ជា/VB បញ្ជី/NN រាយ/VB_JJ មុខ/NN ម្ហូប/NN លោក/PRO 
+btec-nict-pos065745: នេះ/DT ជា/VB បន្ទប់/NN ដប់/CD ប្រាំ/CD ហា_សិប/CD ប្រាំ_បី/CD 
+btec-nict-pos065759: នេះ/DT ជា/VB បន្ទប់/NN លេខ/NN បី/CD អូ/CD ប្រាំ/CD 
+btec-nict-pos065766: នេះ/DT ជា/VB បន្ទប់/NN លេខ/NN ដប់/CD ពីរ/CD ដប់/CD ប្រាំ_មួយ/CD 
+btec-nict-pos065775: នេះ/DT ជា/VB ព្រះ~វិហារ/NN ជា/IN ប្រវត្តិ_សាស្ត្រ/NN ខ្លាំង/JJ ណាស់/RB 
+btec-nict-pos065780: នេះ/DT ជា/VB ប្រពន្ធ/NN របស់/IN ខ្ញុំ/PRO ហើយ/RB នៅ/IN បន្ទាប់/JJ នោះ/DT ជា/VB កូន/NN ខ្ញុំ/PRO 
+btec-nict-pos065782: នេះ/DT ជា/VB ប្រភេទ/NN ឆាប់_រហ័ស/JJ ?/? 
+btec-nict-pos065783: នេះ/DT ជា/VB ប្រវត្តិ/NN របស់/IN ថ្នាំ/NN 
+btec-nict-pos065786: នេះ/DT ជា/VB ប័ណ្ណ/NN ទាមទារ/VB_JJ 
+btec-nict-pos065789: នេះ/DT ជា/VB ប័ណ្ណ/NN បើក_បរ/VB_JJ អន្តរ_ជាតិ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos065796: នេះ/DT ជា/VB ប័ណ្ណ/NN អាហារ/NN 
+btec-nict-pos065801: នេះ/DT ជា/VB ផ្ទះ/NN ដ៏/RB ស្រស់_ស្អាត/JJ មួយ/CD 
+btec-nict-pos065802: នេះ/DT ជា/VB ផ្ទះ/NN ដ៏/RB អស្ចារ្យ/JJ 
+btec-nict-pos065803: នេះ/DT ជា/VB ផ្ទះ_បាយ/NN អ្នក~ស្រី/PRO ហ្គារ៉ូល/PN 
+btec-nict-pos065804: នេះ/DT ជា/VB ផ្លាក/NN សំគាល់/VB_JJ ឥវ៉ាន់/NN របស់/IN អ្នក/PRO 
+btec-nict-pos065806: នេះ/DT ជា/VB ផ្លូវ/NN ដែល/RPN លឿន/JJ បំផុត/RB សម្រាប់/IN ទៅ/VB ទី_នោះ/NN ?/? 
+btec-nict-pos065819: នេះ/DT ជា/VB ពែង/NN 
+btec-nict-pos065825: នេះ/DT ជា/VB ម៉ារី/PN ផើគីន/PN 
+btec-nict-pos065827: នេះ/DT ជា/VB ម៉ាស៊ីន/NN ថត/VB_JJ រូប/NN ស្វ័យ_ប្រវត្តិ/JJ មួយ/CD 
+btec-nict-pos065829: នេះ/DT ជា/VB ម៉ូត/NN ខ្លះ/DT 
+btec-nict-pos065832: នេះ/DT ជា/VB មិត្ត_ភក្តិ/NN ខ្ញុំ/PRO គឺ/VB រីសា/PN 
+btec-nict-pos065840: នេះ/DT ជា/VB ម្ហូប/NN អ្វី/PRO ?/? 
+btec-nict-pos065844: នេះ/DT ជា/VB រថ_យន្ដ_ក្រុង/NN នៅ/IN ខាង_ស្ដាំ/NN ?/? 
+btec-nict-pos065853: នេះ/DT ជា/VB របស់/IN បន្តិចបន្តួច/JJ សម្រាប់/IN អ្នក/PRO 
+btec-nict-pos065857: នេះ/DT ជា/VB របស់/IN ឥត/RB គិត/VB ថ្លៃ/NN 
+btec-nict-pos065862: នេះ/DT ជា/VB រ៉ូប/NN ធ្វើ/VB_JJ ពី/IN ក្រណាត់/NN គូតុង/NN មែន/RB ទេ/PA ?/? 
+btec-nict-pos065871: នេះ/DT ជា/VB លិខិត/NN ឆ្លង/JJ ដែន/NN របស់/IN អ្នក/PRO 
+btec-nict-pos065879: នេះ/DT ជា/VB លុយ/NN ទាំងអស់/DT ដែល/RPN ខ្ញុំ/PRO មាន/VB 
+btec-nict-pos065880: នេះ/DT ជា/VB លុយ/NN ធីប/NN របស់/IN អ្នក/PRO 
+btec-nict-pos065882: នេះ/DT ជា/VB លុយ/NN ធីប/NN 
+btec-nict-pos065884: នេះ/DT ជា/VB លុយ/NN អាប់/VB_JJ របស់/IN អ្នក/PRO មួយ/CD ដុល្លារ/PN និង/CC ហា_សិប/CD សេន/PN 
+btec-nict-pos065889: នេះ/DT ជា/VB លើក/NN ដំបូង/JJ ដែល/RPN ខ្ញុំ/PRO បាន/AUX ធ្លាប់/RB មាន/VB ក្នុង/IN យន្ត_ហោះ/NN 
+btec-nict-pos065890: នេះ/DT ជា/VB លើក/NN ដំបូង/JJ ដែល/RPN មិន/RB ធ្លាប់/RB មាន/VB នេះ/DT បាន/AUX កើត_ឡើង/VB ចំពោះ/IN ខ្ញុំ/PRO 
+btec-nict-pos065891: នេះ/DT ជា/VB លើក/NN ដំបូង/JJ ដែល/RPN អ្នក/PRO បាន/AUX ធ្លាប់/RB នៅ/VB ទី_នេះ/NN ?/? 
+btec-nict-pos065895: នេះ/DT ជា/VB លើក/NN ដំបូង/JJ របស់/IN អ្នក/PRO នៅ/IN សហ_រដ្ឋ/NN អាមេរិក/PN ឬ/IN ?/? 
+btec-nict-pos065898: នេះ/DT ជា/VB លើក/NN ដំបូង/JJ 
+btec-nict-pos065899: នេះ/DT ជា/VB លើក/NN ទី/NN ២/CD ដែល/RPN ខ្ញុំ/PRO មក/VB ក្នុង/IN រយៈ_ពេល/NN ១៥/CD ឆ្នាំ/NN នេះ/DT 
+យើង/PRO ត្រូវការ/VB អា/PRO ធំ/JJ 

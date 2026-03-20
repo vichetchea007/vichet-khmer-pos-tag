@@ -1,0 +1,306 @@
+btec-nict-pos034631: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB កាត/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034636: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ការ~បរិភោគ/NN អាហារ/NN របស់/IN ខ្ញុំ/PRO នៅ/VB ពេល/NN ក្រោយ/JJ ?/? ខ្ញុំ/PRO មិន/RB មាន_អារម្មណ៍/VB ល្អ/JJ ដូច្នេះ/RB នា/IN ពេល/NN បច្ចុប្បន្ន/RB នេះ/DT 
+btec-nict-pos034640: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ការ~វិល/NN ការ~ប៉ះ_ពាល់/NN ចំនួន/NN បី/CD ម្ភៃ/CD បួន/CD របស់/IN ក្រុមហ៊ុន/NN មួយ/CD រយ/CD ទេ/PA ?/? 
+btec-nict-pos034641: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ការ~វិល_ជុំ/NN នៃ/IN ខ្សែ_ភាពយន្ត/NN ម្ភៃ/CD បួន/CD ការ~ប៉ះ_ពាល់/NN ទេ/PA ?/? 
+btec-nict-pos034644: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB កាសែត/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034645: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB កាសែត/NN ភាសា/NN ជប៉ុន/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034646: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB កាសែត/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034656: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB កៅអី/NN ច្រក_ផ្លូវ/NN មួយ/CD នៅ_ក្នុង/IN ផ្នែក/NN ជក់/VB_JJ បារី/NN បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos034665: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB កៅអី/NN ពីរ/CD ក្នុង/IN នាវា/NN ខាង_លើ/NN នេះ/DT ?/? 
+btec-nict-pos034669: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB កៅអី/NN ពីរ/CD ក្នុង/IN អាសនៈ/NN ប្រអប់/NN នេះ/DT ?/? 
+btec-nict-pos034670: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB កៅអី/NN ពីរ/CD ក្នុង/IN អាសនៈ/NN វាល/JJ នេះ/DT ?/? 
+btec-nict-pos034671: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB កៅអី/NN មួយ/CD ដែល/RPN គ្មាន/RB ផ្សែង/NN បារី/NN ទេ/PA ?/? 
+btec-nict-pos034672: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB កៅអី/NN យ៉/NN មួយ/CD ?/? 
+btec-nict-pos034675: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ខ្នើយ/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034676: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ខ្នើយ/NN មួយ/CD ផ្សេង/JJ ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos034677: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB គណនី/NN លម្អិត/JJ ទេ/PA ?/? 
+btec-nict-pos034678: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB គន្លឹះ/NN ដ៏/RB សំខាន់/JJ របស់/IN ខ្ញុំ/PRO ?/? 
+btec-nict-pos034679: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB គន្លឹះ/NN ដ៏/RB សំខាន់/JJ សម្រាប់/IN បន្ទប់/NN លេខ/NN ២/CD អូ/CD ២/CD ?/? 
+btec-nict-pos034688: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ចំនួន/NN ប្រាំ_មួយ/CD ?/? ហើយ/RB ខ្ញុំ/PRO ចង់/VB ថា/IN ជាមួយ_និង/IN រ៉ូមែន/PN ជំនួស/JJ សាឡាត់/NN អាយស្ពៀ/PN 
+btec-nict-pos034689: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ចំនួន/NN សម្រាប់/IN និង/CC ក្រុមហ៊ុន/NN នៅ/IN ទីក្រុង/NN ឈីកាហ្គោ/PN 
+btec-nict-pos034691: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ឈឺ/JJ ត្រចៀក/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034697: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ឈ្មោះ/NN របស់/IN អ្នក/PRO និង/CC លេខ/NN ទូរស័ព្ទ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034708: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB តុ/NN កិច្ច~ការ/NN ទេ/PA ឥលូវ_នេះ/RB ?/? 
+btec-nict-pos034712: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB តុ/NN ស្រាប់តែ/RB បាន/VCOM ទេ/PA ពេល_នេះ/RB ?/? 
+btec-nict-pos034715: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB តែ/NN បន្ថែម/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034720: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ត្រី/NN ប្រឡាក់/JJ និង/CC រមូរ/NN មួយ_ចំនួន/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034723: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ថង់/NN ក្រដាស/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos034724: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ថង់/NN ក្រដាស/NN សម្រាប់/IN តែ/RB របស់/NN ដែល/RPN ខ្ញុំ/PRO ទិញ/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034725: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ថង់/NN ខ្យល់/NN ?/? 
+btec-nict-pos034731: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ថ្នាំ/NN បំបាត់/VB_JJ ការ~ឈឺ_ចាប់/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034733: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ថ្នាំ/NN ពេទ្យ/NN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034738: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ថ្នាំ/NN លាង_សំអាត/VB_JJ ភ្នែក/NN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034739: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ថ្នាំ/NN វីតាមីន/NN ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos034741: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ថ្នាំ/NN អាស្ពីរីន/PN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034742: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ថ្នាំ/NN អាស្ពីរីន/PN ណា_មួយ/DT ដោយ/IN គ្មាន/RB វេជ្ជ_បញ្ជា/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034744: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ទម្រង់/NN លិខិត/NN បញ្ជាក់/VB_JJ បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos034746: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ទស្សនាវដ្តី/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034753: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ទឹក_ជ្រលក់/NN ម្ទេស/NN ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos034754: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ទឹក/NN ផ្លែ/NN ក្រូច/NN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034759: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB នំ/NN ខេក/PN ឈីស/NN មួយ/CD ចំណិត/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034767: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB បន្ទប់/NN ទេ/PA ?/? 
+btec-nict-pos034777: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB បឺរ/NN បន្ថែម/JJ ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos034778: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB បែប_បទ/NN ឥត/RB បង់/VB ពន្ធ/NN មួយ/CD ទេ/PA ?/? 
+btec-nict-pos034781: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ប័ណ្ណ/NN ប្រកាស/VB_JJ ចំនួន/NN ពីរ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034785: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ផែនទី/NN ទីក្រុង/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034792: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ផែនទី/NN រថ_យន្ត_ក្រុង/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034800: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ពែង/NN តែ/RB មួយ/CD ?/? 
+btec-nict-pos034803: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ពោត/NN លីង/VB_JJ កញ្ចប់/NN ធំ/JJ មួយ/CD ជាមួយ/IN បឺរ/NN ទេ/PA ?/? 
+btec-nict-pos034808: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ភួយ/NN មួយ/CD និង/CC ខ្នើយ/NN ?/? 
+btec-nict-pos034811: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ម៉ឺនុយ/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos034817: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB មួយ/CD សម្រាប់/IN វា/PRO ទេ/PA ?/? 
+btec-nict-pos034823: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB លិខិត/NN គ្រោះថ្នាក់/NN មួយ/CD ទេ/PA ?/? 
+btec-nict-pos034824: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB លិខិត/NN បញ្ជាក់/VB_JJ នូវ/IN ការ~លួច/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034825: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB លេខ/NN ទូរស័ព្ទ/NN របស់/IN គាត់/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034834: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB វា/PRO បាន/AUX បញ្ជូន/VB ទៅ_កាន់/IN អាសយ_ដ្ឋាន/NN នេះ/DT ?/? 
+btec-nict-pos034835: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB វា/PRO ផ្ញើ/VB ទៅ_កាន់/IN អាសយ_ដ្ឋាន/NN នេះ/DT ?/? 
+btec-nict-pos034836: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB វិក្កយបត្រ/NN របស់/IN ខ្ញុំ/PRO នៅ/IN យប់/NN នេះ/DT ដោយសារ_តែ/CC ខ្ញុំ/PRO នឹង/AUX ចាក_ចេញ/VB នៅ/IN ព្រឹក/NN ព្រហាម/JJ ថ្ងៃ_ស្អែក/NN ?/? 
+btec-nict-pos034843: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB សាច់/NN ផ្សេង/JJ ទៀត/RB ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos034850: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB សៀវភៅ/NN ទេសចរណ៍/NN កន្លែង/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos034853: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB សេចក្តី~ថ្លែង/NN ការ~ផ្លាស់_ប្ដូរ/NN រូបិយ_ប័ណ្ណ/NN ?/? 
+btec-nict-pos034860: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ស្រា_បៀរ/NN មួយ/CD ទេ/PA ?/? 
+btec-nict-pos034871: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB ហ្វីល/NN ពណ៌/NN ១/CD ដុំ/NN មាន/VB ៣៦/CD ?/? 
+btec-nict-pos034876: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB អាវ/NN ក្រៅ/JJ នេះ/DT សម្អាត/VB ស្ងួត/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034877: តើ/QT ខ្ញុំ/PRO អាច/VB មាន/VB អាសយ_ដ្ឋាន/NN អ៊ីម៉ែល/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034885: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB ?/? 
+btec-nict-pos034887: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos034900: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB ការ~តាំង_ពិព័រណ៍​/NN ពិសេស/JJ ជាមួយ/IN សំបុត្រ/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034901: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB ការ~ប្រកួត/NN បាល់_ទាត់/NN យប់/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034903: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB ការ~ប្រកួត/NN បេសបល/PN មួយ/CD នៅ/IN ឯ_ណា/PRO បាន/VCOM ?/? 
+btec-nict-pos034910: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB កាល_វិភាគ/NN ម៉ោង/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034911: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB កិច្ច~សន្យា/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034913: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB កុន/NN នៅ/IN ឯ_ណា/PRO បាន/VCOM ?/? 
+btec-nict-pos034920: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB គ្រប់/DT យ៉ាង/NN ជាមួយ/IN សំបុត្រ/NN នេះ/DT ឬ/IN ?/? 
+btec-nict-pos034921: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB គំនូរ/NN របស់/IN នៅ/IN កន្លែង_ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos034924: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB គំរូ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034931: តើ/QT ខ្ញុំ/PRO អាច/VB មើល_ឃើញ/VB អ្នក/PRO អាជ្ញា_ប័ណ្ណ/NN បើក_បរ/VB_JJ ទេ/PA ?/? 
+btec-nict-pos034933: តើ/QT ខ្ញុំ/PRO អាច/VB មើល_ឃើញ/VB អ្វី/PRO នៅ_ក្នុង/IN ដំណើរ/NN ទេសចរណ៍/NN ?/? 
+btec-nict-pos034940: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB តារាង/NN កម្មវិធី/NN ទូរទស្សន៍/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034942: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB តារាង/NN តម្លៃ/NN ឈ្នួល/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034947: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB ថា/IN តើ/QT អ្នក/PRO មាន/VB ម៉ូដ/NN អ្វី/PRO ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034952: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB ទំហំ/NN ពេញ/JJ របស់/IN សម្លៀកបំពាក់/NN ធ្វើ/VB_JJ ពី/IN សូត្រ/NN ទេ/PA ?/? 
+btec-nict-pos034954: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB នៅ/IN ជុំវិញ/IN នេះ/DT បាន/VCOM ?/? 
+btec-nict-pos034955: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB នៅ_លើ/IN ធ្នើ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034956: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB បញ្ជី/NN តម្លៃ/NN ជួល/VB ឡាន/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034961: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB បញ្ជី/NN រាយ/VB_JJ មុខ/NN បង្អែម/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034966: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB បណ្ណ/NN ទទួល/VB_JJ កាបូប/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034972: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB បន្ទប់/NN ផ្សេង/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034980: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB ភាពយន្ដ/NN ទើប/RB ចេញ/VB_JJ ថ្មី/RB នៅ/IN ទី_ណា/PRO ?/? 
+btec-nict-pos034981: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB ម៉ានុយ/NN ម្តង/RB ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034983: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB មួយ/CD នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034984: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB មួយ/CD នោះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034985: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB រថ_យន្ត/NN ដែល/RPN ត្រូវ_បាន/VB ប្រើ/VB របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos034988: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB របស់/NN នេះ/DT បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos034992: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB លិខិត/NN ឆ្លង/JJ ដែន/NN និង/CC ប័ណ្ណ/NN បើក_បរ/VB_JJ អន្តរ_ជាតិ/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035000: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB លិខិត/NN បញ្ជាក់/VB_JJ សុខភាព/NN ខ្ញុំ/PRO ផង/RB បាន/VCOM រឺ/IN ទេ/PA ?/? 
+btec-nict-pos035003: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB វត្ថុ/NN ដូច/JJ ដែល/RPN បាន/AUX បង្ហាញ/VB នៅ_ក្នុង/IN បង្អួច/NN ទេ/PA ?/? 
+btec-nict-pos035019: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB អត្រា/NN តម្លៃ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035021: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB អា/PRO នោះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035027: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB អាវ_យឺត/JJ នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035028: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB អាវ/NN ក្រៅ/JJ នោះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035030: តើ/QT ខ្ញុំ/PRO អាច/VB មើល/VB អាវ/NN ពណ៌/NN ប្រផេះ/JJ ក្នុង/IN ការ~បង្ហាញ/NN ក្បែរ/IN បង្អួច/NN នោះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035041: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB កញ្ចប់/NN អំណោយ/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035055: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB កាបូប/NN លុយ/NN ពី/IN អាវ_ធំ/NN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035056: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB កាបូប/NN ឥវ៉ាន់/NN របស់/IN ខ្ញុំ/PRO នៅ/IN កន្លែង/NN គោល_ដៅ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035081: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ក្រដាស/NN ក្នុង/IN បន្ទប់_ទឹក/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035092: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ចាន/NN នេះ/DT ចេញ/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035100: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ដូច_គ្នា/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035103: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB តុ/NN ជិត/JJ បង្អូច/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035114: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ថាស/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos035115: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ថ្នាំ/NN នៅ/IN ទី_នេះ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035118: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ទស្សនាវដ្តី/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035120: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ទស្សនាវដ្តី/NN មក/VB ទី_នេះ/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035130: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB នៅ/IN ផ្ទាល់/JJ បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035135: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB បង្អែម/NN អោយ/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035137: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB បណ្ណ/NN បញ្ចុះ/VB_JJ តម្លៃ/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035147: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ប្រាក់/NN សង/VB មក_វិញ/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035149: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ប័ណ្ណ/NN ឬ/IN អ្វី/PRO ខ្លះ/DT ទេ/PA ?/? ពេល/NN ក្រោយ/JJ នឹង/AUX ល្អ/JJ ជាង/RB នេះ/DT 
+btec-nict-pos035150: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ប័ណ្ណ/NN គូប៉ុង/NN នៅ/IN ឯ_ណា/PRO បាន/VCOM ?/? 
+btec-nict-pos035157: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ផែនទី/NN សំរាប់/IN កាល_វិភាគ/NN ផ្លូវ/NN ដែក/NN នៅ/IN ឯ_ណា/PRO បាន/VCOM ?/? 
+btec-nict-pos035166: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ភេសជ្ជៈ/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035167: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ភេសជ្ជៈ/NN អ្វី/PRO ជូន/IN លោក/PRO ពិសារ/VB មុន/IN អាហារ/NN ពេល_ល្ងាច/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035170: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ម៉ោង/NN ដប់/CD កន្លះ/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035173: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB មួយ/CD ក្នុង/IN ចំណោម/NN កូន/NN សៀវភៅ/NN ផ្សព្វផ្សាយ/VB_JJ ទាំង_នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035182: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB មេរៀន/NN មុជ_ទឹក/VB_JJ ក្នុង/IN បាត/NN សមុទ្រ/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035194: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB របស់/NN នេះ/DT ទៅ/IN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035195: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB របស់/NN នេះ/DT ទៅ/IN ប្រទេស/NN ជប៉ុន/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035200: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB របស់/NN របស់/IN ខ្ញុំ/PRO ពី/IN ប្រអប់/NN សុវត្ថិ^ភាព/NN ឬ/IN ទេ/PA ?/? 
+btec-nict-pos035206: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB លុយ/NN អាប់/VB របស់/IN ខ្ញុំ/PRO បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035211: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB វ៉ាលី/NN ពី/IN យន្ត_ហោះ/NN ៨២៨/CD នៅ/IN ទី_ណា/PRO ?/? 
+btec-nict-pos035212: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB វា/PRO ក្នុង/IN តម្លៃ/NN បី/CD ដុល្លារ/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035233: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB វា/PRO ឥលូវ/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035236: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB វិក័យបត្រ/NN របស់/IN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035246: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ស្រា/NN ផលិត/VB ដោយ/IN ហាង/NN មួយ/CD ដប/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035253: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB សំបុត្រ/NN ប្រើ/VB ថ្ងៃ/NN ក្រោយ/IN ប្រសិន_បើ/CC ភ្លៀង/NN ?/? 
+btec-nict-pos035256: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB សំបុត្រ/NN សម្រាប់/IN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035257: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB សំបុត្រ/NN អ្នក~ធ្វើ_ដំណើរ/NN ទៀងទាត់/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035261: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB ឡាន/NN ទៅ/VB ដាក់/VB នៅ/IN លូអេនជីលេស/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035267: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB អា/PRO នេះ/DT ចេញ/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035268: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB អា/PRO នេះ/DT ឡើង/VB លើ/IN យន្ត_ហោះ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035277: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB អាហារ/NN ពេល_ថ្ងៃ/NN ឥឡូវ_នេះ/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035278: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB អាហារ/NN ពេល_ព្រឹក/NN ឥឡូវ_នេះ/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035279: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB អាហារ/NN ពេល_យប់/NN បន្តិច/JJ ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035283: តើ/QT ខ្ញុំ/PRO អាច/VB យក/VB អីវ៉ាន់/NN ខ្ញុំ/PRO បាន/VCOM ឬ/IN ទេ/PA ?/? 
+btec-nict-pos035298: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB នៅ/IN ណា/PRO ?/? 
+btec-nict-pos035304: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB កន្លែង/NN លក់/VB_JJ ស្បែក_ជើង/NN បុរស/NN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035305: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB កន្លែង/NN អង្គុយ/VB_JJ មួយ/CD នៅ/IN ផ្នែក/NN មិន/RB ជក់/VB បារី/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035310: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ក្លឹប/NN ហ្សាស/PN បាន/VCOM នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035318: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ជិះ/VB ឡាន_ក្រុង/NN នេះ/DT នៅ/IN កន្លែង_ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos035330: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ទិញ/VB មួក/NN នៅ/IN កន្លែង_ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos035336: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ទិញ/VB សំបុត្រ/NN ឡាន_ក្រុង/NN នៅ/IN ឯ_ណា/PRO បាន/VCOM ?/? 
+btec-nict-pos035340: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ទូរស័ព្ទ/NN សាធារណៈ/JJ នៅ/IN ឯ_ណា/PRO បាន/VCOM ?/? 
+btec-nict-pos035343: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB បាន/VCOM សំបុត្រ/NN របស់/IN ខ្ញុំ/PRO បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035344: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB បុគ្គលិក/NN ក្រុមហ៊ុន/NN អាកាស_ចរណ៍/NN នេះ/DT បាន/VCOM ?/? 
+btec-nict-pos035346: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ប្រដាប់/NN ចាក់_សោរ/VB_JJ ដោយ/IN ប្រើ/VB កាក់/NN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035347: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ប្រអប់/NN សំបុត្រ/NN នៅ/IN ឯ_ណា/PRO ទៅ/PA ?/? 
+btec-nict-pos035351: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ផែនទី/NN ផ្លូវ/NN រថ_យន្ត_ក្រុង/NN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035352: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ផែនទី/NN ផ្លូវ/NN រថ_យន្ត_ក្រុង/NN បាន/VCOM នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035354: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ផ្សារ_ទំនើប/NN នៅ/IN កន្លែង_ណា/PRO ?/? 
+btec-nict-pos035366: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB រថ_យន្ត_ក្រុង/NN ទៅ_កាន់/IN ទីក្រុង/NN ញ៉ូវយ៉ក/PN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035374: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB វត្ថុ_អនុស្សាវរីយ៍/NN នៅ/IN ទី_ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos035376: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB វា/PRO នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035378: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB វេជ្ជ_បណ្ឌិត/NN ដែល/RPN អាច/VB និយាយ/VB ភាសា/NN ជប៉ុន/PN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035384: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ស្រា_បៀរ៍/NN កន្លែង/NN ត្រជាក់/JJ ?/? 
+btec-nict-pos035387: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB សំបុត្រ/NN លក់/VB ជា_មុន/RB នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035391: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ហាង/NN លក់/VB_JJ គ្រឿង/NN ម្សៅ/NN បាន/VCOM នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035393: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ហាង/NN សំភារៈ/NN ភ្នែក/NN នៅ/IN ឯ_ណា/PRO បាន/VCOM ?/? 
+btec-nict-pos035394: តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ឡាន/NN តាក់ស៊ី/NN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035405: តើ/QT ខ្ញុំ/PRO អាច/VB រក្សា_ទុក/VB របស់/NN មាន/VB_JJ តម្លៃ/NN របស់/IN ខ្ញុំ/PRO នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035411: តើ/QT ខ្ញុំ/PRO អាច/VB របស់/NN មាន/VB_JJ តំលៃ/NN ដែល/RPN អ្នក/PRO រក្សា/VB វិញ/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035413: តើ/QT ខ្ញុំ/PRO អាច/VB រាយ_ការណ៍/VB មួយ/CD ពី/IN គ្រោះថ្នាក់/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035428: តើ/QT ខ្ញុំ/PRO អាច/VB រាំ/VB ជាមួយ/IN របស់/IN ប្រពន្ធ/NN អ្នក/PRO ?/? 
+btec-nict-pos035431: តើ/QT ខ្ញុំ/PRO អាច/VB ល/VB ខោ/NN ខូយប៊យ/PN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035434: តើ/QT ខ្ញុំ/PRO អាច/VB ល/VB ខោ_អាវ/NN សម្រាប់/IN រដូវ/NN ផ្កា/NN រីក/VB_JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035451: តើ/QT ខ្ញុំ/PRO អាច/VB លុប_ចោល/VB នូវ/IN ការ~កក់/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035457: តើ/QT ខ្ញុំ/PRO អាច/VB លើក/NN សំបុត្រ/NN នៅ/IN ថ្ងៃ/NN នេះ/DT បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035460: តើ/QT ខ្ញុំ/PRO អាច/VB លេង/VB កីឡា/NN វាយ/VB_JJ កូន/NN បាល់/NN នៅ/IN រសៀល/NN នេះ/DT ?/? 
+btec-nict-pos035466: តើ/QT ខ្ញុំ/PRO អាច/VB លេង/VB នៅ/IN ថ្ងៃ_ស្អែក/NN ទេ/PA ?/? 
+btec-nict-pos035469: តើ/QT ខ្ញុំ/PRO អាច/VB លេង/VB នៅ/IN ឯ_ណា/PRO បាន/VCOM ?/? 
+btec-nict-pos035474: តើ/QT ខ្ញុំ/PRO អាច/VB លេង/VB ល្បែង/NN បាន/VCOM នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos035480: តើ/QT ខ្ញុំ/PRO អាច/VB សង/RB ទៅ/VB វិញ/RB នៅ/IN ទីក្រុង/NN ផ្សេង/JJ បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035485: តើ/QT ខ្ញុំ/PRO អាច/VB សម្អាត/VB ផ្ទះ/NN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035486: តើ/QT ខ្ញុំ/PRO អាច/VB សរសេរ/VB ឈ្មោះ/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA 
+btec-nict-pos035490: តើ/QT ខ្ញុំ/PRO អាច/VB សរុប/JJ បាន/VCOM ទេ/PA ?/? ខ្ញុំ/PRO អាច/VB ទទួល_បាន/VB ផែនទី/NN ផ្លូវ/NN ក្រោម/IN ដី/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035491: តើ/QT ខ្ញុំ/PRO អាច/VB ស៊ើប_អង្កេត/VB នៅ_ក្នុង/IN វា/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035494: តើ/QT ខ្ញុំ/PRO អាច/VB សាក/VB ក្រែម/NN លាប/VB_JJ មាត់/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035496: តើ/QT ខ្ញុំ/PRO អាច/VB សាក/VB ទឹក_អប់/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos035499: តើ/QT ខ្ញុំ/PRO អាច/VB សាក/VB ទំហំ/NN ធំ/JJ ជាង/RB នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035503: តើ/QT ខ្ញុំ/PRO អាច/VB សាក/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035517: តើ/QT ខ្ញុំ/PRO អាច/VB សាក_ល្បង/VB នេះ/DT នៅ_លើ/IN ស្បែក/NN របស់/IN ខ្ញុំ/PRO ?/? 
+btec-nict-pos035527: តើ/QT ខ្ញុំ/PRO អាច/VB សាក_ល្បង/VB សំលៀកបំពាក់/NN ដទៃ/JJ ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035529: តើ/QT ខ្ញុំ/PRO អាច/VB សាក/VB វា/PRO នៅ_លើ/IN កាត/NN ប្រេស/PN អាមេរិច/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035534: តើ/QT ខ្ញុំ/PRO អាច/VB សាក/VB ស្បែក_ជើង/NN ទាំង_នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035536: តើ/QT ខ្ញុំ/PRO អាច/VB សាក/VB ស្បែក_ជើង/NN រត់/VB_JJ កីឡា/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035548: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កន្លែង/NN ទំនេរ/JJ ដែល/RPN ល្អ/JJ បំផុត/RB សំរាប់/IN មនុស្ស/NN បី/CD នាក់/M បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035551: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កន្លែង/NN សម្រាប់/IN តែ/RB កាហ្វេ/NN បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos035553: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កន្លែង/NN សំរាប់/IN អ្នក/PRO ជក់/VB បារី/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035560: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កន្សែង/NN បន្ថែម/JJ ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035564: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កន្សែង/NN ខ្លះ/DT បន្ថែម/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035585: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កាស_ស្តាប់/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035586: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កាសែត/NN ជប៉ុន/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035593: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កាហ្វេ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035601: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កូន/NN សៀវភៅ/NN ណែនាំ/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035605: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កូន/NN សៀវភៅ/NN ព័ត៌មាន/NN ស្តី_អំពី/IN ការ~ធ្វើ_ដំណើរ/NN ទស្សនា/NN កំសាន្ត/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035608: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កូន_សោរ/NN បន្ទប់/NN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035610: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កូន_សោ/NN របស់/IN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035611: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កូន_សោរ/NN បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos035614: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កែវ/NN ទឹក/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035616: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កៅអី/NN នៅ_ជិត/IN បង្អួច/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035617: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB កៅអី/NN នៅ_ជិត/IN ផ្លូវ/NN ដើរ/VB_JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035629: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ក្រដាស/NN ឬ/IN អ្វី/PRO ផ្សេង/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035633: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ក្រដាស/NN ស្តី_អំពី/IN ដំណើរ/NN ក្នុង/IN ទីក្រុង/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035639: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ខិតប័ណ្ណ/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035640: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ខ្ចី/VB កូន_សោរ/NN មួយ/CD ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035641: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ខ្ចី/VB ទូរស័ព្ទ/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035645: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ខ្ចី/VB សោរ/NN មេ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035646: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ខ្ចី/VB អង្គុលីលេខ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035647: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ខ្ចី/VB អ្វី/PRO ម៉្យាង/PRO ដើម្បី/IN យក_មក/VB សរសេរ/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035650: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ខ្នើយ/NN មួយ/CD ថែម/JJ ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035654: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB គណនី/NN លំអិត/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035659: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ចង្កឹះ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035670: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ចាន/NN មួយ/CD ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035673: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ចូល/VB ទី_នោះ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035687: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ឈ្មោះ/NN និង/CC លេខ/NN ទូរស័ព្ទ_ដៃ/NN គូ/NN ដែល/RPN អ្នក/PRO ចង់/VB ទូរស័ព្ទ/VB ទៅ/IN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035692: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ឈ្មោះ/NN និង/CC លេខ/NN ជើង_ហោះ_ហើរ/NN របស់/IN អ្នក/PRO បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035701: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ឈ្មោះ/NN អ្នក/PRO និង/CC លេខ/NN ទូរសព្ទ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035707: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ដប/NN ដាក់/VB ទឹក/NN ក្តៅ/JJ មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035712: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ដូរ/VB សហ្វវែ/PN ដែល/RPN ស៊ី/VB គ្នា/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035713: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ដែកកេស/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035717: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB តាក់ស៊ី/NN អោយ/IN ឈប់/VB បាន/VCOM ទេ/PA នៅ_លើ/IN ផ្លូវ/NN នេះ/DT ?/? 
+btec-nict-pos035718: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB តារាង/NN កាល_វិភាគ/NN ឡាន_កុ្រង/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035722: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB តុ/NN នៅ_ជិត/IN បង្អូច/NN បាន/VCOM ទេ/PA ?/? នេះ/DT យប់/NN ចុង_ក្រោយ/JJ នៅ/IN ញ៉ូវយ៉ក/PN ដូច្នេះ/RB ខ្ញុំ/PRO ចូល_រួម/VB មើល/VB ទិដ្ឋ^ភាព/NN នៃ/IN ទីក្រុង/NN 
+btec-nict-pos035725: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB តុ/NN មួយ/CD នៅ_ក្បែរ/IN ឆាក/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035730: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB តែ/RB ទឹក_កក/NN ជំនួស/JJ អោយ/IN កាហ្វេ/NN ទឹក_កក/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035738: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ថង់/NN ប្រាំ/CD ?/? 
+btec-nict-pos035741: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ថង់/NN រូប/NN កូន/NN ឆ្កែ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035742: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ថង់/NN សម្រាប់/IN ដាក់/VB ផលិត_ផល/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035753: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ថ្នាំ/NN ឈឺ/JJ ក្បាល/NN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035756: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ថ្នាំ/NN បញ្ចុះ/VB_JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035760: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ថ្នាំ/NN បំបាត់/VB_JJ ការ~ឈឺ_ចាប់/NN មួយ/CD បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035783: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទស្សនាវដ្ដី/NN ឬ/IN អ្វី/PRO ផ្សេង/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035793: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក/NN កូកាកូឡា/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035795: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក/NN ក្តៅ/JJ បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035797: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក_ក្រូច/NN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035802: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក_ឃ្មុំ/NN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035806: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក_ដោះ_គោ/NN ជូរ/JJ ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035808: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក/NN ថែម/JJ ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035812: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក/NN ប៉េងបោះ/NN ថែម/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035814: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក/NN ផ្លែ_ឈើ/NN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035820: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក/NN មួយ/CD កែវ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035823: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក/NN សុទ្ធ/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035824: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទឹក/NN សុទ្ធ/JJ មាន/VB_JJ ជាតិ/NN ហ្គាស/NN មួយ/CD ដប/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035827: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទៅ/VB ទឹក_កក/NN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035829: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ទំរង់/NN ប្រកាស/VB ពន្ធ/NN គយ/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035832: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB នាម_ប័ណ្ណ/NN និង/CC អាសយ_ដ្ឋាន/NN របស់/IN សណ្ឋាគារ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035838: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB នំប៉័ង/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035840: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB នំបុ័ង/NN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035842: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB នំបុ័ង/NN អាំង/VB ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035854: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB បន្ទប់/NN ដែល/RPN មាន/VB អាង/NN ងូត_ទឹក/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035856: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB បាយ/NN ជំនួស/JJ នំប៉័ង/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035861: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB បែនអេត/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035862: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB បែប_បទ/NN ទូរលេខ/NN ទៅ/IN ក្រៅ/IN ប្រទេស/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035870: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ប្រើ/VB ទូរសព្ទ/NN របស់/IN អ្នក/PRO បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos035875: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ប័ណ្ណ/NN សណ្ឋាគារ/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035877: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ប័ណ្ណ/NN អាជីវកម្ម/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035880: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ផែនទី/NN ខ្លះ/DT និង/CC សៀវភៅ/NN ណែនាំ/VB ពី/IN ទីក្រុង/NN នេះ/DT បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035890: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ផែនទី/NN ផ្លូវ/NN ក្រោម/IN ដី/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035899: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ផែនទី/NN ព័ត៌មាន/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035901: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ផែនទី/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035911: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ពិនិត្យ/VB ចូល/PA មុន/IN បាន/VCOM ទេ/PA ដោយសារ/CC ខ្ញុំ/PRO យឺត/JJ ជើង_ហោះ_ហើរ/NN របស់/IN ខ្ញុំ/PRO ហើយ/RB ?/? 
+btec-nict-pos035912: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ពិនិត្យ_មើល/VB បន្ទប់/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035913: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ពេល/NN ពីរ/CD បី/CD នាទី/NN ទេ/PA ?/? 
+btec-nict-pos035929: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ភួយ/NN មួយ/CD ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035947: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មួយ/CD ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035950: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB កាត/NN ចុះ/VB ចេញ_ពី/IN យន្ត_ហោះ/NN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035957: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB ក្រែម/NN លាប/VB_JJ បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035959: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB ខ្សែ/NN ធ្វើ_ដំណើរ/VB_JJ របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035961: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB ជំនួយ/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035962: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB ដៃ_ខ្មៅ/NN គូរ/VB_JJ ត្របក_ភ្នែក/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035964: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB តារាង/NN ធ្វើ_ដំណើរ/VB_JJ របស់/IN រថ_ភ្លើង/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos035969: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB ទីតាំង/NN កន្លែង/NN អង្គុយ/VB_JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035971: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB នូវ/IN វិក្ក័យបត្រ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035974: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB បញ្ជី/NN មុខ/NN ម្ហូប/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035976: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB បញ្ជី/NN រាយ/JJ ឈ្មោះ/NN ម្ហូប/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035980: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB បញ្ជី/NN ស្រា/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035991: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB ប័ណ្ណ/NN បើក_បរ/VB_JJ របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035992: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB ប័ណ្ណ/NN បើក_បរ/VB_JJ អន្តរ_ជាតិ/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035996: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB មឺនុយ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos035997: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB របស់/NN ផ្សេង/JJ ៗ/DBL បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036002: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB លិខិត/NN ឆ្លង/JJ ដែន/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036014: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB អត្តលេខ/NN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036016: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB អា/PRO ថោក/JJ ជាង/RB នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036017: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មើល/VB អា/PRO ម៉ូត/NN ផ្សេង/JJ ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036018: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB មេ/NN ស្ករ/NN សិប្បនិមិត្ត/JJ មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036022: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ម្ហូប/NN ដូច_ជា/IN តុ/NN មួយ/CD នោះ/DT បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos036025: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB យក/VB បង្កាន់_ដៃ/NN បញ្ជាក់/VB_JJ បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos036027: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB យក/VB រថ_យន្ត/NN អ្នក/PRO ជិះ/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036029: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB របស់/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036030: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB របស់/NN មាន/VB_JJ តម្លៃ/NN ខ្ញុំ/PRO វិញ/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036034: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB របាយ_ការណ៍/NN គ្រោះថ្នាក់/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos036038: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB របាយ_ការណ៍/NN លទ្ធផល/NN ពិនិត្យ/VB_JJ ជម្ងឺ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036052: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB លិខិត/NN បញ្ជាក់/VB_JJ ពី/IN ចោរកម្ម/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos036055: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB លិខិត/NN បញ្ជាក់/VB_JJ អំពី/IN ហេតុ_ការណ៍/NN គ្រោះថ្នាក់/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036064: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB លុយ/NN សុទ្ធ/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036065: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB លុយ/NN អាប់/VB ជា/IN យេន/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos036067: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB លេខ/NN កក់/VB របស់/IN អ្នក/PRO បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos036068: តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB លេខ/NN ក្រុមហ៊ុន/NN សាជីវកម្ម/NN នៅ/IN មហា_វិថី/NN លេខ/NN ប្រាំ_មួយ/CD បាន/VCOM ដែរ/RB ទេ/PA ?/? 

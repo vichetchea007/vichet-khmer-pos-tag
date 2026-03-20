@@ -1,0 +1,95 @@
+btec-nict-pos014801: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ចូល_រួម/VB 
+btec-nict-pos014802: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB លេង/VB ញូវយ៉ក/PN ឈីខាហ្គូ/PN ញូវ/PN អកលាន/PN និង/CC ឡូស/PN អេនជីឡេស/PN 
+btec-nict-pos014803: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB លេង/VB កំពង់_ឆ្នាំង/PN បន្ទាប់_ពី/IN ក្រគរ/PN
+btec-nict-pos014804: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB លេង/VB កូន_ស្រី/NN និង/CC ចៅ/NN ស្រី/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos014805: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB លេង/VB ខាង_កើត/NN វ័រ/PN 
+btec-nict-pos014806: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB លេង/VB ប្រទេស/NN កាណាដា/PN បន្ទាប់_ពី/IN ចាក_ចេញ/VB ពី/IN សហ_រដ្ឋ/NN អាមេរិក/PN 
+btec-nict-pos014807: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB លេង/VB ប្រទេស/NN ម៉ិកស៊ិក/PN មួយ/CD រយៈ_ពេល/NN ខ្លី/JJ 
+btec-nict-pos014808: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB លេង/VB មិត្ត_ភក្តិ/NN នៅ/IN កំពត/PN
+btec-nict-pos014809: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB លេង/VB មិត្ត_ភក្តិ/NN របស់/IN ខ្ញុំ/PRO នៅ/IN ញូវយ៉ក/PN 
+btec-nict-pos014810: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB លេង/VB អ្នក/PRO ឆាប់/RB ៗ/DBL នេះ/DT 
+btec-nict-pos014811: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB លេង/VB ក្រចេះ/PN
+btec-nict-pos014812: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB វិញ/RB តាម/IN ផ្លូវ_គោក/NN 
+btec-nict-pos014813: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB វិញ/RB នៅ/IN ថ្ងៃ_ទី/NN ម្ភៃ/CD ប្រាំ_ពីរ/CD ខែ_វិច្ឆិកា/PN 
+btec-nict-pos014814: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB វិញ/RB 
+btec-nict-pos014815: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB សម្រាប់/IN អាវ_យឺត/JJ មួយ/CD 
+btec-nict-pos014816: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB សាន់តា/PN មូនីកា/PN នា/IN ថ្ងៃ/NN នេះ/DT 
+btec-nict-pos014817: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB សាន់ហ្វ្រាន់ស៊ីស្កូ/PN នៅ/IN ថ្ងៃ_ស្អែក/NN 
+btec-nict-pos014818: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB សាន់ហ្វ្រាន់ស៊ីស្កូ/PN បន្ទាប់/JJ ទៀត/RB 
+btec-nict-pos014819: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB សាន់ហ្វ្រាន់ស៊ីស្កូ/PN 
+btec-nict-pos014820: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB សារមន្ទីរ/NN វីតនី/PN នៃ/IN វិចិត្រ/JJ សិល្បៈ/NN អាមេរិច/PN 
+btec-nict-pos014821: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB សាលា/NN ច្បាប់/NN 
+btec-nict-pos014822: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB សាលា/NN ភាសា/NN នៅ/IN ថ្ងៃ/NN នេះ/DT 
+btec-nict-pos014823: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB សិក្សា/VB នៅ/IN សាលា_រៀន/NN ភាសា/NN 
+btec-nict-pos014824: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ស្នាក់/VB នៅ/IN កោះ/NN ហាវៃ/PN រយៈ_ពេល/NN ពីរ/CD សប្ដាហ៍/NN 
+btec-nict-pos014825: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ស្នាក់/VB នៅ/IN ផ្ទះ/NN របស់/IN មិត្ត_ភ័ក្ត្រ/NN ខ្ញុំ/PRO 
+btec-nict-pos014826: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ស្នាក់/VB នៅ/IN ហាវៃ/PN ៥/CD ថ្ងៃ/NN 
+btec-nict-pos014827: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ស្នាក់/VB នៅ/IN ឯ/IN សណ្ឋាគារ/NN ផាក/PN ហូថែល/NN 
+btec-nict-pos014828: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ហាង/NN លក់/VB_JJ ទំនិញ/NN 
+btec-nict-pos014829: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ហើយ/RB យក/VB តារាង/NN តំលៃ/NN 
+btec-nict-pos014830: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ហើយ/RB យក/VB វា/PRO ឥឡូវ_នេះ/RB 
+btec-nict-pos014831: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ហើយ/RB សួរ/VB គាត់/PRO 
+btec-nict-pos014832: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB អគារ/NN នៃ/IN ទីក្រុង/NN ឡុងដ៍/PN 
+btec-nict-pos014833: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB អង្គុយ/VB លេង/VB ផ្លូវ/NN មួយ/CD 
+btec-nict-pos014834: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ឥឡូវ_នេះ/RB 
+btec-nict-pos014835: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB 
+btec-nict-pos014836: ខ្ញុំ/PRO នឹង/AUX ទំនេរ/JJ បន្ទាប់_ពី/IN ហូប/VB អាហារ/NN ថ្ងៃ_ត្រង់/NN 
+btec-nict-pos014837: ខ្ញុំ/PRO នឹង/AUX ទះ/VB កំភ្លៀង/NN អ្នក/PRO 
+btec-nict-pos014838: ខ្ញុំ/PRO នឹង/AUX ធានា/VB អោយ/IN បាន/VCOM ថា/IN កាបូប/NN អ្នក/PRO នឹង/AUX នៅ/VB ទី_នោះ/RB 
+btec-nict-pos014839: ខ្ញុំ/PRO នឹង/AUX ធីងធោង/JJ មិន/RB ខាន/RB ថ្ងៃ_ស្អែក/NN 
+btec-nict-pos014840: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ការ~កក់/NN ម្តង/RB ទៀត/RB បន្ទាប់_ពី/IN ឆែក_មើល/VB កាល_វិភាគ/NN របស់/IN ខ្ញុំ/PRO រួច/RB 
+btec-nict-pos014841: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ការ~កក់/NN សម្រាប់/IN 
+btec-nict-pos014842: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ការ~កក់/NN សំរាប់/IN ដប់/CD 
+btec-nict-pos014843: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ការ~កក់/NN សំរាប់/IN មនុស្ស/NN ពីរ/CD នាក់/M សំរាប់/IN ដំណើរ_កំសាន្ត/NN នេះ/DT 
+btec-nict-pos014844: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ការ~កម្សាន្ត/NN មួយ_ចំនួន/DT នៅ_ក្នុង/IN ទីក្រុង/NN នៅ/IN ថ្ងៃ_ស្អែក/NN 
+btec-nict-pos014845: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ការ~ឆែក_មើល/NN អោយ/IN 
+btec-nict-pos014846: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ការ~ណាត់_ជួប/NN សម្រាប់/IN ថ្ងៃ/NN នេះ/DT 
+btec-nict-pos014847: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ការ~ទាក់ទង/NN 
+btec-nict-pos014848: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ការ~ពិចារណា/NN 
+btec-nict-pos014849: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ការ~រាយការណ៍/NN ទៅ/VB "/SYM ភ្នាក់ងារ/NN ពិនិត្យ/VB អតិថិជន/NN "/SYM 
+btec-nict-pos014850: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ដូច_នេះ/RB 
+btec-nict-pos014851: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB ដូច/JJ អ្វី/PRO ដែល/RPN អ្នក/PRO និយាយ/VB 
+btec-nict-pos014852: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_ដំណើរ_កំសាន្ត/VB 
+btec-nict-pos014853: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_ដំណើរ/VB ជាមួយ/IN មិត្ត_ភ័ក្តិ/NN របស់/IN ខ្ញុំ/PRO ម្នាក់/DT 
+btec-nict-pos014854: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_ដំណើរ/VB ជុំវិញ/IN ហ្នឹង/DT 
+btec-nict-pos014855: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_ដំណើរ/VB ជុំវិញ/IN អឺរ៉ុប/PN 
+btec-nict-pos014856: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_ដំណើរ/VB ដោយ/IN ថ្មើ_ជើង/NN ឬ/IN ដោយ/IN តាក់ស៊ី/NN 
+btec-nict-pos014857: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_ដំណើរ/VB តាម/IN ៕/KAN 
+btec-nict-pos014858: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_ដំណើរ/VB នៅ/IN ទូទាំង/DT ប្រទេស/NN អាមេរិក/PN និង/CC ស្នាក់/VB នៅ/IN សណ្ឋាគារ/NN ម៉ូតែល/NN ជិត/JJ លំនៅ/NN និង/CC ឯក_ជន/NN នានា/DT ប្រសិន_បើ/CC ខ្ញុំ/PRO ពិត_ជា/RB មាន/VB សំណាង/NN 
+btec-nict-pos014860: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_ដំណើរ/VB ម្តុំ/PRO នេះ/DT
+btec-nict-pos014861: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB តេស/VB ឈាម/NN ឲ្យ/VB អ្នក/PRO 
+btec-nict-pos014863: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB នំប៉័ង/NN សាន់វ៉ិច/PN ញ៉ាំ/VB 
+btec-nict-pos014864: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB បាន/VCOM ល្អ/JJ បំផុត/RB របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos014865: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB បើសិន/CC អ្នក/PRO ចង់/VB 
+btec-nict-pos014866: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_ពុត/VB ជា/VB ខ្ញុំ/PRO មិន/RB បាន/AUX ឮ/VB ថា/IN 
+btec-nict-pos014867: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB វា/PRO បន្ទាប់_មក/RB 
+btec-nict-pos014868: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB វា/PRO ខណៈ_ពេល/NN ដែល/RPN ខ្ញុំ/PRO កំពុង/AUX ឈរ/VB នៅ_ក្នុង/IN បន្ទាត់/NN 
+btec-nict-pos014869: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB វា/PRO ខ្លួន_ខ្ញុំ/PRO
+btec-nict-pos014870: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB វា/PRO តាម/IN វិធី/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos014871: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB វា/PRO ភ្លាម/RB ហើយ/RB រហ័ស/JJ 
+btec-nict-pos014872: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB វា/PRO ម្តង/RB ទៀត/RB ?/? 
+btec-nict-pos014873: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB វា/PRO ម្តង/RB ទៀត/RB 
+btec-nict-pos014875: ខ្ញុំ/PRO នឹង/AUX ធ្វើ/VB អញ្ចឹង/RB 
+btec-nict-pos014876: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_អោយ/VB ហើយ/RB នៅ/IN ត្រឹម/IN ថ្ងៃ_ព្រហស្បត្តិ៍/PN 
+btec-nict-pos014878: ខ្ញុំ/PRO នឹង/AUX ចម្លង/VB ចំនួន/NN បី/CD ច្បាប់/NN 
+btec-nict-pos014879: ខ្ញុំ/PRO នឹង/AUX ធ្វើ_ដំណើរ/VB តាម/IN ជើង_ហោះ_ហើរ/NN លេខ/NN សូន្យ/CD សូន្យ/CD មួយ/CD ទៅ_កាន់/IN ក្រុង/NN តូក្យូ/PN 
+btec-nict-pos014881: ខ្ញុំ/PRO នឹង/AUX នាំ/VB កាំបិត/NN និង/CC សម/NN ទៅ/IN ផ្ទះ/NN ជា/IN វត្ថុ_អនុស្សាវរីយ៍/NN
+btec-nict-pos014882: ខ្ញុំ/PRO នឹង/AUX នាំ_ផ្លូវ/VB អ្នក/PRO 
+btec-nict-pos014883: ខ្ញុំ/PRO នឹង/AUX នាំ_យក/VB ម្ហូប/NN 
+btec-nict-pos014884: ខ្ញុំ/PRO នឹង/AUX នាំ_យក/VB វា/PRO នៅ/IN ខាង_ស្ដាំ/NN ទៅ/VB ឆ្ងាយ/JJ 
+btec-nict-pos014885: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ដើរ_លេង/VB ម្តុំ/PRO តូក្យូ/PN 
+btec-nict-pos014886: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ_កាន់/IN កន្លែង/NN អង្គុយ/VB_JJ របស់/IN អ្នក/PRO 
+btec-nict-pos014887: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ_កាន់/IN មន្ទីរ_ពេទ្យ/NN 
+btec-nict-pos014888: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ/IN ការិយាល័យ/NN ប៉ូលីស/NN 
+btec-nict-pos014889: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ/IN កៅអី/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos014890: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ/IN ទី_នោះ/NN 
+btec-nict-pos014891: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ/IN បន្ទប់/NN របស់/IN អ្នក/PRO 
+btec-nict-pos014892: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ/IN ផ្ទះ/NN នៅ_ក្នុង/IN ឡាន/NN ខ្ញុំ/PRO 
+btec-nict-pos014893: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ/IN ពេទ្យ/NN ផ្នែក/NN រោគ/NN ស្ត្រី/NN ដ៏/RB ល្អ/JJ បំផុត/RB នៅ/IN ទីក្រុង/NN 
+btec-nict-pos014894: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ/IN សណ្ឋាគារ/NN 
+btec-nict-pos014895: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ_កាន់/IN ភោជនីយ_ដ្ឋាន/NN ដ៏/RB ល្អ/JJ មួយ/CD 
+btec-nict-pos014896: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO នៅ/IN ទី_នោះ/NN ប្រសិន_បើ/CC អ្នក/PRO ចង់_បាន/VB 
+btec-nict-pos014897: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO មើល/VB នៅ/IN ជុំវិញ/IN ផ្ទះ/NN 
+btec-nict-pos014898: ខ្ញុំ/PRO នឹង/AUX និយាយ/VB ទៅ_កាន់/IN អ្នក/PRO នៅ/IN ពេល/NN ក្រោយ/JJ 
+btec-nict-pos014899: ខ្ញុំ/PRO នឹង/AUX និយាយ/VB 
+btec-nict-pos014900: ខ្ញុំ/PRO នឹង/AUX នឹក/VB អ្នក/PRO មិន/RB ខាន/RB 

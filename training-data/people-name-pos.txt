@@ -1,0 +1,7 @@
+story-wiki-7-3menargument-pos000001: មាន/VB និទាន/NN មួយ/CD ថា/IN :/SYM មាន/VB បុរស/NN ៣/CD នាក់/M វិវាទ/NN ជជែក/VB ប្រកែក/VB ដណ្ដើម/VB ដំណេក/NN គ្នា/PRO ចង់/VB ដេក/VB កណ្ដាល/JJ តែ/RB រៀង/DT ខ្លួន/PRO ។/KAN 
+story-wiki-7-3menargument-pos000002: បុរស/NN ទាំង/DT ៣/CD នាក់/M នោះ/DT ក្រវើន/VB តែ/RB ១/CD ប្រកែក/VB ជជែក_គ្នា/VB ទៅ_វិញ_ទៅ_មក/RB ក៏/RB ខាន/RB បាន/AUX ដេក/VB យប់/NN នោះ/DT ។/KAN 
+story-wiki-7-3menargument-pos000003: លុះ/IN ព្រឹក_ឡើង/NN ក៏/RB នាំ_គ្នា/RB ទៅ/VB រក/VB ចៅក្រម/NN ប្ដឹង/VB ដោយ/IN ដំណើរ/NN ទីទៃ/JJ ៗ/DBL ។/KAN 
+story-wiki-7-3menargument-pos000004: ចៅក្រម/NN ពិចារណា/VB ក្ដី/NN នេះ/DT ពុំ/RB ដាច់_ស្រេច/RB ក៏/RB នាំ/VB បុរស/NN ទាំង/DT ៣/CD នាក់/M ទៅ/IN ក្រាប_បង្គំ_ទូល/VB ព្រះ~មហា_ក្សត្រ/NN ដោយ/IN ដំណើរ/NN នោះ/DT ។/KAN 
+story-wiki-7-3menargument-pos000005: ព្រះ~អង្គ/NN ទ្រង់/PRO ព្រះ~សណ្ដាប់/VB ហើយ/RB ទ្រង់/PRO ព្រះ~តម្រិះ/VB ដោយ/IN ព្រះ~ប្រាជ្ញា/NN ឈ្វេង_យល់/VB ក្នុង/IN ព្រះ~វិចារណញ្ញាណ/NN ហើយ/RB ទ្រង់/PRO ត្រាស់_បង្គាប់/VB ថា/IN “/LBR ចូរ/VB ព្រះ~ស្ដែង/PRO ទាំង/DT ៣/CD នាក់/M ដេក/VB យក/VB ក្បាល/NN ឈម/VB ជុំ/RB ចូល/PA រក/IN គ្នា/PRO នេះ/DT ឯង/PRO ហៅ/VB ថា/IN ដេក/VB កណ្ដាល/JJ គ្រប់/JJ គ្នា/PRO ហោង/PA ”/RBR ។/KAN 
+story-wiki-7-3menargument-pos000006: បុរស/NN ទាំង/DT ៣/CD នាក់/M ទទួល/VB ព្រះ~បន្ទូល/NN នោះ/DT ហើយ_ក៏/RB ក្រាប/VB ថ្វាយ_បង្គំ/VB លា/VB ព្រះ~មហា_ក្សត្រ/NN ទៅ/IN លំនៅ/NN រៀង/DT ខ្លួន/PRO ។/KAN 
+story-wiki-7-3menargument-pos000007: ព្រះ~មហា_ក្សត្រ/NN ទ្រង់/PRO កាត់_សេចក្ដី/VB ដូច្នេះ/RB ហៅ/VB សុគតិគមនំ/NN ហោង/PA ។/KAN 

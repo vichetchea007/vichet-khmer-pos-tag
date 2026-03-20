@@ -1,0 +1,500 @@
+btec-nict-aa-pos002509: ខ្ញុំ/PRO សុំ_ទោស/VB មិន/RB អាច/VB ជួយ/VB អ្នក/PRO បាន/VCOM ទេ/PA 
+btec-nict-aa-pos002510: ខ្ញុំ/PRO សុំ_ទោស/VB យប់/NN នេះ/DT ខ្ញុំ/PRO ជាប់/VB រវល់/JJ 
+btec-nict-aa-pos002511: ខ្ញុំ/PRO សុំ_ទោស/VB យប់/NN នេះ/DT ខ្ញុំ/PRO រវល់/JJ 
+btec-nict-aa-pos002512: ខ្ញុំ/PRO សុំ_ទោស/VB យើង/PRO ចង់/VB បញ្ជា/VB ឥឡូវ_នេះ/RB 
+btec-nict-aa-pos002513: ខ្ញុំ/PRO សុំ_ទោស/VB យើង/PRO មិន/RB បាន/AUX បញ្ចប់/VB វា/PRO ទេ/PA 
+btec-nict-aa-pos002514: ខ្ញុំ/PRO សុំ_ទោស/VB យើង/PRO មិន/RB បាន/AUX បញ្ជូន/VB ទេ/PA 
+btec-nict-aa-pos002515: ខ្ញុំ/PRO សុំ_ទោស/VB យើង/PRO មិន/RB បាន/AUX ហៅ/VB មួយ/CD នេះ/DT ទេ/PA 
+btec-nict-aa-pos002516: ខ្ញុំ/PRO សុំ_ទោស/VB យើង/PRO មិន/RB មាន/VB ទំហំ/NN ផ្សេង/JJ ទេ/PA 
+btec-nict-aa-pos002517: ខ្ញុំ/PRO សុំ_ទោស/VB យើង/PRO អត់/RB មាន/VB ការ~កក់/NN ណា/PRO ក្រោម/IN ឈ្មោះ/NN នោះ/DT ទេ/PA 
+btec-nict-aa-pos002518: ខ្ញុំ/PRO សុំ_ទោស/VB យើង/PRO អត់/RB មាន/VB ទេ/PA 
+btec-nict-aa-pos002519: ខ្ញុំ/PRO សុំ_ទោស/VB យើង/PRO អស់/RB ហ្វីល/NN ហើយ/RB 
+btec-nict-aa-pos002520: ខ្ញុំ/PRO សុំ_ទោស/VB លោក/PRO កំពុង/AUX ជាប់/VB សិក្ខា_សាលា/NN 
+btec-nict-aa-pos002521: ខ្ញុំ/PRO សុំ_ទោស/VB លោក/PRO ប៉ុន្តែ/CC ពួក_យើង/PRO ត្រូវ_បាន/VB កក់/VB ពេញ/JJ ហើយ/RB 
+btec-nict-aa-pos002522: ខ្ញុំ/PRO សុំ_ទោស/VB លោក/PRO ប៉ុន្តែ/CC ថា/IN អង្គភាព/NN អា/PRO ពីរ/CD ហ្នឹង/DT គឺ/VB ស្ថិត/VB នៅ_ក្នុង/IN ស្ថានភាព/NN នាយក/NN រដ្ឋ_មន្ត្រី/NN 
+btec-nict-aa-pos002523: ខ្ញុំ/PRO សុំ_ទោស/VB លោក/PRO ប្រោន/PN មិន/RB នៅ/VB ក្នុង/IN ការិយាល័យ/NN របស់/IN គាត់/PRO ទេ/PA 
+btec-nict-aa-pos002524: ខ្ញុំ/PRO សុំ_ទោស/VB លោក/PRO វ៉ាយខំ/PN ទើប_តែ/RB ចេញ/VB ពី/IN ការិយាល័យ/NN គាត់/PRO 
+btec-nict-aa-pos002525: ខ្ញុំ/PRO សុំ_ទោស/VB លោក/PRO 
+btec-nict-aa-pos002526: ខ្ញុំ/PRO សុំ_ទោស/VB វត្ថុ/NN នេះ/DT មិន/RB លក់/VB ទេ/PA 
+btec-nict-aa-pos002527: ខ្ញុំ/PRO សុំ_ទោស/VB វា/PRO ពេញ/JJ ហើយ/RB 
+btec-nict-aa-pos002528: ខ្ញុំ/PRO សុំ_ទោស/VB វា/PRO មិន/RB មាន/VB នៅ_ក្នុង/IN សណ្ឋាគារ/NN ទេ/PA 
+btec-nict-aa-pos002529: ខ្ញុំ/PRO សុំ_ទោស/VB វា/PRO មិន/RB មែន/RB ជា/VB ចំនូល_ចិត្ត/NN របស់/IN ខ្ញុំ/PRO ទេ/PA 
+btec-nict-aa-pos002530: ខ្ញុំ/PRO សុំ_ទោស/VB វា/PRO មិន/RB មែន/RB ជា/VB ស្ថានីយ៍/NN របស់/IN ខ្ញុំ/PRO ទេ/PA 
+btec-nict-aa-pos002531: ខ្ញុំ/PRO សុំ_ទោស/VB សណ្ឋាគារ/NN មិន/RB ទទួល_ខុស_ត្រូវ/VB លើ/IN វា/PRO ទេ/PA 
+btec-nict-aa-pos002532: ខ្ញុំ/PRO សុំ_ទោស/VB សម្រាប់/IN ការ~រំខាន/NN 
+btec-nict-aa-pos002533: ខ្ញុំ/PRO សុំ_ទោស/VB សុំ/VB ម្តង/RB ទៀត/RB មក/PA 
+btec-nict-aa-pos002534: ខ្ញុំ/PRO សុំ_ទោស/VB សូម/VB ប្រាប់/VB ឈ្មោះ/NN អ្នក/PRO ម្ដង/RB ទៀត/RB 
+btec-nict-aa-pos002535: ខ្ញុំ/PRO សុំ_ទោស/VB សូម/VB អោយ/IN ឈ្មោះ/NN របស់/IN អ្នក/PRO 
+btec-nict-aa-pos002536: ខ្ញុំ/PRO សុំ_ទោស/VB សេវា^កម្ម/NN បោក_អ៊ុត/VB_JJ ថ្ងៃ/NN នេះ/DT ត្រូវ_បាន/VB បិទ/VB ហើយ/RB 
+btec-nict-aa-pos002537: ខ្ញុំ/PRO សុំ_ទោស/VB ហាង/NN របស់/IN យើង/PRO មិន/RB អាច/VB បើក/VB ទេ/PA 
+btec-nict-aa-pos002538: ខ្ញុំ/PRO សុំ_ទោស/VB អត់/RB មាន/VB កន្លែង/NN ទំនេរ/JJ ទេ/PA 
+btec-nict-aa-pos002539: ខ្ញុំ/PRO សុំ_ទោស/VB អ្នក/PRO មិន/RB អាច/VB ប្រើ/VB វា/PRO ទេ/PA 
+btec-nict-aa-pos002540: ខ្ញុំ/PRO សុំ_ទោស/VB ,/SYM ខ្ញុំ/PRO គឺ/VB មនុស្ស/NN ចំឡែក/JJ ទាំងស្រុង/JJ នៅ/IN ទី_នេះ/NN 
+btec-nict-aa-pos002541: ខ្ញុំ/PRO សុំ_ទោស/VB ?/? 
+btec-nict-aa-pos002542: ខ្ញុំ/PRO សុំ_ទោស/VB កន្លែង/NN ខ្ញុំ/PRO ពេញ/JJ រហូត_ទល់/IN ម៉ោង/NN ប្រាំ_ពីរ/CD ។/KAN ធ្វើ/VB ម៉េច/RB ទៅ/PA ?/? 
+btec-nict-aa-pos002543: ខ្ញុំ/PRO សុំ_ទោស/VB ក្នុង/IN ការ~រំខាន/NN អ្នក/PRO 
+btec-nict-aa-pos002544: ខ្ញុំ/PRO សុំ_ទោស/VB ក្នុង/IN  សំណួរ/NN នេះ/DT ប៉ុន្តែ/CC តើ/QT ចំណូល/NN ប្រចាំ/JJ ឆ្នាំ/NN អ្នក/PRO ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-aa-pos002545: ខ្ញុំ/PRO សុំ_ទោស/VB ក្នុង/IN ការ~អោយ/NN អ្នក/PRO រងចាំ/VB 
+btec-nict-aa-pos002546: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO កុម៉្មង់/VB រួច_ហើយ/RB 
+btec-nict-aa-pos002547: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO គិត/VB ថា/IN មាន/VB កំហុស/NN មួយ/CD នៅ/IN វិក័យប័ត្រ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-aa-pos002548: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO ចង់/VB ចុះ/VB នៅ/IN ចំណត/NN បន្ទាប់/JJ 
+btec-nict-aa-pos002549: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO ត្រូវការ/VB ទឹក/NN ខ្លះ/DT ?/? 
+btec-nict-aa-pos002550: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO បាន/AUX ធ្វើ_អោយ/VB កាហ្វេ/NN កំពប់/VB នៅ_លើ/IN ក្ដារ_ចុច/NN 
+btec-nict-aa-pos002551: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO ភ្លេច/VB កាបូប/NN នៅ_លើ/IN រថ_ភ្លើង/NN 
+btec-nict-aa-pos002552: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO មាន/VB ការ~ណាត់/NN ,/SYM ប៉ុន្តែ/CC សូម/VB សួរ/VB ខ្ញុំ/PRO ម្តង/RB ទៀត/RB 
+btec-nict-aa-pos002553: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO មិន/RB បាន/AUX ដឹង/VB ថា/IN អ្នក/PRO មក/VB នៅ/IN ថ្ងៃ/NN នេះ/DT 
+btec-nict-aa-pos002554: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO មិន/RB ស្គាល់/VB ទេ/PA 
+btec-nict-aa-pos002555: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO មិន/RB អាច/VB ញ៉ាំ/VB វា/PRO អស់/RB ទេ/PA 
+btec-nict-aa-pos002556: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO មិន/RB អាច/VB រក_បាន/VB ដូច/JJ ដែល/RPN ខ្ញុំ/PRO ចង់_បាន/VB ទេ/PA 
+btec-nict-aa-pos002557: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO យឺត/JJ 
+btec-nict-aa-pos002558: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO រក/VB កាមេរ៉ា/NN មិន/RB ឃើញ/VCOM  ទេ/PA 
+btec-nict-aa-pos002559: ខ្ញុំ/PRO សុំ_ទោស/VB ជា/VB កន្លែង/NN អង្គុយ/VB_JJ របស់/IN ខ្ញុំ/PRO 
+btec-nict-aa-pos002560: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN ខ្ញុំ/PRO មក/VB យឺត/JJ 
+btec-nict-aa-pos002561: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN ខ្ញុំ/PRO មិន/RB ទទួល_បាន/VB ការ~អញ្ជើញ/NN ព្រោះ/CC មាន/VB ការ~ណាត់_ជួប/NN ផ្សេង/JJ 
+btec-nict-aa-pos002562: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN ត្រូវ/VB ចំណាយ/VB ពេល/NN ដ៏/RB ច្រើន/JJ 
+btec-nict-aa-pos002563: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN ធ្វើ_អោយ/VB អ្នក/PRO ខ្វល់ខ្វាយ/VB 
+btec-nict-aa-pos002564: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN ធ្វើ_ឱ្យ/VB អ្នក/PRO មាន/VB បញ្ហា/NN ជា_រឿយ/RB ៗ/DBL បែប/NN នេះ/DT 
+btec-nict-aa-pos002565: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN ធ្វើ_ឱ្យ/VB អ្នក/PRO មាន/VB បញ្ហា/NN ដ៏/RB ច្រើន/JJ បែប/NN នេះ/DT 
+btec-nict-aa-pos002566: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN ធ្វើ_ឱ្យ/VB អ្នក/PRO រង់ចាំ/VB ដ៏/RB យូរ/JJ 
+btec-nict-aa-pos002567: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN បង្ក/VB បញ្ហា/NN យ៉ាង/RB ច្រើន/JJ 
+btec-nict-aa-pos002568: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN បង្ករ/VB បញ្ហា/NN ដល់/IN អ្នក/PRO 
+btec-nict-aa-pos002569: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN បាន/AUX ធ្វើ_អោយ/VB អ្នក/PRO មាន/VB បញ្ហា/NN 
+btec-nict-aa-pos002570: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN ពួក/NN វា/PRO ត្រូវ_បាន/VB លក់/VB អស់/RB ហើយ/RB 
+btec-nict-aa-pos002571: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN រំខាន/VB អ្នក/PRO សូម/VB ជួយ/VB បើក/VB ទ្វា/NN ឱ្យ/IN ខ្ញុំ/PRO បន្តិច/JJ ?/? 
+btec-nict-aa-pos002572: ខ្ញុំ/PRO សុំ_ទោស/VB ដែល/RPN រំខាន/VB អ្នក/PRO 
+btec-nict-aa-pos002573: ខ្ញុំ/PRO សុំ_ទោស/VB ណាស់/RB 
+btec-nict-aa-pos002574: ខ្ញុំ/PRO សុំ_ទោស/VB តើ/QT កន្លែង/NN នេះ/DT ជា/VB ភីកាឌីលលី/PN សៀខាស់/PN មែន/RB ទេ/PA ?/? 
+btec-nict-aa-pos002575: ខ្ញុំ/PRO សុំ_ទោស/VB តើ/QT អ្នក/PRO នឹង/AUX យក/VB រូបភាព/NN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-aa-pos002576: ខ្ញុំ/PRO សុំ_ទោស/VB នៅ/IN ថ្ងៃ_ទី/NN ២៩/CD ខែ_សីហា/PN កៅអី/NN ទាំងអស់/DT ត្រូវ_បាន/VB គេ/PRO យក/VB អស់/RB ហើយ/RB 
+btec-nict-aa-pos002577: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO ចង់/VB ពិភាក្សា/VB ចំណុច/NN ខ្លះ/DT ជាមួយ/IN ថៅកែ/NN របស់/IN ខ្ញុំ/PRO មុន_នឹង/IN ខ្ញុំ/PRO ចុះ_ហត្ថ_លេខា/VB 
+btec-nict-aa-pos002578: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO នៅ/VB លើ/IN ឡាន/NN ខុស/JJ 
+btec-nict-aa-pos002579: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO បាន/AUX បាត់/VB សោរ/NN នៅ/IN ណា/PRO ទេ/PA 
+btec-nict-aa-pos002580: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO មិន/RB យល់/VB ភាសា/NN អង់គ្លេស/PN ច្រើន/JJ ទេ/PA 
+btec-nict-aa-pos002581: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO មិន/RB អាច/VB ទេ/PA
+btec-nict-aa-pos002582: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC គាត់/PRO ទៅ/VB ក្រៅ/RB បាត់/RB ហើយ/RB ឥលូវ_នេះ/RB 
+btec-nict-aa-pos002583: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC ដល់/IN ពេល/NN គំនិត/NN របស់/IN ពួក_យើង/PRO មិន/RB ស្រប/JJ គ្នា/PRO ,/SYM ខ្ញុំ/PRO មិន/RB អាច/VB យល់_ស្រប/VB ធ្វើ/VB កិច្ច~សន្យា/NN សារ_ជា_ថ្មី/RB ទេ/PA 
+btec-nict-aa-pos002584: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC យើង/PRO នឹង/AUX សណ្ឋាគារ/NN ទីក្រុង/NN លេហ្សីងតោន/PN 
+btec-nict-aa-pos002585: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC យើង/PRO ពេញ/JJ ម៉ោង/NN អស់/RB ហើយ/RB 
+btec-nict-aa-pos002586: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC យើង/PRO មិន/RB មាន/VB តារាង/NN បើក/VB ទេ/PA ពេល_នេះ/RB 
+btec-nict-aa-pos002587: ខ្ញុំ/PRO សុំ_ទោស/VB ប៉ុន្តែ/CC យើង/PRO មិន/RB មាន/VB វា/PRO នៅ/IN ទី_នេះ/NN ទេ/PA 
+btec-nict-aa-pos002588: ខ្ញុំ/PRO សុំ_ទោស/VB ប្រសិន_បើ/CC ខ្ញុំ/PRO ឈឺ/JJ ចាប់_អារម្មណ៍/VB អ្នក/PRO 
+btec-nict-aa-pos002589: ខ្ញុំ/PRO សុំ_ទោស/VB ប្រសិន_បើ/CC ខ្ញុំ/PRO ធ្វើ_អោយ/VB អ្នក/PRO ឈឺ/JJ 
+btec-nict-aa-pos002590: ខ្ញុំ/PRO សុំ_ទោស/VB ផង/RB ការ~សំដែង/NN នោះ/DT លក់/VB អស់/RB បាត់/RB អស់/RB ហើយ/RB 
+btec-nict-aa-pos002591: ខ្ញុំ/PRO សុំ_ទោស/VB ផង/RB ខ្ញុំ/PRO មាន/VB ការ~ណាត់_ជួប/NN ផ្សេង_ទៀត/JJ បាត់/RB ហើយ/RB 
+btec-nict-aa-pos002592: ខ្ញុំ/PRO សុំ_ទោស/VB ផង/RB ចំពោះ/IN រឿង/NN នោះ/DT 
+btec-nict-aa-pos002593: ខ្ញុំ/PRO សុំ_ទោស/VB ផង/RB ប៉ុន្តែ/CC គាត់/PRO ចេញ/VB ទៅ/IN ក្រៅ/NN ហើយ/RB 
+btec-nict-aa-pos002594: ខ្ញុំ/PRO សុំ_ទោស/VB ផង/RB ណា/PA 
+btec-nict-aa-pos002595: ខ្ញុំ/PRO សុំ_ទោស/VB ផង/RB ប៉ុន្តែ/CC ខ្ញុំ/PRO មិន/RB អាច/VB មក/VB បាន/VCOM ទេ/PA 
+btec-nict-aa-pos002596: ខ្ញុំ/PRO សុំ_ទោស/VB ផង/RB 
+btec-nict-aa-pos002597: ខ្ញុំ/PRO សុំ_ទោស/VB ពី/IN អ្នក/PRO 
+btec-nict-aa-pos002598: ខ្ញុំ/PRO សុំ_ទោស/VB ពុំ/RB មាន/VB បន្ទប់/NN នៅ_សល់/JJ ទេ/PA 
+btec-nict-aa-pos002599: ខ្ញុំ/PRO សុំ_ទោស/VB ពួក_យើង/PRO ត្រូវ_បាន/VB កក់/VB រហូត_ដល់/IN ម៉ោង/NN ប្រាំ_បួន/CD សាម_សិប/CD នាទី/NN 
+btec-nict-aa-pos002600: ខ្ញុំ/PRO សុំ_ទោស/VB ពួក_យើង/PRO ពេញ/JJ អស់/RB ហើយ/RB នៅ/IN ពេល/NN នោះ/DT 
+btec-nict-aa-pos002601: ខ្ញុំ/PRO សុំ_ទោស/VB ពួក_យើង/PRO មាន/VB តែ/RB ទំហំ/NN នេះ/DT ទេ/PA 
+btec-nict-aa-pos002602: ខ្ញុំ/PRO សុំ_ទោស/VB ពួក_យើង/PRO មិន/RB ទទួល/VB វា/PRO ទេ/PA 
+btec-nict-aa-pos002603: ខ្ញុំ/PRO សុំ_ទោស/VB ព្រោះ_ថា/CC វា/PRO ដូច_ជា/IN សួរ/VB ខ្ញុំ/PRO ច្រើន/JJ បន្តិច/JJ ហើយ/RB 
+btec-nict-aa-pos002604: ខ្ញុំ/PRO សុំ_ទោស/VB ភ្លេច/VB បាត់/RB ហើយ/RB 
+btec-nict-aa-pos002605: ខ្ញុំ/PRO សុំ_ទោស/VB មិន/RB បាន/AUX ទៅ/VB តាម/IN ទី_នោះ/NN 
+btec-nict-aa-pos002606: ខ្ញុំ/PRO សុំ_ទោស/VB មិន/RB មាន/VB បញ្ហា/NN អ្វី/PRO ទេ/PA 
+btec-nict-aa-pos002607: ខ្ញុំ/PRO សុំ_ទោស/VB មែនទែន/RB ប៉ុន្តែ/CC ពួក_យើង/PRO មិន/RB អាច/VB ទេ/PA 
+btec-nict-aa-pos002608: ខ្ញុំ/PRO សុំ_ទោស/VB មែនទែន/RB ពួក_យើង/PRO កំពុង/AUX រៀបចំ/VB បន្ទប់/NN ដែល/RPN អ្នក/PRO ចង់_បាន/VB 
+btec-nict-aa-pos002609: ខ្ញុំ/PRO សុំ_ទោស/VB មែនទែន/RB 
+btec-nict-aa-pos002610: ខ្ញុំ/PRO សុំ_ទោស/VB យើង/PRO ទទួល/VB បន្ថែម/RB នូវ/IN ការ~ប្ដូរ/NN នេះ/DT 
+btec-nict-aa-pos002611: ខ្ញុំ/PRO សុំ_ទោស/VB រំខាន/VB អ្នក/PRO ប៉ុន្តែ/CC ខ្ញុំ/PRO ខ្លាច/VB ខ្ញុំ/PRO ត្រូវតែ/VB ធ្វើ/VB វា/PRO 
+btec-nict-aa-pos002612: ខ្ញុំ/PRO សុំ_ទោស/VB រំខាន/VB អ្នក/PRO តើ/QT មាន/VB ហាង/NN ទំទិញ/NN នៅ_ជិត/IN នេះ/DT ទេ/PA ?/? 
+btec-nict-aa-pos002613: ខ្ញុំ/PRO សុំ_ទោស/VB រំខាន/VB អ្នក/PRO ប៉ុន្តែ/CC នេះ/DT ផ្លូវ/NN ទៅ/VB ចំណត/NN តូក្យូ/PN មែន/RB ទេ/PA ?/? 
+btec-nict-aa-pos002614: ខ្ញុំ/PRO សុំ_ទោស/VB រំខាន/VB អ្នក/PRO ប៉ុន្តែ/CC សូម/VB ជួយ/VB ថត/VB រូប/NN ជាមួយ/IN កាមេរ៉ា/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002615: ខ្ញុំ/PRO សុំ_ទោស/VB លោក/PRO 
+btec-nict-aa-pos002616: ខ្ញុំ/PRO សុំ_ទោស/VB សម្រាប់/IN ការ~ជាន់/NN ជើង/NN អ្នក/PRO 
+btec-nict-aa-pos002617: ខ្ញុំ/PRO សុំ_ទោស/VB សម្រាប់/IN ការ~ពន្យា/NN 
+btec-nict-aa-pos002618: ខ្ញុំ/PRO សុំ_ទោស/VB សម្រាប់/IN បញ្ហា/NN អ្នក/PRO 
+btec-nict-aa-pos002619: ខ្ញុំ/PRO សុំ_ទោស/VB សម្រាប់/IN អ្នក/PRO 
+btec-nict-aa-pos002620: ខ្ញុំ/PRO សុំ_ទោស/VB សុំ/VB ផែនទី/NN ក្រុង/NN មួយ/CD 
+btec-nict-aa-pos002621: ខ្ញុំ/PRO សុំ_ទោស/VB សូម/VB ម្តង/RB ទៀត/RB 
+btec-nict-aa-pos002622: ខ្ញុំ/PRO សុំ_ទោស/VB សំរាប់/IN បញ្ហា/NN នេះ/DT 
+btec-nict-aa-pos002623: ខ្ញុំ/PRO សុំ_ទោស/VB ឥឡូវ/RB អ្នក/PRO អាច/VB កុម្ម៉ង់/VB បាន/AUX តែ/RB ពី/IN ក្នុង/IN បញ្ជី/NN សម្រាប់/IN អាហារ/NN ពេល_យប់/NN តែ/RB ប៉ុណ្ណោះ/JJ 
+btec-nict-aa-pos002624: ខ្ញុំ/PRO សុំ_ទោស/VB អ្នក~គ្រប់_គ្រាន់/NN ហើយ/RB 
+btec-nict-aa-pos002625: ខ្ញុំ/PRO សុំ_ទោស/VB អ្នក/PRO មិន/RB អាច/VB ទិញ/VB វា/PRO ទេ/PA 
+btec-nict-aa-pos002626: ខ្ញុំ/PRO សុំ_ទោស/VB អ្នក/PRO មិន/RB អាច/VB ទេ/PA 
+btec-nict-aa-pos002627: ខ្ញុំ/PRO សុំ_ទោស/VB ឲ្យ/VB អ្នក/PRO រង់ចាំ/VB 
+btec-nict-aa-pos002628: ខ្ញុំ/PRO សុំ_ទោស/VB អំពី/IN រឿង/NN នោះ/DT 
+btec-nict-aa-pos002629: ខ្ញុំ/PRO សុំ_ទោស/VB អំពី/IN វា/PRO 
+btec-nict-aa-pos002630: ខ្ញុំ/PRO សុំ_ទោស/VB ខ្ញុំ/PRO នឹង/AUX យក/VB ច្រើន/JJ យូរ/JJ ជាង/RB នេះ/DT សម្រាប់/IN ការ~បរិភោគ/NN អាហារ/NN របស់/IN យើង/PRO ?/? 
+btec-nict-aa-pos002631: ខ្ញុំ/PRO សុំ_ទោស/VB 
+btec-nict-aa-pos002633: ខ្ញុំ/PRO សុំ/VB ទំរង់_បែប_បទ/NN សំរាប់/IN ទូរលេខ/NN 
+btec-nict-aa-pos002634: ខ្ញុំ/PRO សុំ/VB ធានា/VB វា/PRO តម្លៃ/NN ៥០/CD ផោន/NN 
+btec-nict-aa-pos002635: ខ្ញុំ/PRO សុំ/VB នំប៉័ង/NN បន្ថែម/RB ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002636: ខ្ញុំ/PRO សុំ/VB នំប៉័ង/NN មួយ/CD ដុំ/NN ហាន់/VB_JJ ជា/IN ចំណិត/NN ៗ/DBL 
+btec-nict-aa-pos002637: ខ្ញុំ/PRO សុំ/VB នំបុ័ង/NN ទឹក_ក្រូច/NN កាហ្វេ/NN និង/CC ពង/NN ចៀន/VB_JJ អូមីឡែត/PN មួយ/CD ជាមួយ/IN សាច់/NN បី/CD ជាន់/NN 
+btec-nict-aa-pos002638: ខ្ញុំ/PRO សុំ/VB នំបុ័ង/NN ខ្លះ/DT ទៀត/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002639: ខ្ញុំ/PRO សុំ/VB បង្កាន់_ដៃ/NN បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-aa-pos002640: ខ្ញុំ/PRO សុំ/VB បង្អែម/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002641: ខ្ញុំ/PRO សុំ/VB បង់/VB បិទ/VB របួស/JJ 
+btec-nict-aa-pos002642: ខ្ញុំ/PRO សុំ/VB បញ្ជី/NN សណ្ឋាគារ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002643: ខ្ញុំ/PRO សុំ/VB បញ្ជី/NN មុខ/NN ម្ហូប/NN 
+btec-nict-aa-pos002644: ខ្ញុំ/PRO សុំ/VB បន្ទប់/NN គ្រែ/NN ពីរ/CD ជាជាង/RB បន្ទប់/NN ពីរ/CD 
+btec-nict-aa-pos002645: ខ្ញុំ/PRO សុំ/VB បន្ទប់/NN ដែល/RPN មាន/VB អាង/NN ងូត_ទឹក/VB_JJ ប៉ុន្តែ/CC មាន/VB ទឹក/NN ផ្កា/NN ឈូក/NN មួយ/CD 
+btec-nict-aa-pos002646: ខ្ញុំ/PRO សុំ/VB បន្ទប់/NN ដែល/RPN ស្ងាត់/JJ មួយ/CD 
+btec-nict-aa-pos002647: ខ្ញុំ/PRO សុំ/VB បន្ទប់/NN ដែល/RPN អាច/VB មើល_ឃើញ/VB ទេសភាព/NN ទឹក/NN សមុទ្រ/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-aa-pos002648: ខ្ញុំ/PRO សុំ/VB បន្ទះ/NN កំដៅ/NN មួយ/CD 
+btec-nict-aa-pos002649: ខ្ញុំ/PRO សុំ/VB ប៊ិក/PN ហ្វឺត/NN ពណ៌/NN ក្រហម/JJ មួយ/CD ដើម/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002650: ខ្ញុំ/PRO សុំ/VB ប៊័រហ្គឺ/PN ឈីស/NN ពីរ/CD និង/CC ដំឡូង_បារាំង/NN បំពង/VB_JJ មួយ/CD កញ្ចប់/NN តូច/JJ 
+btec-nict-aa-pos002651: ខ្ញុំ/PRO សុំ/VB បិទ/VB វា/PRO 
+btec-nict-aa-pos002652: ខ្ញុំ/PRO សុំ/VB បួន/CD សំបុត្រ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002653: ខ្ញុំ/PRO សុំ/VB ប្ដូរ/VB ការ~កុម៉្មង់/NN ?/? 
+btec-nict-aa-pos002654: ខ្ញុំ/PRO សុំ/VB ប្ដូរ/VB កៅអី/NN អង្គុយ/VB_JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002655: ខ្ញុំ/PRO សុំ/VB ប្ដូរ/VB សំបុត្រ/NN ប៉ុន្តែ/CC ខ្ញុំ/PRO មិន/RB មាន/VB សំបុត្រ/NN ស្រគួរ/JJ 
+btec-nict-aa-pos002656: ខ្ញុំ/PRO សុំ/VB ប្ដូរ/VB សំបុត្រ/NN 
+btec-nict-aa-pos002657: ខ្ញុំ/PRO សុំ/VB ប្រដាប់/NN ព្យួរ/VB_JJ ខោ_អាវ/NN ខ្លះ/DT 
+btec-nict-aa-pos002658: ខ្ញុំ/PRO សុំ/VB ប្រអប់/NN ប្រាំ/CD មក/PA ?/? 
+btec-nict-aa-pos002659: ខ្ញុំ/PRO សុំ/VB ប្រាក់/NN រាយ/JJ ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002660: ខ្ញុំ/PRO សុំ/VB ប្រាក់/NN វិញ/RB 
+btec-nict-aa-pos002661: ខ្ញុំ/PRO សុំ/VB ប្រាប់/VB ថា/IN នៅ/IN ភោជនីយដ្ឋាន/NN ក្នុង/IN តំបន់/NN ឆ្ងាញ់/JJ ហើយ/RB ថោក/JJ 
+btec-nict-aa-pos002662: ខ្ញុំ/PRO សុំ/VB ប្រាប់/VB ថា/IN នៅ/IN ភោជនីយដ្ឋាន/NN ជប៉ុន/PN ឆ្ងាញ់/JJ ហើយ/RB ថោក/JJ 
+btec-nict-aa-pos002663: ខ្ញុំ/PRO សុំ/VB ប្រាប់/VB ថា/IN នៅ/IN ភោជនីយដ្ឋាន/NN បារាំង/PN ឆ្ងាញ់/JJ ហើយ/RB ថោក/JJ 
+btec-nict-aa-pos002664: ខ្ញុំ/PRO សុំ/VB ប្រាប់/VB ថា/IN នៅ/IN ភោជនីយដ្ឋាន/NN អ៊ីតាលី/PN ឆ្ងាញ់/JJ ហើយ/RB ថោក/JJ 
+btec-nict-aa-pos002665: ខ្ញុំ/PRO សុំ/VB ប្រាប់/VB ថា/IN នៅ/IN ភោជនីយដ្ឋាន/NN អាឡឺម៉ង់/PN ឆ្ងាញ់/JJ ហើយ/RB ថោក/JJ 
+btec-nict-aa-pos002666: ខ្ញុំ/PRO សុំ/VB ប្រាប់/VB ថា/IN នៅ/IN ភោជនីយដ្ឋាន/NN អេស្ប៉ាញ/PN ឆ្ងាញ់/JJ ហើយ/RB ថោក/JJ 
+btec-nict-aa-pos002667: ខ្ញុំ/PRO សុំ/VB ប្រាប់/VB អ្នក/PRO រាល់/DT គ្នា/PRO ក្រុង/NN ឡាស/PN វេហ្គាស/PN គឺ/VB មាន/VB លើស/JJ ពី/IN ការ~ស្រមើលស្រមៃ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-aa-pos002668: ខ្ញុំ/PRO សុំ/VB ផ្ទេរ/VB ជិះ/VB ឡាន/NN នេះ/DT ?/? 
+btec-nict-aa-pos002669: ខ្ញុំ/PRO សុំ/VB ពិនិត្យ/VB បន្ដិច/JJ ណា/PRO លោក/PRO ?/? 
+btec-nict-aa-pos002670: ខ្ញុំ/PRO សុំ/VB ពិនិត្យ/VB បន្តិច/JJ 
+btec-nict-aa-pos002671: ខ្ញុំ/PRO សុំ/VB ពិនិត្យ_មើល/VB ខាង_មុខ/NN តុ/NN សិន/RB 
+btec-nict-aa-pos002672: ខ្ញុំ/PRO សុំ/VB ពិនិត្យ_មើល/VB បំពង់_ក/NN របស់/IN អ្នក/PRO 
+btec-nict-aa-pos002673: ខ្ញុំ/PRO សុំ/VB ពិនិត្យ/VB 
+btec-nict-aa-pos002674: ខ្ញុំ/PRO សុំ/VB ពឹងពាក់/VB អ្នក/PRO រឿង/NN មួយ/CD 
+btec-nict-aa-pos002675: ខ្ញុំ/PRO សុំ/VB ពឹង/VB  អ្នក/PRO មួយ/CD បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-aa-pos002676: ខ្ញុំ/PRO សុំ/VB ពែង/NN តែ/NN 
+btec-nict-aa-pos002677: ខ្ញុំ/PRO សុំ/VB ពោត/NN លីង/VB_JJ មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002678: ខ្ញុំ/PRO សុំ/VB ព្រឹត្តិ_បត្រ/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002679: ខ្ញុំ/PRO សុំ/VB ភួយ/NN ថែម/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002680: ខ្ញុំ/PRO សុំ/VB ភួយ/NN បន្ថែម/RB មួយ/CD ទៀត/RB 
+btec-nict-aa-pos002681: ខ្ញុំ/PRO សុំ/VB ភួយ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002682: ខ្ញុំ/PRO សុំ/VB ភួយ/NN ផ្សេង_ទៀត/JJ មក/PA 
+btec-nict-aa-pos002683: ខ្ញុំ/PRO សុំ/VB ភួយ/NN មួយ/CD ថែម/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002684: ខ្ញុំ/PRO សុំ/VB ភួយ/NN មួយ/CD 
+btec-nict-aa-pos002685: ខ្ញុំ/PRO សុំ/VB ភួយ/NN អគ្គិសនី/NN មួយ/CD 
+btec-nict-aa-pos002686: ខ្ញុំ/PRO សុំ/VB ភេសជ្ជះ/NN មួយ/CD ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002687: ខ្ញុំ/PRO សុំ/VB ភ្លក់/VB ត្រី/NN 
+btec-nict-aa-pos002688: ខ្ញុំ/PRO សុំ/VB ម៉ាស៊ីន/NN ផ្លុំ/VB_JJ សក់/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002689: ខ្ញុំ/PRO សុំ/VB មឺនុយ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002690: ខ្ញុំ/PRO សុំ/VB មួយ/CD កែវ/NN មក/PA 
+btec-nict-aa-pos002691: ខ្ញុំ/PRO សុំ/VB មួយ/CD ដុល្លារ/PN បួន/CD សន្លឹក/NN និង/CC ដូរ/VB យក/VB ខ្លះ/DT 
+btec-nict-aa-pos002692: ខ្ញុំ/PRO សុំ/VB មួយ/CD ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002693: ខ្ញុំ/PRO សុំ/VB មួយ/CD មុខ/NN បន្តិច/JJ មក/PA 
+btec-nict-aa-pos002694: ខ្ញុំ/PRO សុំ/VB មើល/VB កម្មវិធី/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-aa-pos002695: ខ្ញុំ/PRO សុំ/VB មើល/VB កាបូប/NN ស្បែក/NN 
+btec-nict-aa-pos002696: ខ្ញុំ/PRO សុំ/VB មើល/VB ឈ្មោះ/NN បង្អែម/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002697: ខ្ញុំ/PRO សុំ/VB មើល/VB តារាង/NN វាយ_តម្លៃ/VB_JJ របស់/IN អ្នក/PRO ?/? 
+btec-nict-aa-pos002698: ខ្ញុំ/PRO សុំ/VB មើល/VB ទម្ងន់/NN ផង/RB 
+btec-nict-aa-pos002699: ខ្ញុំ/PRO សុំ/VB មើល/VB ទឹក_អប់/NN ខ្លះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002700: ខ្ញុំ/PRO សុំ/VB មើល/VB នាឡិកា/NN ប៉ោល/NN ព្យួរ/VB_JJ ជញ្ជាំង/NN មួយ/CD 
+btec-nict-aa-pos002701: ខ្ញុំ/PRO សុំ/VB មើល/VB បញ្ជី/NN ស្រា/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002702: ខ្ញុំ/PRO សុំ/VB មើល/VB បញ្ជី/NN ឈ្មោះ/NN ស្រា/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002703: ខ្ញុំ/PRO សុំ/VB មើល/VB បញ្ជី/NN ស្រា/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002704: ខ្ញុំ/PRO សុំ/VB មើល/VB បញ្ជី/NN រាយ/VB_JJ មុខ/NN ម្ហូប/NN សិន/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002705: ខ្ញុំ/PRO សុំ/VB មើល/VB បន្ដិច/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002706: ខ្ញុំ/PRO សុំ/VB មើល/VB បន្តិច/JJ បាន/VCOM ទេ/PA 
+btec-nict-aa-pos002707: ខ្ញុំ/PRO សុំ/VB មើល/VB បន្តិច/JJ 
+btec-nict-aa-pos002708: ខ្ញុំ/PRO សុំ/VB មើល/VB បន្ទប់/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002709: ខ្ញុំ/PRO សុំ/VB មើល/VB បន្តិច/JJ ,/SYM គឺ/VB មួយ/CD សែ_សិប/CD ប្រាំ/CD 
+btec-nict-aa-pos002710: ខ្ញុំ/PRO សុំ/VB មើល/VB បន្តិច/JJ 
+btec-nict-aa-pos002711: ខ្ញុំ/PRO សុំ/VB មើល/VB ប៊ិក/PN បន្តិច/JJ 
+btec-nict-aa-pos002712: ខ្ញុំ/PRO សុំ/VB មើល/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002713: ខ្ញុំ/PRO សុំ/VB មើល/VB ប័ណ្ណ/NN បើក_បរ/VB_JJ អ្នក/PRO បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-aa-pos002714: ខ្ញុំ/PRO សុំ/VB មើល/VB ប័ណ្ណ/NN អាហារ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002715: ខ្ញុំ/PRO សុំ/VB មើល/VB ភ្លើង/NN ស៊ីញ៉ូ/JJ បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-aa-pos002716: ខ្ញុំ/PRO សុំ/VB មើល/VB ម៉ឺនុយ/NN បង្អែម/NN នេះ/DT ?/? 
+btec-nict-aa-pos002717: ខ្ញុំ/PRO សុំ/VB មើល/VB ម៉ឺនុយ/NN បន្ដិច/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002718: ខ្ញុំ/PRO សុំ/VB មើល/VB មួយ/CD នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002719: ខ្ញុំ/PRO សុំ/VB មើល/VB រូប_ថត/NN សម្គាល់/VB_JJ និង/CC ថត_ចម្លង/VB ប័ណ្ណ/NN ឥណទាន/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002720: ខ្ញុំ/PRO សុំ/VB មើល/VB លិខិត/NN ឆ្លង/VB_JJ ដែន/NN និង/CC ឯកសារ/NN របស់/IN អ្នក/PRO 
+btec-nict-aa-pos002721: ខ្ញុំ/PRO សុំ/VB មើល/VB លិខិត/NN ឆ្លង/VB_JJ ដែន/NN បន្តិច/JJ ?/?
+btec-nict-aa-pos002722: ខ្ញុំ/PRO សុំ/VB មើល/VB លិខិត/NN ឆ្លង/VB_JJ ដែន/NN របស់/IN អ្នក/PRO បន្ដិច/JJ ?/? 
+btec-nict-aa-pos002723: ខ្ញុំ/PRO សុំ/VB មើល/VB លិខិត/NN ឆ្លង/VB_JJ ដែន/NN 
+btec-nict-aa-pos002724: ខ្ញុំ/PRO សុំ/VB មើល/VB លិខិត/NN បញ្ជាក់/VB_JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002725: ខ្ញុំ/PRO សុំ/VB មើល/VB វិក្កយបត្រ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002726: ខ្ញុំ/PRO សុំ/VB មើល/VB សិន/RB 
+btec-nict-aa-pos002727: ខ្ញុំ/PRO សុំ/VB មើល/VB សៀវភៅ/NN បន្តិច/JJ 
+btec-nict-aa-pos002728: ខ្ញុំ/PRO សុំ/VB មើល/VB សេវា^កម្ម/NN បន្ទប់/NN ផ្សេង/JJ ៗ/DBL 
+btec-nict-aa-pos002729: ខ្ញុំ/PRO សុំ/VB មើល/VB សំបុត្រ/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? និង/CC លិខិត/NN ឆ្លង/VB_JJ ដែន/NN ?/? 
+btec-nict-aa-pos002730: ខ្ញុំ/PRO សុំ/VB មើល/VB អាជ្ញា_បណ្ណ/NN និង/CC ការ~ចុះ_ឈ្មោះ/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002731: ខ្ញុំ/PRO សុំ/VB មើល/VB អា/PRO នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002732: ខ្ញុំ/PRO សុំ/VB មើល/VB អាវ/NN ក្រៅ/JJ ការពារ/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002733: ខ្ញុំ/PRO សុំ/VB មើល/VB អាវ/NN ចាក់/VB នោះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002734: ខ្ញុំ/PRO សុំ/VB មើល/VB អីវ៉ាន់/NN ដែល/RPN មាន/VB ស្លាក/NN ទារ/VB_JJ សំណង/NN បន្ដិច/JJ 
+btec-nict-aa-pos002735: ខ្ញុំ/PRO សុំ/VB មើល/VB 
+btec-nict-aa-pos002736: ខ្ញុំ/PRO សុំ/VB ម្ជុល/NN និង/CC អម្បោះ/NN មួយ/CD ដុំ/NN 
+btec-nict-aa-pos002737: ខ្ញុំ/PRO សុំ/VB ម្តង/RB ទៀត/RB 
+btec-nict-aa-pos002738: ខ្ញុំ/PRO សុំ/VB យក/VB កាសែត/NN ជា/IN ភាសា/NN អង់គ្លេស/PN មួយ/CD ច្បាប់/NN 
+btec-nict-aa-pos002739: ខ្ញុំ/PRO សុំ/VB យក/VB ដូច_គ្នា/JJ 
+btec-nict-aa-pos002740: ខ្ញុំ/PRO សុំ/VB យក/VB បែប/NN អ៊ីតាលី/PN 
+btec-nict-aa-pos002741: ខ្ញុំ/PRO សុំ/VB យក/VB មួយ/CD នេះ/DT និង/CC មួយ/CD នេះ/DT 
+btec-nict-aa-pos002742: ខ្ញុំ/PRO សុំ/VB យក/VB អា/PRO ផ្សេង/JJ 
+btec-nict-aa-pos002743: ខ្ញុំ/PRO សុំ/VB រៀបចំ/VB តុ/NN ជូន/IN 
+btec-nict-aa-pos002744: ខ្ញុំ/PRO សុំ/VB ល/VB ខោ/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002745: ខ្ញុំ/PRO សុំ/VB លិខិត/NN ឆ្លង/VB_JJ ដែន/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002746: ខ្ញុំ/PRO សុំ/VB លុយ/NN របស់/IN ខ្ញុំ/PRO វិញ/RB 
+btec-nict-aa-pos002747: ខ្ញុំ/PRO សុំ/VB វិក្ក័យប័ត្រ/NN 
+btec-nict-aa-pos002748: ខ្ញុំ/PRO សុំ/VB វិក័យបត្រ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002749: ខ្ញុំ/PRO សុំ/VB វេជ្ជ_បញ្ជា/NN ផង/RB ?/? 
+btec-nict-aa-pos002750: ខ្ញុំ/PRO សុំ/VB សណ្តែក/NN ដី/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002751: ខ្ញុំ/PRO សុំ/VB ស៊ីញ៉េ/VB របស់/IN អ្នក/PRO នៅ/IN ត្រង់_នេះ/RB ផង/RB ?/? 
+btec-nict-aa-pos002752: ខ្ញុំ/PRO សុំ/VB ស៊ុត/NN ពីរ/CD 
+btec-nict-aa-pos002753: ខ្ញុំ/PRO សុំ/VB សាក_មើល/VB បន្តិច/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002754: ខ្ញុំ/PRO សុំ/VB សាច់/NN គោ/NN 
+btec-nict-aa-pos002755: ខ្ញុំ/PRO សុំ/VB សាន់វិច/PN និង/CC ទឹក_ក្រូច/NN ខ្លះ/DT ៗ/DBL 
+btec-nict-aa-pos002756: ខ្ញុំ/PRO សុំ/VB សាប៊ូ/NN កក់/VB_JJ សក់/NN ខ្លះ/DT មក/PA 
+btec-nict-aa-pos002757: ខ្ញុំ/PRO សុំ/VB សាប៊ូ/NN ខ្លះ/DT 
+btec-nict-aa-pos002758: ខ្ញុំ/PRO សុំ/VB សួរ/VB បន្តិច/JJ តើ/QT ខ្ញុំ/PRO ហៅ/VB អ្វី/PRO ខ្លះ/DT ?/? 
+btec-nict-aa-pos002759: ខ្ញុំ/PRO សុំ/VB សួរ/VB សំណួរ/NN មួយ/CD បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-aa-pos002760: ខ្ញុំ/PRO សុំ/VB សោរ/NN បន្ទប់/NN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002761: ខ្ញុំ/PRO សុំ/VB ស្កុត/PN វីស្គី/PN 
+btec-nict-aa-pos002762: ខ្ញុំ/PRO សុំ/VB ស្គាល់/VB ឈ្មោះ/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002763: ខ្ញុំ/PRO សុំ/VB ស្ទង់/VB កំដៅ/NN បន្តិច/JJ 
+btec-nict-aa-pos002764: ខ្ញុំ/PRO សុំ/VB ស្នើ_ឲ្យ/VB អ្នក/PRO ស្នាក់/VB នៅ/IN សណ្ឋាគារ/NN សាន់នីវាល់/PN ២/CD យប់/NN 
+btec-nict-aa-pos002765: ខ្ញុំ/PRO សុំ/VB ស្រា/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002766: ខ្ញុំ/PRO សុំ/VB ស្រា/NN ក្រឡុក/VB_JJ 
+btec-nict-aa-pos002767: ខ្ញុំ/PRO សុំ/VB ស្រា/NN ទំពាំងបាយជូរ/NN ច្រើន/JJ ជាង/RB នេះ/DT បន្តិច/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002768: ខ្ញុំ/PRO សុំ/VB ស្រា/NN ទំពាំងបាយជូរ/NN មួយ/CD កែវ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002769: ខ្ញុំ/PRO សុំ/VB ស្រា_បៀ/NN មួយ/CD ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002770: ខ្ញុំ/PRO សុំ/VB ស្រា_បៀរ/NN ក្នុង/IN ស្រុក/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002771: ខ្ញុំ/PRO សុំ/VB ស្រា_បៀរ/NN មួយ/CD មក/PA 
+btec-nict-aa-pos002772: ខ្ញុំ/PRO សុំ/VB ស្រា_បៀរ/NN មួយ/CD 
+btec-nict-aa-pos002773: ខ្ញុំ/PRO សុំ/VB ស្រា_បៀរ៍/NN ធំ/JJ មួយ/CD 
+btec-nict-aa-pos002774: ខ្ញុំ/PRO សុំ/VB ស្រា/NN ម៉ាទីនី/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002775: ខ្ញុំ/PRO សុំ/VB ស្រា/NN វីស្គី/PN មុន/IN ញ៉ាំ/VB ស៊ុប/NN ឬ/IN ក៏/RB ក្រោយ/IN ?/? 
+btec-nict-aa-pos002776: ខ្ញុំ/PRO សុំ/VB ស្រា/NN ស/JJ អាល្លឺម៉ង់/PN មួយ/CD កែវ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002777: ខ្ញុំ/PRO សុំ/VB ស្រា/NN សិរី/PN ស្ងួត/JJ 
+btec-nict-aa-pos002778: ខ្ញុំ/PRO សុំ/VB ស្រោម/NN សំបុត្រ/NN ខ្លះ/DT 
+btec-nict-aa-pos002779: ខ្ញុំ/PRO សុំ/VB ហតដក/NN ចំនួន/NN ពីរ/CD ?/? 
+btec-nict-aa-pos002780: ខ្ញុំ/PRO សុំ/VB ហតដក/PN ចំនួន/NN ពីរ/CD យក/VB ទៅ/IN ក្រៅ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002781: ខ្ញុំ/PRO សុំ/VB ហតដក/PN ពីរ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002782: ខ្ញុំ/PRO សុំ/VB ហាំប៊ឺហ្គឺ/PN និង/CC ដំឡូង_បារាំង/NN 
+btec-nict-aa-pos002783: ខ្ញុំ/PRO សុំ/VB ហិត/VB ក្លិន/NN វា/PRO សិន/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002784: ខ្ញុំ/PRO សុំ/VB ហូប/VB ត្រី/NN 
+btec-nict-aa-pos002785: ខ្ញុំ/PRO សុំ/VB ឡេ/NN លាប/VB សក់/NN ខ្លះ/DT មក/PA 
+btec-nict-aa-pos002786: ខ្ញុំ/PRO សុំ/VB អធ្យាស្រ័យ/VB ផង/RB លោក/PRO 
+btec-nict-aa-pos002787: ខ្ញុំ/PRO សុំ/VB អធ្យាស្រ័យ/VB 
+btec-nict-aa-pos002788: ខ្ញុំ/PRO សុំ/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC សែក/NN របស់/IN អ្នក/PRO ត្រូវ_បាន/VB បញ្ជូន/VB ត្រលប់/RB មក_វិញ/RB 
+btec-nict-aa-pos002789: ខ្ញុំ/PRO សុំ/VB អាហារ/NN ពេល_ព្រឹក/NN បែប/NN អាមេរិក/PN 
+btec-nict-aa-pos002790: ខ្ញុំ/PRO សុំ/VB ឱ្យ/IN មាន/VB រស់ជាតិ/NN ល្វីង/JJ បន្តិច/JJ 
+btec-nict-aa-pos002791: ខ្ញុំ/PRO សុំ/VB ឱ្យ/IN អ្នក/PRO ជូន/VB ខ្ញុំ/PRO ទៅ/IN សណ្ឋាគារ/NN ហែលតុន/PN 
+btec-nict-aa-pos002792: ខ្ញុំ/PRO សុំ/VB ឱ្យ/IN អ្នក/PRO ទទួល/VB បិទ/VB នៅ/IN ចំណត/NN ក្រោយ/IN ហើយ/RB សួរ/VB អំពី/IN ចំណត/NN រថ_យន្ត/NN 
+btec-nict-aa-pos002793: ខ្ញុំ/PRO សុំ/VB ឱ្យ/IN អ្នក/PRO មើល/VB សំណួរ/NN នៃ/IN វដ្ដ/NN ធុរ^កិច្ច/NN ផង/RB 
+btec-nict-aa-pos002794: ខ្ញុំ/PRO សុំ/VB អ្វី/PRO ញ៉ាំ/VB_JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002795: ខ្ញុំ/PRO សុំ/VB អំបិល/NN បន្តិច/JJ មក/PA 
+btec-nict-aa-pos002797: ខ្ញុំ/PRO សូម/VB -/SYM មួយ/CD 
+btec-nict-aa-pos002798: ខ្ញុំ/PRO សូម/VB កក់/VB កៅអី/NN សម្រាប់/IN ការ~សំដែង/NN ដោយ/IN គ្មាន/RB អាហារ/NN ពេល_ល្ងាច/NN 
+btec-nict-aa-pos002799: ខ្ញុំ/PRO សូម/VB កក់/VB ជើង_ហោះ_ហើរ/NN បន្ទាប់/JJ ដែល/RPN ខ្ញុំ/PRO អាច/VB ជិះ/VB នៅ/IN ថ្ងៃ/NN នេះ/DT 
+btec-nict-aa-pos002800: ខ្ញុំ/PRO សូម/VB កក់/VB បន្ទប់/NN និង/CC សេវា^កម្ម/NN ម៉ាស្សា/VB 
+btec-nict-aa-pos002801: ខ្ញុំ/PRO សូម/VB កក់/VB បន្ទប់/NN លេខ/NN ប្រាំ_ពីរ/CD សូន្យ/CD បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-aa-pos002802: ខ្ញុំ/PRO សូម/VB កក់/VB សម្រាប់/IN អាហារ/NN ពេល_ល្ងាច/NN យប់/NN នេះ/DT 
+btec-nict-aa-pos002803: ខ្ញុំ/PRO សូម/VB កាត់/VB សក់/NN និង/CC កោរ/VB ពុក_មាត់/NN 
+btec-nict-aa-pos002804: ខ្ញុំ/PRO សូម/VB កាស/NN ស្តាប់/VB_JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002805: ខ្ញុំ/PRO សូម/VB កាហ្វេ/NN និង/CC ទឹក_ដោះ_គោ/NN 
+btec-nict-aa-pos002806: ខ្ញុំ/PRO សូម/VB កាហ្វេ/NN ក្រាស់/JJ 
+btec-nict-aa-pos002807: ខ្ញុំ/PRO សូម/VB កាហ្វេ/NN ខ្លះ/DT នៅ/IN ពេល/NN ក្រោយ/JJ 
+btec-nict-aa-pos002808: ខ្ញុំ/PRO សូម/VB កាហ្វេ/NN មួយ/CD 
+btec-nict-aa-pos002809: ខ្ញុំ/PRO សូម/VB កុម្ម៉ង់/VB បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-aa-pos002810: ខ្ញុំ/PRO សូម/VB កុម្ម៉ង់/VB មួយ/CD ទៀត/RB ?/? 
+btec-nict-aa-pos002811: ខ្ញុំ/PRO សូម/VB កៅអី/NN ដែល/RPN នៅ/VB ជាប់/IN បង្អួច/NN 
+btec-nict-aa-pos002812: ខ្ញុំ/PRO សូម/VB កៅអី/NN នៅ/IN កណ្តាល/JJ យ៉រ/NN 
+btec-nict-aa-pos002813: ខ្ញុំ/PRO សូម/VB ក្រដាស/NN មិន/RB គិត/VB ប្រាក់/NN មួយ/CD មក/PA 
+btec-nict-aa-pos002814: ខ្ញុំ/PRO សូម/VB ខ្ចី/VB ស្គី/NN និង/CC ស្បែក_ជើង/NN មួយ/CD គូរ/NN
+btec-nict-aa-pos002815: ខ្ញុំ/PRO សូម/VB គិត/VB មើល/VB តិច/JJ ប្រហែល_ជា/IN ដប់/CD ពីរ/CD ថ្ងៃ/NN 
+btec-nict-aa-pos002816: ខ្ញុំ/PRO សូម/VB ចាប់/VB ជីពចរ/NN របស់/IN អ្នក/NN មើល/PA 
+btec-nict-aa-pos002817: ខ្ញុំ/PRO សូម/VB ចូល/VB ទៅ_កាន់/IN ហាង/NN 
+btec-nict-aa-pos002818: ខ្ញុំ/PRO សូម/VB ចូល_រួម/VB រំលែក/VB ទុក្ខ/NN ចំពោះ/IN អ្នក/NN ផង/RB 
+btec-nict-aa-pos002819: ខ្ញុំ/PRO សូម/VB ចេញ/VB 
+btec-nict-aa-pos002820: ខ្ញុំ/PRO សូម/VB ចែកចាយ/VB គំនិត/NN លោក/PRO 
+btec-nict-aa-pos002821: ខ្ញុំ/PRO សូម/VB ឆ្លង_កាត់/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002822: ខ្ញុំ/PRO សូម/VB ឆ្លើយ/VB នឹង/IN សំណួរ/NN នោះ/DT 
+btec-nict-aa-pos002823: ខ្ញុំ/PRO សូម/VB ឆ្អឹង_ជំនីរ/NN 
+btec-nict-aa-pos002824: ខ្ញុំ/PRO សូម/VB ការ~កុម្ម៉ង់/NN ពិសេស/JJ មួយ/CD 
+btec-nict-aa-pos002825: ខ្ញុំ/PRO សូម/VB ជូន_ពរ/VB អ្នក/PRO ជួប/VB តែ/RB អ្វី/PRO ដែល/RPN ល្អ/JJ ឥត/RB ខ្ចោះ/JJ 
+btec-nict-aa-pos002826: ខ្ញុំ/PRO សូម/VB ជូន/IN អាវ_ធំ/NN ដែល/RPN បាន/AUX បោក_អ៊ុត/VB ហើយ/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002827: ខ្ញុំ/PRO សូម/VB ឈ្មោះ/NN របស់/IN គ្រូ_ពេទ្យ/NN ដែល/RPN នៅ/VB ក្បែ/JJ នេះ/DT 
+btec-nict-aa-pos002828: ខ្ញុំ/PRO សូម/VB ឈ្មោះ/NN លោក/PRO ផង/RB ?/? 
+btec-nict-aa-pos002829: ខ្ញុំ/PRO សូម/VB ដប/NN ស្រា_បៀរ/NN ធំ/JJ មួយ/CD មក/VB 
+btec-nict-aa-pos002830: ខ្ញុំ/PRO សូម/VB ដំឡូង/NN ដុត/VB_JJ 
+btec-nict-aa-pos002831: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB អ្នក/PRO ទៅ/IN អ្នក/PRO រាល់/DT គ្នា/PRO 
+btec-nict-aa-pos002832: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB សម្រាប់/IN អាហារ/NN បារាំង/PN 
+btec-nict-aa-pos002833: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB ក្រវិល/NN 
+btec-nict-aa-pos002834: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB ខ្លួន_ខ្ញុំ/PRO  និង/CC ក្រុមហ៊ុន/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-aa-pos002835: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB ខ្លួន_ខ្ញុំ/PRO  ផ្ទាល់/JJ 
+btec-nict-aa-pos002836: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB ខ្លួន_ខ្ញុំ/PRO  
+btec-nict-aa-pos002837: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB គ្រឿង_អលង្ការ/NN 
+btec-nict-aa-pos002838: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB នូវ/IN មួក/NN ខោប៊យ/NN រឺ/IN ខ្សែ_ក្រវ៉ាត់/NN 
+btec-nict-aa-pos002839: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB ពី/IN ខ្លួន/PRO របស់/IN ខ្ញុំ/PRO 
+btec-nict-aa-pos002840: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB មិត្ត_ភក្តិ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-aa-pos002841: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB មិត្ត_ភក្តិ/NN ខ្ញុំ/PRO លោក/PRO វេជ្ជ_បណ្ឌិត/NN ប៊្លេក/PN 
+btec-nict-aa-pos002842: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB មិត្ត_ភក្តិ/NN របស់/IN លោក/PRO ប៊ីល/PN ស្ម៊ីធ/PN 
+btec-nict-aa-pos002843: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB មិត្ត_ភ័ក្ត្រ/NN របស់/IN ខ្ញុំ/PRO ម្នាក់/DT គឺ/VB លោក/PRO កាតូ/PN 
+btec-nict-aa-pos002844: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB ឧស្សាហ^កម្ម/NN បែប/NN បុរាណ/JJ ទុក/VB ជា/IN អនុសាសន៍/NN 
+btec-nict-aa-pos002845: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB អោយ/VB ជា/IN អនុសាសន៍/NN ថ្ងៃ/NN ម្សិល_ម៉្ងៃ/NN វិញ/RB 
+btec-nict-aa-pos002846: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB អ្នក/PRO ឱ្យ/IN លោក/PRO សាយ/PN ?/? 
+btec-nict-aa-pos002847: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB កៅអី/NN នៅ_ជិត/IN វង់/NN តន្ត្រី/NN នោះ/DT 
+btec-nict-aa-pos002848: ខ្ញុំ/PRO សូម/VB ណែនាំ/VB អ្នក/PRO មក/VB នៅ_ក្នុង/IN កំឡុង/NN ខែ_មិថុនា/PN ឬ/IN កក្កដា/PN ដែល/RPN ជា/VB រដូវ_កាល/NN ដ៏/RB ល្អ/JJ បំផុត/RB សម្រាប់/IN ឆ្នាំ/NN នេះ/DT 
+btec-nict-aa-pos002849: ខ្ញុំ/PRO សូម/VB តារាង/NN ពេល_វេលា/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-aa-pos002850: ខ្ញុំ/PRO សូម/VB តែ/NN ទឹក_កក/NN 
+btec-nict-aa-pos002851: ខ្ញុំ/PRO សូម/VB ថត/VB រូប/NN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002852: ខ្ញុំ/PRO សូម/VB ថ្នាំ/NN ក្តៅ/JJ ខ្លួន/NN 
+btec-nict-aa-pos002853: ខ្ញុំ/PRO សូម/VB ថ្នាំ/NN ឈឺ/JJ ក្រពះ/NN និង/CC ពោះវៀន/NN 
+btec-nict-aa-pos002854: ខ្ញុំ/PRO សូម/VB ថ្នាំ/NN ធ្វើ_ឱ្យ/VB សត្វ/NN ល្អិត/JJ មិន/RB ហ៊ាន/VB មក/VB ជិត/JJ 
+btec-nict-aa-pos002855: ខ្ញុំ/PRO សូម/VB ថ្នាំ/NN បំបាត់/VB ការ~ឈឺ_ចាប់/NN 
+btec-nict-aa-pos002856: ខ្ញុំ/PRO សូម/VB ថ្នាំ/NN ព្យាបាល/VB_JJ ផ្តាសាយ/NN 
+btec-nict-aa-pos002857: ខ្ញុំ/PRO សូម/VB ថ្នាំ/NN សម្រាប់/IN កៅ_សិប/CD ប្រាំ_បួន/CD ថ្ងៃ/NN 
+btec-nict-aa-pos002858: ខ្ញុំ/PRO សូម/VB ថ្នាំ/NN អង់ទីប៊ីយ៉ូទិច/PN 
+btec-nict-aa-pos002859: ខ្ញុំ/PRO សូម/VB ថ្នាំ/NN អាស្ពីរីន/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002860: ខ្ញុំ/PRO សូម/VB ទិញ/VB តែម/NN ប្រៃសណីយ៍/NN តម្លៃ/NN ៩០/CD សេន/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002861: ខ្ញុំ/PRO សូម/VB ទុក/RB វា/PRO នៅ/IN ជាមួយ/IN អ្នក/PRO ?/? 
+btec-nict-aa-pos002862: ខ្ញុំ/PRO សូម/VB ទុក/RB វា/PRO មួយ/CD យប់/NN ?/? 
+btec-nict-aa-pos002863: ខ្ញុំ/PRO សូម/VB ទែរម៉ូម៉ែត្រ/PN មួយ/CD 
+btec-nict-aa-pos002864: ខ្ញុំ/PRO សូម_ទោស/VB ខ្ញុំ/PRO ត្រូវតែ/VB លុប_ចោល/VB ការ~ណាត់_ជួប/NN ជាមួយ/IN អ្នក/PRO សិន/RB ហើយ/RB 
+btec-nict-aa-pos002865: ខ្ញុំ/PRO សូម_ទោស/VB ខ្ញុំ/PRO នឹង/AUX មើល/VB កន្លែង/NN ផ្សេង/JJ 
+btec-nict-aa-pos002866: ខ្ញុំ/PRO សូម_ទោស/VB ខ្ញុំ/PRO ប្រាកដ_ជា/RB មាន/VB លេខ/NN ខុស/JJ ហើយ/RB 
+btec-nict-aa-pos002867: ខ្ញុំ/PRO សូម_ទោស/VB ខ្ញុំ/PRO មិន/RB ដឹង/VB ទេ/PA 
+btec-nict-aa-pos002868: ខ្ញុំ/PRO សូម_ទោស/VB ខ្ញុំ/PRO មិន/RB ហូប/VB ទេ/PA 
+btec-nict-aa-pos002869: ខ្ញុំ/PRO សូម_ទោស/VB ខ្ញុំ/PRO មិន/RB អាច/VB និយាយ/VB បាន/VCOM ទេ/PA ពេល_នេះ/RB 
+btec-nict-aa-pos002870: ខ្ញុំ/PRO សូម_ទោស/VB ជើង_ហោះ_ហើរ/NN នេះ/DT ពេញ/JJ ហើយ/RB 
+btec-nict-aa-pos002871: ខ្ញុំ/PRO សូម_ទោស/VB តែ/RB ខ្ញុំ/PRO ត្រូវ/VB លុប_ចោល/VB ការ~ណាត់_ជួប/NN របស់/IN ខ្ញុំ/PRO នៅ/IN ម៉ោង/NN ១០/CD ព្រឹក/NN នេះ/DT 
+btec-nict-aa-pos002872: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO ចាំ/VB សាម_សិប/CD នាទី/NN ហើយ/RB 
+btec-nict-aa-pos002873: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO ប្រហែល_ជា/VB យឺត/JJ មួយ/CD ម៉ោង/NN 
+btec-nict-aa-pos002874: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO មិន/RB មាន/VB បន្ទប់/NN សម្រាប់/IN បន្ថែម/VB ទេ/PA 
+btec-nict-aa-pos002875: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO មិន/RB អាច/VB រក/VB វា/PRO ឃើញ/VCOM  ឡើយ/PA 
+btec-nict-aa-pos002876: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC ជក់/VB បារី/NN រំខាន/VB ខ្ញុំ/PRO 
+btec-nict-aa-pos002877: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC នៅ/IN ថ្ងៃ/NN នោះ/DT ខ្ញុំ/PRO នឹង/AUX មាន/VB ការ~រវល់/NN 
+btec-nict-aa-pos002878: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC យើង/PRO ពេញ/JJ ហើយ/RB 
+btec-nict-aa-pos002879: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC យើង/PRO មិន/RB ទទួល/VB លិខិត/NN អ្នក~ធ្វើ_ដំណើរ/NN ទេ/PA 
+btec-nict-aa-pos002880: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC យើង/PRO រក/VB មិន/RB ឃើញ/VCOM  ការបូប/NN របស់/IN អ្នក/PRO ទេ/PA 
+btec-nict-aa-pos002881: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC វា/PRO លក់/VB អស់/RB ហើយ/RB 
+btec-nict-aa-pos002882: ខ្ញុំ/PRO សូម_ទោស/VB ពេញ/JJ អស់/RB ទៅ_ហើយ/RB 
+btec-nict-aa-pos002883: ខ្ញុំ/PRO សូម_ទោស/VB យើង/PRO មិន/RB ទាន់/RB រៀបចំ/VB តុ/NN អ្នក/PRO ហើយ/RB ទេ/PA រហូត_ដល់/IN ម៉ោង/NN ប្រាំ_បួន/CD 
+btec-nict-aa-pos002884: ខ្ញុំ/PRO សូម_ទោស/VB លោក/PRO យើង/PRO មិន/RB អាច/VB ទទួល/VB លោក/PRO បាន/VCOM ទេ/PA ថ្ងៃ/NN នេះ/DT 
+btec-nict-aa-pos002885: ខ្ញុំ/PRO សូម_ទោស/VB វា/PRO ពេញ/JJ ហើយ/RB 
+btec-nict-aa-pos002886: ខ្ញុំ/PRO សូម_ទោស/VB អ្នក/PRO មិន/RB អាច/VB ទេ/PA 
+btec-nict-aa-pos002887: ខ្ញុំ/PRO សូម_ទោស/VB ខ្ញុំ/PRO ពិត_ជា/RB អញ្ចឹង/RB 
+btec-nict-aa-pos002888: ខ្ញុំ/PRO សូម_ទោស/VB គ្រូ_ពេទ្យ/NN ជាប់/VB រវល់/JJ 
+btec-nict-aa-pos002889: ខ្ញុំ/PRO សូម_ទោស/VB ដែល/RPN ខ្ញុំ/PRO មិន/RB បាន/AUX តេ/VB រក/IN អ្នក/PRO 
+btec-nict-aa-pos002890: ខ្ញុំ/PRO សូម_ទោស/VB ដែល/RPN ទុក/VB ឲ្យ/IN លោក/PRO រង់ចាំ/VB យូរ/JJ 
+btec-nict-aa-pos002891: ខ្ញុំ/PRO សូម_ទោស/VB ដែល/RPN បង្ក/VB ការ~លំបាក/NN ទើសទាល់/JJ 
+btec-nict-aa-pos002892: ខ្ញុំ/PRO សូម_ទោស/VB ដែល/RPN បាន/AUX គោះ/VB ទ្វារ/NN ច្រលំ/JJ បន្ទប់/NN 
+btec-nict-aa-pos002893: ខ្ញុំ/PRO សូម_ទោស/VB ដែល/RPN មក/VB យឺត/JJ 
+btec-nict-aa-pos002894: ខ្ញុំ/PRO សូម_ទោស/VB ដែល/RPN រំខាន/VB អ្នក/PRO 
+btec-nict-aa-pos002895: ខ្ញុំ/PRO សូម_ទោស/VB ដែល/RPN អោយ/IN អ្នក/PRO រង់ចាំ/VB 
+btec-nict-aa-pos002896: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO មាន/VB ការ~ណាត់_ជួប/NN 
+btec-nict-aa-pos002897: ខ្ញុំ/PRO សូម_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO មិន/RB អាច/VB ជួយ/VB អ្នក/PRO បាន/VCOM ទេ/PA 
+btec-nict-aa-pos002898: ខ្ញុំ/PRO សូម_ទោស/VB ពួក_យើង/PRO មាន/VB តែ/RB តំលៃ/NN មួយ/CD ប៉ុណ្ណោះ/JJ 
+btec-nict-aa-pos002899: ខ្ញុំ/PRO សូម_ទោស/VB វា/PRO គឺ_ជា/VB អ្វី/PRO ដែល/RPN ពួក_យើង/PRO មាន/VB 
+btec-nict-aa-pos002900: ខ្ញុំ/PRO សូម_ទោស/VB សម្រាប់/IN ការ/NN ដែល/RPN ខ្ញុំ/PRO ទូរស័ព្ទ/VB ទៅ/IN ព្រឹក/NN ព្រហាម/JJ ពេក/RB 
+btec-nict-aa-pos002901: ខ្ញុំ/PRO សូម_ទោស/VB សម្រាប់/IN ការ~មក/NN យឺត/JJ 
+btec-nict-aa-pos002902: ខ្ញុំ/PRO សូម_ទោស/VB សម្រាប់/IN គ្រប់/DT យ៉ាង/NN 
+btec-nict-aa-pos002903: ខ្ញុំ/PRO សូម_ទោស/VB អ្នក/PRO មិន/RB អាច/VB ទេ/PA 
+btec-nict-aa-pos002904: ខ្ញុំ/PRO សូម_ទោស/VB 
+btec-nict-aa-pos002906: ខ្ញុំ/PRO សូម/VB ធ្វើ/VB ការ~កុម៉្មង់/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002907: ខ្ញុំ/PRO សូម/VB ធ្វើ/VB ការ~ណែនាំ/NN ខ្លួន_ខ្ញុំ/PRO  
+btec-nict-aa-pos002908: ខ្ញុំ/PRO សូម/VB ធ្វើ/VB ការ~បញ្ជាក់/NN អំពី/IN ការ~ហោះ_ហើរ/NN 
+btec-nict-aa-pos002909: ខ្ញុំ/PRO សូម/VB ធ្វើ_តេស្ត/VB ទឹក_នោម/NN អ្នក/PRO 
+btec-nict-aa-pos002910: ខ្ញុំ/PRO សូម/VB និយាយ/VB ជាមួយ/IN លោក/PRO វ៉ូដ/PN បន្តិច/JJ ?/? 
+btec-nict-aa-pos002911: ខ្ញុំ/PRO សូម/VB និយាយ/VB ទៅ_កាន់/IN លោក/PRO ចន/PN 
+btec-nict-aa-pos002912: ខ្ញុំ/PRO សូម/VB បង្ហាញ/VB អ្នក/PRO ទៅ_កាន់/IN តុ/NN របស់/IN អ្នក/PRO 
+btec-nict-aa-pos002913: ខ្ញុំ/PRO សូម/VB បង្ហាញ/VB អ្នក/PRO ពី/IN របៀប/NN ធ្វើ/VB_JJ វា/PRO នោះ/DT ទេ/PA 
+btec-nict-aa-pos002914: ខ្ញុំ/PRO សូម/VB បញ្ជាក់/VB ជើង_ហោះ_ហើរ/NN របស់/IN ខ្ញុំ/PRO ឡើង_វិញ/RB 
+btec-nict-aa-pos002915: ខ្ញុំ/PRO សូម/VB បញ្ជាក់/VB ថា/IN កាល_វិភាគ/NN នៅ/IN ថ្ងៃ_ស្អែក/NN ទេ/PA ?/? 
+btec-nict-aa-pos002916: ខ្ញុំ/PRO សូម/VB បញ្ជាក់/VB ថា/IN អ្នក/PRO គួរ_តែ/VB ព្រមព្រៀង/VB ការ~ដោះ_ស្រាយ/NN កិច្ច~សន្យា/NN នានា/DT ពេល_នេះ/RB ហើយ/RB ធ្វើ/VB ការ~ទាក់ទង/NN ជាមួយ/IN យើង/PRO នៅ_ក្នុង/IN ពេល/NN ម៉ោង/NN ធ្វើ_ការ/VB_JJ ធ្វើ/VB គម្រោង/NN នៅ_ពេល/IN ពេល/NN អនាគត/NN មិន/RB អីចឹង/RB ?/? 
+btec-nict-aa-pos002917: ខ្ញុំ/PRO សូម/VB បញ្ជី/NN ឈ្មោះ/NN ពិសេស/JJ ថ្ងៃ/NN នេះ/DT 
+btec-nict-aa-pos002918: ខ្ញុំ/PRO សូម/VB បញ្ជី/NN ផលិត_ផល/NN មិន/RB គិត/VB ពន្ធ/NN 
+btec-nict-aa-pos002919: ខ្ញុំ/PRO សូម/VB បញ្ជី/NN មុខ/NN ម្ហូប/NN អាហារ/NN ពេល_ព្រឹក/NN 
+btec-nict-aa-pos002920: ខ្ញុំ/PRO សូម/VB បន្ទប់/NN ធំ/JJ ជាង/RB នេះ/DT 
+btec-nict-aa-pos002921: ខ្ញុំ/PRO សូម/VB បិទ/VB នៅ/IN ខាង_មុខ/NN នេះ/DT ផង/RB 
+btec-nict-aa-pos002922: ខ្ញុំ/PRO សូម/VB បិទ/VB នៅ/IN ជ្រុង/NN នោះ/DT 
+btec-nict-aa-pos002923: ខ្ញុំ/PRO សូម/VB ប្ដូរ/VB ជើង_ហោះ_ហើរ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-aa-pos002924: ខ្ញុំ/PRO សូម/VB ប្ដូរ/VB លុយ/NN រាយ/JJ 
+btec-nict-aa-pos002925: ខ្ញុំ/PRO សូម/VB ប្រាប់/VB ថា/IN យើង/PRO មាន/VB ការ~ប្រជុំ/NN មួយ/CD បន្ទប់/NN ទៀត/RB  ពី/IN យូកូហាម៉ា/PN 
+btec-nict-aa-pos002926: ខ្ញុំ/PRO សូម/VB ផែនទី/NN ផ្លូវ/NN ក្រោម/IN ដី/NN បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-aa-pos002927: ខ្ញុំ/PRO សូម/VB ផ្តល់/VB ទូរលេខ/NN មួយ/CD 
+btec-nict-aa-pos002928: ខ្ញុំ/PRO សូម/VB ផ្តល់/VB អនុសាសន៍/NN នេះ/DT
+btec-nict-aa-pos002929: ខ្ញុំ/PRO សូម/VB ផ្តល់/VB អនុសាសន៍/NN លើ/IN ផ្នែក/NN នេះ/DT 
+btec-nict-aa-pos002930: ខ្ញុំ/PRO សូម/VB ពន្យា/VB ពេល/NN សិន/RB 
+btec-nict-aa-pos002931: ខ្ញុំ/PRO សូម/VB ពិនិត្យ/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002932: ខ្ញុំ/PRO សូម/VB ពិនិត្យ_មើល/VB លោក/PRO 
+btec-nict-aa-pos002933: ខ្ញុំ/PRO សូម/VB ពិនិត្យ_មើល/VB ថា/IN តើ/QT នរណា/PRO គឺ/VB ស្ថិត/VB នៅ_ក្នុង/IN ការិយាល័យ/NN
+btec-nict-aa-pos002934: ខ្ញុំ/PRO សូម/VB ពិនិត្យ_មើល/VB ថា/IN តើ/QT នាង/PRO នៅ_ក្នុង/IN បន្ទប់/NN គេង/VB_JJ
+btec-nict-aa-pos002935: ខ្ញុំ/PRO សូម/VB ពិនិត្យ_មើល/VB បំពង់_ក/NN របស់/IN អ្នក/PRO 
+btec-nict-aa-pos002936: ខ្ញុំ/PRO សូម/VB ពិនិត្យ_មើល/VB ម៉ាយ/NN 
+btec-nict-aa-pos002937: ខ្ញុំ/PRO សូម/VB ពិនិត្យ_មើល/VB សិន/RB លោក/PRO 
+btec-nict-aa-pos002938: ខ្ញុំ/PRO សូម/VB ពិនិត្យ_មើល/VB សិន/RB 
+btec-nict-aa-pos002939: ខ្ញុំ/PRO សូម/VB ពិនិត្យ_មើល/VB ហ្វ្រាំង/NN និង/CC ម៉ាស៊ីន/NN 
+btec-nict-aa-pos002940: ខ្ញុំ/PRO សូម/VB ពិនិត្យ_មើល/VB អត្រា/NN ប្ដូរ/VB_JJ ប្រាក់/NN ដុល្លារ/PN ប្រាក់/NN យ៉េន/PN នៅ/IN ថ្ងៃ/NN នេះ/DT 
+btec-nict-aa-pos002941: ខ្ញុំ/PRO សូម/VB ពេល_វេលា/NN បន្ថែម/RB ទៀត/RB ដើម្បី/IN គិត/VB 
+btec-nict-aa-pos002942: ខ្ញុំ/PRO សូម/VB ព្យាយាម/VB នៅ_លើ/IN គូ/NN នៃ/IN ស្បែក_ជើង/NN នេះ/DT ?/? 
+btec-nict-aa-pos002943: ខ្ញុំ/PRO សូម/VB ព្យាយាម/VB នៅ_លើ/IN ចិញ្ចៀន/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-aa-pos002944: ខ្ញុំ/PRO សូម/VB ភួយ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002945: ខ្ញុំ/PRO សូម/VB ភេសជ្ជៈ/NN លាង/VB_JJ មាត់/NN មួយ/CD 
+btec-nict-aa-pos002946: ខ្ញុំ/PRO សូម/VB មាន/VB សំណួរ/NN មួយ/CD 
+btec-nict-aa-pos002947: ខ្ញុំ/PRO សូម/VB មួយ/CD ករណី/NN មាន/VB_JJ ចំនួន/NN នៃ/IN មនុស្ស/NN នៅ_ក្នុង/IN បន្ទុក/NN នោះ/DT 
+btec-nict-aa-pos002948: ខ្ញុំ/PRO សូម/VB មួយ/CD គូ/NN ទៀត/RB ?/? 
+btec-nict-aa-pos002949: ខ្ញុំ/PRO សូម/VB មើល/VB កតិកា/NN 
+btec-nict-aa-pos002950: ខ្ញុំ/PRO សូម/VB មើល/VB ឈ្មោះ/NN ស្រា/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002951: ខ្ញុំ/PRO សូម/VB មើល/VB ដុំ/NN នោះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002952: ខ្ញុំ/PRO សូម/VB មើល/VB បង្អួច/NN នៅ_ក្នុង/IN ឡាន/NN
+btec-nict-aa-pos002953: ខ្ញុំ/PRO សូម/VB មើល/VB បញ្ជី/NN ស្រា/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002954: ខ្ញុំ/PRO សូម/VB មើល/VB បន្តិច/JJ 
+btec-nict-aa-pos002955: ខ្ញុំ/PRO សូម/VB មើល/VB 
+btec-nict-aa-pos002956: ខ្ញុំ/PRO សូម/VB យក/VB កាបូប/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-aa-pos002957: ខ្ញុំ/PRO សូម/VB យក/VB ដូច_គ្នា/JJ ដែរ/RB 
+btec-nict-aa-pos002958: ខ្ញុំ/PRO សូម/VB យក/VB បន្ទប់/NN គ្មាន/RB ផ្សែង/NN បារី/NN 
+btec-nict-aa-pos002959: ខ្ញុំ/PRO សូម/VB យក/VB មួយ/CD ហ្នឹង/DT 
+btec-nict-aa-pos002960: ខ្ញុំ/PRO សូម/VB យក/VB វីស្គី/PN ជូន/VB ខ្ញុំ/PRO ឥឡូវ_នេះ/RB 
+btec-nict-aa-pos002961: ខ្ញុំ/PRO សូម/VB យក/VB ស្រា_បៀរ/NN ដាក់/VB ថូ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002962: ខ្ញុំ/PRO សូម/VB រក្សា/VB តម្លៃ/NN អាហារ/NN ក្រោម/IN សែ_សិប/CD ដុល្លារ/PN សម្រាប់/IN មនុស្ស/NN ម្នាក់/DT 
+btec-nict-aa-pos002963: ខ្ញុំ/PRO សូម/VB រំលឹក/VB ចង/VB សំបុត្រ/NN ទៅ/IN ខែ_មេសា/PN ថ្ងៃ/NN ១៥/CD 
+btec-nict-aa-pos002964: ខ្ញុំ/PRO សូម/VB លិខិត/NN ឆ្លង/VB_JJ ដែន/NN របស់/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002965: ខ្ញុំ/PRO សូម/VB លុប_ចោល/VB ការ~កុម្ម៉ង/NN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002966: ខ្ញុំ/PRO សូម/VB លើក/NN កែវ/NN មួយ/CD ដើម្បី/IN លោក/PRO វីល្លីម/PN របស់/IN យើង/PRO 
+btec-nict-aa-pos002967: ខ្ញុំ/PRO សូម/VB លេខ/NN ទូរស័ព្ទ/NN របស់/IN អ្នក/PRO ផង/RB 
+btec-nict-aa-pos002968: ខ្ញុំ/PRO សូម/VB លេខ/NN ទូរស័ព្ទ/NN និង/CC ឈ្មោះ/NN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-aa-pos002969: ខ្ញុំ/PRO សូម/VB លេខ/NN បន្ទប់/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-aa-pos002970: ខ្ញុំ/PRO សូម/VB សរសើរ/VB ចំពោះ/IN ការ~ទទួល/NN របស់/IN អ្នក/PRO និង/CC មិត្ត^ភាព/NN របស់/IN អ្នក/PRO 
+btec-nict-aa-pos002971: ខ្ញុំ/PRO សូម/VB សរសើរ/VB ចំពោះ/IN កិច្ច~សហ_ការ/NN របស់/IN អ្នក/PRO 
+btec-nict-aa-pos002972: ខ្ញុំ/PRO សូម/VB សរសើរ/VB ចំពោះ/IN សន្ទរកថា/NN របស់/IN អ្នក/PRO 
+btec-nict-aa-pos002973: ខ្ញុំ/PRO សូម/VB សរសើរ/VB ដោយ/IN ស្មោះ/JJ 
+btec-nict-aa-pos002974: ខ្ញុំ/PRO សូម/VB សរសើរ/VB នូវ/IN គិត/VB របស់/IN អ្នក/PRO ណាស់/RB 
+btec-nict-aa-pos002975: ខ្ញុំ/PRO សូម/VB សរសើរ/VB អ្នក/PRO 
+btec-nict-aa-pos002976: ខ្ញុំ/PRO សូម/VB សាក_ល្បង/VB វា/PRO 
+btec-nict-aa-pos002977: ខ្ញុំ/PRO សូម/VB សួរ/VB គាត់/PRO នៅ/IN ទី_នោះ/NN 
+btec-nict-aa-pos002978: ខ្ញុំ/PRO សូម/VB សួរ/VB លេខ/NN ទូរស័ព្ទ/NN 
+btec-nict-aa-pos002979: ខ្ញុំ/PRO សូម/VB សួរ/VB ហេតុ_ផល/NN អ្នក/PRO បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-aa-pos002980: ខ្ញុំ/PRO សូម/VB សួរ/VB អ្នក/PRO ដែល/RPN កំពុង/AUX អំពាវនាវ/VB ?/? 
+btec-nict-aa-pos002981: ខ្ញុំ/PRO សូម/VB សួរ/VB អ្នក/PRO កន្លែង/NN ដែល/RPN បន្ទប់/NN នៅ_សល់/VB ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-aa-pos002982: ខ្ញុំ/PRO សូម/VB សៀវភៅ/NN បញ្ជី/NN មុខ/NN បង្អែម/NN 
+btec-nict-aa-pos002983: ខ្ញុំ/PRO សូម/VB សេចក្ដី~ប្រកាស/NN 
+btec-nict-aa-pos002984: ខ្ញុំ/PRO សូម/VB ស្បៃ/NN រុំ/VB_JJ មួយ/CD 
+btec-nict-aa-pos002985: ខ្ញុំ/PRO សូម/VB ស្រា_បៀរ/NN ខ្លះ/DT មក/PA 
+btec-nict-aa-pos002986: ខ្ញុំ/PRO សូម/VB ស្រា/NN វីស្គី/PN ដាក់/VB_JJ ឌុប/JJ ធម្មតា/JJ 
+btec-nict-aa-pos002987: ខ្ញុំ/PRO សូម/VB ស្រា/NN វីស្គី/PN ដាក់/VB_JJ ឌុប/JJ លាយ/VB ជាមួយ/IN ទឹក/NN 
+btec-nict-aa-pos002988: ខ្ញុំ/PRO សូម/VB សំបុត្រ/NN ពីរ/CD សម្រាប់/IN ការ~ប្រកួត/NN កីឡា/NN រាត្រី/NN នេះ/DT ?/? 
+btec-nict-aa-pos002989: ខ្ញុំ/PRO សូម/VB សំឡី/NN អនាម័យ/NN មួយ/CD 
+btec-nict-aa-pos002990: ខ្ញុំ/PRO សូម/VB ហៅ/VB អ្នក/PRO នៅ/IN ការិយាល័យ/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-aa-pos002991: ខ្ញុំ/PRO សូម_អញ្ជើញ/VB អ្នក/PRO អាហារ/NN ពេល_ល្ងាច/NN ក្រោយ/IN ទៀត/RB នៅ/IN ល្ងាច/NN ថ្ងៃ_សុក្រ/PN 
+btec-nict-aa-pos002992: ខ្ញុំ/PRO សូម/VB អត់_ទោស/VB ខ្ញុំ/PRO ចង់/VB កុម្ម៉ង់/VB ពេល/NN ឥលូវ/RB 
+btec-nict-aa-pos002993: ខ្ញុំ/PRO សូម/VB អធ្យាស្រ័យ/VB លោក/PRO មន្ត្រី/NN 
+btec-nict-aa-pos002994: ខ្ញុំ/PRO សូម/VB អធ្យាស្រ័យ/VB សម្រាប់/IN ការ~រំខាន/NN អ្នក/PRO 
+btec-nict-aa-pos002995: ខ្ញុំ/PRO សូម/VB អធ្យាស្រ័យ/VB 
+btec-nict-aa-pos002996: ខ្ញុំ/PRO សូម/VB អនុញ្ញាត/VB ណែនាំ/VB មិត្ត_ភក្តិ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-aa-pos002997: ខ្ញុំ/PRO សូម/VB អបអរ/VB 
+btec-nict-aa-pos002998: ខ្ញុំ/PRO សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO មិន/RB យល់/VB ពី/IN អ្នក/PRO សោះ/PA 
+btec-nict-aa-pos002999: ខ្ញុំ/PRO សូម/VB អភ័យ_ទោស/VB ពួក_យើង/PRO លក់/VB អស់/RB ហើយ/RB 
+btec-nict-aa-pos003000: ខ្ញុំ/PRO សូម/VB អភ័យ_ទោស/VB ជា/IN អណេក/JJ ផង/RB ប៉ុន្តែ/CC ថ្ងៃ/NN នេះ/DT ខ្ញុំ/PRO មិន/RB អាច/VB ទៅ/VB លេង/VB អ្នក/PRO បាន/VCOM ទេ/PA 
+btec-nict-aa-pos003001: ខ្ញុំ/PRO សូម/VB អភ័យ_ទោស/VB 
+btec-nict-aa-pos003002: ខ្ញុំ/PRO សូម/VB អរគុណ/VB ច្រើន/JJ 
+btec-nict-aa-pos003003: ខ្ញុំ/PRO សូម/VB អរគុណ/VB ជា/IN ពន្លឹក/JJ ដល់/IN អ្នក/PRO 
+btec-nict-aa-pos003004: ខ្ញុំ/PRO សូម/VB អរគុណ/VB ដល់/IN អ្នក/PRO ទាំងអស់/DT គ្នា/PRO ដែល/RPN បាន/AUX ជម្រុញ/VB ឱ្យ/IN មាន/VB ភាព~ជោគជ័យ/NN ក្នុង/IN កិច្ច~ប្រជុំ/NN នា/IN ថ្ងៃ/NN នេះ/DT 
+btec-nict-aa-pos003005: ខ្ញុំ/PRO សូម/VB អរគុណ/VB អ្នក/PRO ជា/IN ពន្លឹក/JJ 
+btec-nict-aa-pos003006: ខ្ញុំ/PRO សូម/VB អាហារ/NN ពេល_ព្រឹក/NN ទី/NN ពីរ/CD 
+btec-nict-aa-pos003007: ខ្ញុំ/PRO សូម/VB អេសស្រ្ពេសសូ/PN 
+ខ្ញុំ/PRO នឹង/AUX ហៅ/VB លោក/PRO នៅ/IN ពេល/NN ដែល/RPN ពួក_យើង/PRO មាន/VB តុ/NN 
+ខ្ញុំ/PRO យក/VB ទឹក_អប់/NN នេះ/DT ១/CD អង់/NN 
+តើ/QT អ្នក/PRO នឹង/AUX ស្នាក់/VB នៅ/IN រយៈ_ពេល/NN ប៉ុន្មាន/PRO ?/? 
+តើ/QT អ្នក/PRO មាន/VB កាបូប/NN សម្រាប់/IN ពិនិត្យ/VB ទេ/PA ?/? 

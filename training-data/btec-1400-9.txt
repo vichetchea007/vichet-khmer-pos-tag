@@ -1,0 +1,97 @@
+btec-nict-pos014901: ខ្ញុំ/PRO នឹង/AUX នឹក/VB អ្នក/PRO 
+btec-nict-pos014902: ខ្ញុំ/PRO នឹង/AUX នាំ/VB អ្នក/PRO ទៅ/IN បន្ទប់/NN ល/VB_JJ សំលៀកបំពាក់/NN 
+btec-nict-pos014903: ខ្ញុំ/PRO នឹង/AUX នៅ/VB កាលីហ្វញ៉ា/PN រយៈ_ពេល/NN បី/CD ថ្ងៃ/NN 
+btec-nict-pos014904: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ក្នុង/IN សណ្ឋាគារ/NN ហ៊ីលតុន/PN រហូត_ដល់/IN ថ្ងៃ_សុក្រ/PN ក្រោយ/JJ 
+btec-nict-pos014905: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ជាមួយ/IN អ្នក/PRO ក្នុង/IN ពេល/NN នេះ/DT 
+btec-nict-pos014906: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ជាមួយ/IN មិត្ត/NN ខ្ញុំ/PRO 
+btec-nict-pos014907: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ជាមួយ/IN អ្នក/PRO 
+btec-nict-pos014908: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ដប់/CD ប្រាំ/CD នាទី/NN ប្លាយ/JJ ក្នុង/IN កិច្ច~ប្រជុំ/NN នេះ/DT 
+btec-nict-pos014909: ខ្ញុំ/PRO នឹង/AUX នៅ/VB តុ/NN ការិយាល័យ/NN ពេល/NN អ្នក/PRO មក/VB ទី_នេះ/RB 
+btec-nict-pos014910: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB ២/CD ខែ/NN 
+btec-nict-pos014911: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB តែ/RB មួយ/CD ថ្ងៃ/NN 
+btec-nict-pos014912: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB ប្រាំ_មួយ/CD ថ្ងៃ/NN 
+btec-nict-pos014913: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB មួយ/CD ថ្ងៃ/NN 
+btec-nict-pos014914: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB រយៈ_ពេល/NN ដប់/CD ថ្ងៃ/NN 
+btec-nict-pos014915: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB រយៈ_ពេល/NN បី/CD ថ្ងៃ/NN ប៉ុណ្ណោះ/JJ 
+btec-nict-pos014916: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB រយៈ_ពេល/NN បី/CD ថ្ងៃ/NN 
+btec-nict-pos014917: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB រយៈ_ពេល/NN ប្រាំ/CD ថ្ងៃ/NN 
+btec-nict-pos014918: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB រយៈ_ពេល/NN ពីរ/CD សប្ដាហ៍/NN 
+btec-nict-pos014919: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB រហូត_ដល់/IN ថ្ងៃ_ទី/NN ប្រាំ_បួន/CD 
+btec-nict-pos014920: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB រហូត_ដល់/IN ថ្ងៃ_ស្អែក/NN 
+btec-nict-pos014921: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នេះ/RB 
+btec-nict-pos014922: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នោះ/RB ដើម្បី/IN រក_មើល/VB ជុំវិញ/IN នៅ/IN ចំណុច/NN ដ៏/RB ល្បី/JJ ប្រវត្តិ_សាស្ត្រ/NN 
+btec-nict-pos014923: ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ទី_នោះ/RB ដោយ/IN រថ_ភ្លើង/NN 
+btec-nict-pos014924: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នោះ/RB នៅ/IN ម៉ោង/NN ដប់/CD 
+btec-nict-pos014925: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នោះ/RB ផង_ដែរ/RB 
+btec-nict-pos014926: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នោះ/RB រយៈ_ពេល/NN ប្រាំ_មួយ/CD ម៉ោង/NN 
+btec-nict-pos014927: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ទី_នោះ/RB រយៈ_ពេល/NN មួយ/CD ម៉ោង/NN 
+btec-nict-pos014928: ខ្ញុំ/PRO នឹង/AUX នៅ/VB រហូត_ដល់/IN យើង/PRO បាន/VB កន្លែង/NN អង្គុយ/VB_JJ 
+btec-nict-pos014929: ខ្ញុំ/PRO នឹង/AUX នៅ/VB រង់ចាំ/VB 
+btec-nict-pos014930: ខ្ញុំ/PRO នឹង/AUX នៅ/VB សណ្ឋាគារ/NN ប្រហែល_ជា/IN ម៉ោង/NN ដប់/CD កន្លះ/JJ យប់/NN នេះ/DT 
+btec-nict-pos014931: ខ្ញុំ/PRO នឹង/AUX នៅ/VB សណ្ឋាគារ/NN អាលហ្វា/PN រហូត_ដល់/IN ព្រឹក/NN នៃ/IN ថ្ងៃ_ទី/NN ដប់/CD ប្រាំ_ពីរ/CD 
+btec-nict-pos014932: ខ្ញុំ/PRO នឹង/AUX នៅ/VB ឯ/IN សណ្ឋាគារ/NN នេះ/DT នៅ/IN យប់/NN នេះ/DT 
+btec-nict-pos014933: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB បន្ទប់/NN អ្នក/PRO 
+btec-nict-pos014934: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB ផ្លូវ/NN អោយ/IN អ្នក/PRO 
+btec-nict-pos014935: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB ផ្លូវ/NN អ្នក/PRO 
+btec-nict-pos014937: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO សូម/VB មក/VB តាម/IN ផ្លូវ/NN នេះ/DT 
+btec-nict-pos014938: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO ខ្លះ/DT 
+btec-nict-pos014939: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO ទៅ_កាន់/IN កៅអី/NN របស់/IN អ្នក/PRO 
+btec-nict-pos014940: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO នូវ/IN ប្រអប់/NN បញ្ញើ/NN ដែល/RPN មាន/VB សុវតិ្ថភាព/NN របស់/IN អ្នក/PRO 
+btec-nict-pos014941: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO នូវ/IN របស់/IN មួយ/CD ដែល/RPN គួរ_ឲ្យ/VB ចាប់_អារម្មណ៍/VB 
+btec-nict-pos014942: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO នៅ/IN ជុំវិញ/IN ហើយ/RB ពន្យល់/VB ប្រាប់/VB ពី/IN ប្រភេទ/NN នីមួយ/DT ៗ/DBL 
+btec-nict-pos014943: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO ពី/IN កន្លែង/NN ដែល/RPN ត្រូវ/VB ចុះ/VB 
+btec-nict-pos014944: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO ពី/IN ខ្សែ_ក/NN ដ៏/RB ស្រស់_ស្អាត/JJ មួយ/CD នេះ/DT 
+btec-nict-pos014945: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO ពី/IN របៀប/NN ញុំា/VB_JJ អាហារ/NN នេះ/DT 
+btec-nict-pos014946: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO ពី/IN របៀប/NN បូម/VB_JJ ឧស្ម័ន/NN 
+btec-nict-pos014947: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO ពី/IN របៀប/NN ប្រើ/VB_JJ ចង្កឹះ/NN 
+btec-nict-pos014948: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO មួយ_ចំនួន/DT 
+btec-nict-pos014949: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO មួយ/CD ដ៏/RB ល្អ/JJ បំផុត/RB ដែល/RPN ត្រូវ_បាន/VB គេ/PRO ហៅ/VB ថា/IN សុជីវធម៌/NN
+btec-nict-pos014950: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO របៀប/NN ប្រើ/VB_JJ វា/PRO 
+btec-nict-pos014951: ខ្ញុំ/PRO នឹង/AUX បង្ហាញ/VB អ្នក/PRO 
+btec-nict-pos014952: ខ្ញុំ/PRO នឹង/AUX បង់/VB បើ/CC អ្នក/PRO ចង់/VB 
+btec-nict-pos014953: ខ្ញុំ/PRO នឹង/AUX បង់/VB ជា/IN លុយ/NN សុទ្ធ/JJ 
+btec-nict-pos014954: ខ្ញុំ/PRO នឹង/AUX បង់/VB ជា/IN សាច់_ប្រាក់/NN នោះ/DT ទេ/PA ប៉ុន្តែ/CC សូម/VB ឱ្យ/VB ខ្ញុំ/PRO អាន/VB វា/PRO 
+btec-nict-pos014955: ខ្ញុំ/PRO នឹង/AUX បង់/VB ជា/IN សាច់_ប្រាក់/NN 
+btec-nict-pos014956: ខ្ញុំ/PRO នឹង/AUX បង់/VB ជា/IN សែក/NN អ្នក~ធ្វើ_ដំណើរ/NN 
+btec-nict-pos014957: ខ្ញុំ/PRO នឹង/AUX បង់/VB ដោយ/IN ប័ណ្ណ/NN ឥណទាន/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos014958: ខ្ញុំ/PRO នឹង/AUX បង់/VB តាម/IN ធនាគារ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos014959: ខ្ញុំ/PRO នឹង/AUX បង់/VB តាម/IN ប័ណ្ណ/NN ឥណទាន/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos014960: ខ្ញុំ/PRO នឹង/AUX បង់/VB តាម/IN ភ្នាក់ងារ/NN ផ្ទេរ/VB_JJ ប្រាក់/NN
+btec-nict-pos014961: ខ្ញុំ/PRO នឹង/AUX បង់/VB ថ្លៃ/NN វា/PRO នៅ/IN ទី_នេះ/NN 
+btec-nict-pos014962: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB ខុស_គ្នា/RB ដូច្នេះ/RB សូម/VB ធ្វើ/VB ការ~គណនា/NN 
+btec-nict-pos014963: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB ចេញ/PA នៅ/IN ម៉ោង/NN ដប់/CD 
+btec-nict-pos014964: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB ជំនួស/RB ការ~ប្រើ/NN ក្រេឌីត/PN កាដ/NN 
+btec-nict-pos014965: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB ដាច់_ដោយ_ឡែក/RB ពី/IN គ្នា/PRO 
+btec-nict-pos014966: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB ដោយ/IN ប្រើ/VB ការ~ធានា_រ៉ាប់រង/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos014967: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB ដោយ/IN ការ~ពិនិត្យ/NN 
+btec-nict-pos014969: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB ដោយ/IN ប័ណ្ណ/NN ឥណទាន/NN 
+btec-nict-pos014971: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB តាម/IN មូលប្បទាន_ប័ត្រ/NN អ្នក~ធ្វើ_ដំណើរ/NN 
+btec-nict-pos014972: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB ថ្លៃ/NN ទូរស័ព្ទ/NN 
+btec-nict-pos014973: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB នៅ/IN បញ្ជរ/NN ស្ពាន/NN 
+btec-nict-pos014974: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB សម្រាប់/IN តែ/RB មួយ/CD ចំណែក/NN ប៉ុណ្ណោះ/JJ 
+btec-nict-pos014975: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB សម្រាប់/IN យើង/PRO ទាំងអស់/DT គ្នា/PRO 
+btec-nict-pos014976: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB សំរាប់/IN ការ~ខូច_ខាត/NN 
+btec-nict-pos014977: ខ្ញុំ/PRO នឹង/AUX បង់_ប្រាក់/VB 
+btec-nict-pos014978: ខ្ញុំ/PRO នឹង/AUX បង់/VB ពេល_នេះ/RB 
+btec-nict-pos014979: ខ្ញុំ/PRO នឹង/AUX បង់/VB មូលប្បទាន_ប័ត្រ/NN របស់/IN អ្នក~ដំណើរ/NN 
+btec-nict-pos014980: ខ្ញុំ/PRO នឹង/AUX បង់_លុយ/VB ដោយ/IN ប្រើ/VB ក្រេឌីត/PN កាត/NN 
+btec-nict-pos014981: ខ្ញុំ/PRO នឹង/AUX បង់_លុយ/VB ដោយ/IN ប្រើ/VB សែក/NN សំរាប់/IN អ្នក~ធ្វើ_ដំណើរ/NN 
+btec-nict-pos014982: ខ្ញុំ/PRO នឹង/AUX បង់_លុយ/VB នូវ/IN វិក្ក័យប័ត្រ/NN ខ្ញុំ/PRO មុន_ពេល/IN ខ្ញុំ/PRO ចេញ/VB នៅ/IN ព្រឹក/NN ថ្ងៃ_ស្អែក/NN 
+btec-nict-pos014983: ខ្ញុំ/PRO នឹង/AUX បង់_លុយ/VB ផ្តាច់/RB 
+btec-nict-pos014984: ខ្ញុំ/PRO នឹង/AUX បង់_លុយ/VB អោយ/IN ពេល_ក្រោយ/NN 
+btec-nict-pos014985: ខ្ញុំ/PRO នឹង/AUX បង់/VB វា/PRO ជាមួយ_និង/IN មូលប្បទាន_ប័ត្រ/NN ទេសចរណ៍/NN 
+btec-nict-pos014986: ខ្ញុំ/PRO នឹង/AUX បង់/VB វា/PRO ជាមួយ/IN ប័ណ្ណ/NN ឥណទាន/NN នេះ/DT 
+btec-nict-pos014987: ខ្ញុំ/PRO នឹង/AUX បង់/VB វា/PRO ដោយ/IN ប័ណ្ណ/NN ឥណទាន/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos014988: ខ្ញុំ/PRO នឹង/AUX បង់/VB ហា_សិប/CD ដុល្លារ/PN 
+btec-nict-pos014989: ខ្ញុំ/PRO នឹង/AUX បង់/VB អោយ/IN វា/PRO 
+btec-nict-pos014990: ខ្ញុំ/PRO នឹង/AUX បង់/VB 
+btec-nict-pos014991: ខ្ញុំ/PRO នឹង/AUX បញ្ចប់/VB មួយ/CD នេះ/DT 
+btec-nict-pos014992: ខ្ញុំ/PRO នឹង/AUX បញ្ចុះ/VB តម្លៃ/NN សម្រាប់/IN អ្នក/PRO 
+btec-nict-pos014993: ខ្ញុំ/PRO នឹង/AUX បញ្ចុះ/VB តម្លៃ/NN ឱ្យ/IN អ្នក/PRO បាន/VCOM ប្រាំ/CD ភាគ_រយ/NN 
+btec-nict-pos014994: ខ្ញុំ/PRO នឹង/AUX បញ្ចុះ/VB តំលៃ/NN អោយ/IN អ្នក/PRO 
+btec-nict-pos014995: ខ្ញុំ/PRO នឹង/AUX បញ្ចូន/VB ទូរស័ព្ទ/NN ទៅ/IN តុ/NN ទទួល/VB_JJ ការ~កក់/NN 
+btec-nict-pos014996: ខ្ញុំ/PRO នឹង/AUX បញ្ចូន/VB នរណា/PRO ម្នាក់/DT ទៅ/IN បន្ទប់/NN របស់/IN អ្នក/PRO 
+btec-nict-pos014997: ខ្ញុំ/PRO នឹង/AUX បញ្ជាក់/VB តាម/IN ទូរស័ព្ទ/NN 
+btec-nict-pos014998: ខ្ញុំ/PRO នឹង/AUX បញ្ជាក់/VB ពី/IN ការ~កក់_ទុក/NN របស់/IN ខ្ញុំ/PRO ម្តង/RB ទៀត/JJ 
+btec-nict-pos014999: ខ្ញុំ/PRO នឹង/AUX បញ្ជាក់/VB ម្តង/RB ទៀត/JJ 
+btec-nict-pos015000: ខ្ញុំ/PRO នឹង/AUX បញ្ជា/VB ជា_ថ្មី/RB ម្តង/RB ទៀត/JJ នៅ/IN ពេល_ក្រោយ/NN 

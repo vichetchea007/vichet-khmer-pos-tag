@@ -1,0 +1,500 @@
+btec-nict-pos090000: សូម/VB ស្រា/NN វីស្គី/PN រស់ជាតិ/NN ពោត/NN ពីរ/CD ដប/NN មក/PA 
+btec-nict-pos090001: សូម/VB ស្រា/NN វីស្គី/PN អាឡឺម៉ង់/PN នៅ_លើ/IN ថ្ម/NN ផង/RB ណា/PA 
+btec-nict-pos090002: សូម/VB ស្រា/NN ស/JJ មួយ/CD កែវ/NN មក/PA 
+btec-nict-pos090003: សូម/VB ស្រា/NN ស/JJ មួយ/CD ដប/NN តូច/JJ 
+btec-nict-pos090004: សូម/VB ស្រា/NN ស្កត់/PN មួយ/CD ដប/NN មក/PA 
+btec-nict-pos090005: សូម/VB ស្រា/NN ស្កុតច៍/PN ដាក់/VB ទឹក_កក/NN មួយ/CD កែវ/NN 
+btec-nict-pos090006: សូម/VB ស្រា/NN ស្កុត/PN និង/CC ទឹក/NN 
+btec-nict-pos090007: សូម/VB ស្រា/NN ស្តក់/PN និង/CC ទឹក/NN សុទ្ធ/JJ  
+btec-nict-pos090008: សូម/VB ស្រា/NN ហែននីហ្គែន/PN 
+btec-nict-pos090010: សូម/VB ស្រូប/VB ដង្ហើម/NN អោយ/IN បាន/VCOM វែង/JJ 
+btec-nict-pos090011: សូម/VB ស្រូវ/NN រ៉ៃ/PN 
+btec-nict-pos090012: សូម/VB ស្រូវ/NN សាឡី/PN 
+btec-nict-pos090013: សូម/VB ស្រួល/JJ ក្នុង/IN ការ~ដោះ_ស្រាយ/NN 
+btec-nict-pos090014: សូម/VB ស្លាបព្រា/NN មួយ/CD ទៀត/RB 
+btec-nict-pos090015: សូម/VB ស្លៀក_ពាក់/VB ធម្មតា/JJ 
+btec-nict-pos090016: សូម_ស្វាគមន៍/VB លោក/PRO គិតាណូ/PN 
+btec-nict-pos090017: សូម_ស្វាគមន៍/VB និង/CC ទិវា/NN សួស្តី/JJ 
+btec-nict-pos090018: សូម_ស្វាគមន៍/VB ប៉ប/PN 
+btec-nict-pos090020: សូម_ស្វាគមន៍/VB ការ~មក_ដល់/NN សណ្ឋាគារ/NN របស់/IN ពួក_យើង/PRO 
+btec-nict-pos090021: សូម_ស្វាគមន៍/VB ការ~មក_វិញ/NN 
+btec-nict-pos090022: សូម_ស្វាគមន៍/VB ដែល/RPN បាន/AUX មក_ដល់/VB ហ្គូដ/PN សាម៉ារីតាន់/PN អេស្ដេត/PN 
+btec-nict-pos090023: សូម_ស្វាគមន៍/VB ដែល/RPN អ្នក/PRO អញ្ជើញ/VB មក/VB ?/? 
+btec-nict-pos090024: សូម_ស្វាគមន៍/VB ត្រឡប់_មក/VB_JJ ផ្ទះ/NN វិញ/RB 
+btec-nict-pos090025: សូម_ស្វាគមន៍/VB មក_កាន់/IN រ៉េកាល/PN 
+btec-nict-pos090026: សូម_ស្វាគមន៍/VB មក_កាន់/IN គណបក្ស/NN នេះ/DT 
+btec-nict-pos090027: សូម_ស្វាគមន៍/VB មក_កាន់/IN គេហ_ដ្ឋាន/NN របស់/IN យើង/PRO 
+btec-nict-pos090028: សូម_ស្វាគមន៍/VB មក_កាន់/IN បន្ទះ/NN ឈីប/PN អិនដែល៍/PN 
+btec-nict-pos090029: សូម_ស្វាគមន៍/VB មក_កាន់/IN ប្រទេស/NN ជប៉ុន/PN 
+btec-nict-pos090030: សូម_ស្វាគមន៍/VB មក_កាន់/IN ផ្ទះ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090031: សូម_ស្វាគមន៍/VB មក_កាន់/IN ផ្ទះ/NN របស់/IN យើង/PRO អ្នក~នាង/NN អូស៊ឹកា/PN 
+btec-nict-pos090032: សូម_ស្វាគមន៍/VB មក_កាន់/IN សណ្ឋាគារ/NN អង្គរ/PN
+btec-nict-pos090033: សូម_ស្វាគមន៍/VB មក_កាន់/IN សហ_រដ្ឋ/NN អាមេរិក/PN 
+btec-nict-pos090034: សូម_ស្វាគមន៍/VB មក_កាន់/IN សាលា_រៀន/NN របស់/IN យើង/PRO 
+btec-nict-pos090035: សូម_ស្វាគមន៍/VB មក/IN ជប៉ុន/PN លោក/PRO អីវ៉ាន់/PN 
+btec-nict-pos090036: សូម_ស្វាគមន៍/VB  ត្រឡប់_មក/VB_JJ ផ្ទះ/NN វិញ/RB 
+btec-nict-pos090037: សូម_ស្វាគមន៍/VB ស្ថានីយ/NN ក្នុង/IN ស្រុក/NN 
+btec-nict-pos090041: សូម/VB ស្វែង_យល់/VB ពី/IN ម៉ោង/NN ដែល/RPN រថ_ភ្លើង/NN ចុង_ក្រោយ/JJ ទៅ/IN ប៉ារីស/PN ចេញ/VB 
+btec-nict-pos090042: សូម/VB ស្វែង_រក/VB វ៉ាលី/NN របស់/IN ខ្ញុំ/PRO ឱ្យ/IN ខ្ញុំ/PRO ផង/RB 
+btec-nict-pos090043: សូម/VB ស្វែង_រក/VB វា/PRO ខ្លួន_អ្នក/PRO ផ្ទាល់/JJ នៅ_ក្នុង/IN ឡាន/NN កុងទីន័រ/PN 
+btec-nict-pos090044: សូម/VB ស្វែង_រក/VB វា/PRO ភ្លាម/RB ៗ/DBL 
+btec-nict-pos090045: សូម/VB សំដែង/VB ការ~គោរព/NN ដ៏/RB ប្រសើរ/JJ បំផុត/RB របស់/IN ខ្ញុំ/PRO ដល់/IN អភិបាល/NN រដ្ឋ/NN លោក/PRO ផង/RB 
+btec-nict-pos090046: សូម/VB សំដែង/VB ការ~អបអរ_សាទរ/NN 
+btec-nict-pos090047: សូម/VB សំណាង/NN ល្អ/JJ លោក/PRO 
+btec-nict-pos090048: សូម/VB សំណាង/NN ល្អ/JJ 
+btec-nict-pos090049: សូម/VB សំបុត្រ/NN កន្លែង/NN អង្គុយ/VB_JJ ដែល/RPN មាន/VB តំលៃ/NN ធូរ/JJ ថ្លៃ/NN ចំនួន/NN ពីរ/CD 
+btec-nict-pos090050: សូម/VB សំបុត្រ/NN ចូល/VB_JJ ទស្សនា/VB_JJ ពីរ/CD 
+btec-nict-pos090051: សូម/VB សំបុត្រ/NN ចំនួន/NN ពីរ/CD 
+btec-nict-pos090052: សូម/VB សំបុត្រ/NN ជើង_ហោះ_ហើរ/NN 
+btec-nict-pos090053: សូម/VB សំបុត្រ/NN តែ/RB ទៅ/VB_JJ ទៅ_កាន់/IN កូបេ/PN 
+btec-nict-pos090054: សូម/VB សំបុត្រ/NN ថ្នាក់/NN ទី/NN ពីរ/CD ពីរ/CD សំរាប់/IN រថ_ភ្លើង/NN ប្រាំ_បួន/CD សាម_សិប/CD 
+btec-nict-pos090055: សូម/VB សំបុត្រ/NN ថ្នាក់/NN លំដាប់/NN លេខ/NN មួយ_ចំនួន/DT ពីរ/CD 
+btec-nict-pos090056: សូម/VB សំបុត្រ/NN ទៅ/VB_JJ ឈីហ្គាហ្គូ/PN 
+btec-nict-pos090057: សូម/VB សំបុត្រ/NN ទៅ/VB_JJ ដូវើ/PN ពីរ/CD សំរាប់/IN សេខិន/PN ក្លាស/PN 
+btec-nict-pos090058: សូម/VB សំបុត្រ/NN ទៅ/VB_JJ ទីក្រុង/NN ញ៉ូវយ៉ក/PN 
+btec-nict-pos090059: សូម/VB សំបុត្រ/NN ទៅ/VB_JJ ទីក្រុង/NN វ៉ាស៊ីងតោន/PN មួយ/CD មក/PA 
+btec-nict-pos090060: សូម/VB សំបុត្រ/NN ទៅ/VB_JJ មក/VB_JJ ជិះ/VB_JJ លេង/RB ជុំវិញ/IN ទៅ_កាន់/IN ម៉ាយអាមិ/PN 
+btec-nict-pos090061: សូម/VB សំបុត្រ/NN ទៅ/VB_JJ មក/VB_JJ ទៅ_កាន់/IN ឈិខាហ្គុ/PN 
+btec-nict-pos090062: សូម/VB សំបុត្រ/NN ទៅ/VB_JJ មក/VB_JJ 
+btec-nict-pos090063: សូម/VB សំបុត្រ/NN ទៅ/VB_JJ វ៉េនណាយ/PN ចំនួន/NN ពីរ/CD 
+btec-nict-pos090064: សូម/VB សំបុត្រ/NN ទៅ/VB_JJ ហើយ/CC ត្រលប់/VB_JJ មក_វិញ/RB ទៅ_កាន់/IN ស៊ីកាកូ/PN មួយ/CD 
+btec-nict-pos090065: សូម/VB សំបុត្រ/NN ធ្វើ_ដំណើរ/VB_JJ ជុំវិញ/IN ទៅ_កាន់/IN សៀម_រាប/PN
+btec-nict-pos090066: សូម/VB សំបុត្រ/NN ធ្វើ_ដំណើរ/VB_JJ ទៅ/IN វ៉ាស៊ីនតោន/PN 
+btec-nict-pos090067: សូម/VB សំបុត្រ/NN នេះ/DT វិញ/RB ?/? 
+btec-nict-pos090068: សូម/VB សំបុត្រ/NN បញ្ជាក់/VB_JJ 
+btec-nict-pos090069: សូម/VB សំបុត្រ/NN បី/CD សំរាប់/IN វង់/NN ដូរ្យ_តន្ត្រី/NN ប៊ូស្តុង/PN 
+btec-nict-pos090070: សូម/VB សំបុត្រ/NN ប្រើប្រាស់/VB_JJ ខ្សែ_កាប/NN យោង/VB_JJ មួយ/CD ថ្ងៃ/NN 
+btec-nict-pos090071: សូម/VB សំបុត្រ/NN ពីរ/CD ទៅ_កាន់/IN បូសស្តុន/PN 
+btec-nict-pos090072: សូម/VB សំបុត្រ/NN ពីរ/CD ទៅ_កាន់/IN ច្បារ_អំពៅ/PN
+btec-nict-pos090073: សូម/VB សំបុត្រ/NN ពីរ/CD ទៅ/IN ខាំប្រីដ/PN 
+btec-nict-pos090074: សូម/VB សំបុត្រ/NN ពីរ/CD មក/PA 
+btec-nict-pos090075: សូម/VB សំបុត្រ/NN ពីរ/CD សំរាប់/IN ការ~សម្តែង/NN នៅ/IN ថ្ងៃ_ពុធ/PN 
+btec-nict-pos090076: សូម/VB សំបុត្រ/NN ពីរ/CD សំរាប់/IN យប់/NN នេះ/DT 
+btec-nict-pos090078: សូម/VB សំបុត្រ/NN មួយ/CD ជើង/NN ទៅ_កាន់/IN  ច្បារ_អំពៅ/PN
+btec-nict-pos090079: សូម/VB សំបុត្រ/NN មួយ/CD ទៅ_កាន់/IN ប៉ារីស/PN 
+btec-nict-pos090080: សូម/VB សំបុត្រ/NN មួយ/CD សំរាប់/IN ទៅ/VB ទីក្រុង/NN ឈីកាហ្គូ/PN 
+btec-nict-pos090081: សូម/VB សំបុត្រ/NN មួយ/CD សំរាប់/IN បឺត/PN 
+btec-nict-pos090082: សូម/VB សំបុត្រ/NN យន្ត_ហោះ/NN ត្រលប់_ទៅ/VB_JJ មក/VB_JJ ទៅ_កាន់/IN វ៉េនណាយ/PN ចំនួន/NN ពីរ/CD 
+btec-nict-pos090083: សូម/VB សំបុត្រ/NN រថភ្លើង/NN លឿន/JJ ទៅ_កាន់/IN ប៉ារីស/PN 
+btec-nict-pos090084: សូម/VB សំបុត្រ/NN របស់/IN អ្នក/PRO 
+btec-nict-pos090085: សូម/VB សំបុត្រ/NN លំដាប់/NN ថ្នាក់/NN លេខ/NN ពីរ/CD ទៅ_កាន់/IN វ៉េនណាយ/PN ចំនួន/NN ពីរ/CD 
+btec-nict-pos090086: សូម/VB សំបុត្រ/NN លំដាប់/NN ថ្នាក់/NN លេខ/NN មួយ/CD ទៅ_កាន់/IN វ៉េនណាយ/PN ចំនួន/NN ពីរ/CD 
+btec-nict-pos090087: សូម/VB សំបុត្រ/NN សម្រាប់/IN មនុស្ស/NN ពេញ/JJ វ័យ/NN ពីរ/CD សន្លឹក/NN និង/CC កុមារ/NN មួយ/CD សន្លឹក/NN 
+btec-nict-pos090088: សូម/VB សំបុត្រ/NN សម្រាប់/IN មនុស្ស/NN ពេញ/JJ វ័យ/NN ពីរ/CD សន្លឹក/NN 
+btec-nict-pos090089: សូម/VB សំបុត្រ/NN សេខិន/PN ក្លាស/PN មួយ/CD 
+btec-nict-pos090090: សូម/VB សំបុត្រ/NN សំរាប់/IN ទៅ/VB ហើយ/RB ត្រលប់/VB មក_វិញ/RB ទៅ_កាន់/IN បូស្កន់/PN 
+btec-nict-pos090091: សូម/VB សំបុត្រ/NN ហ្វឺស/PN ក្លាស/PN មួយ/CD 
+btec-nict-pos090092: សូម/VB សំបុត្រ/NN ឯក/CD ទិស/NN មួយ/CD 
+btec-nict-pos090093: សូម/VB សំរាប់/IN ទី_នេះ/NN 
+btec-nict-pos090094: សូម/VB សំឡេង/NN អោយ/IN លឺ/JJ ជាង/RB នេះ/DT បន្តិច/JJ 
+btec-nict-pos090095: សូម/VB សំអាត/VB កញ្ចក់/NN ផង_ដែរ/RB 
+btec-nict-pos090096: សូម/VB សំអាត/VB កញ្ចក់/NN មុខ/JJ 
+btec-nict-pos090097: សូម/VB សំអាត/VB កញ្ចក់/NN ឡាន/NN មុខ/JJ 
+btec-nict-pos090098: សូម/VB សំអាត/VB តុ/NN នេះ/DT ឡើង/PA 
+btec-nict-pos090099: សូម/VB សំអាត/VB តុ/NN 
+btec-nict-pos090100: សូម/VB សំអាត/VB បន្ទប់/NN នេះ/DT 
+btec-nict-pos090102: សូម/VB សំអាត/VB វា/PRO ឡើង/PA 
+btec-nict-pos090103: សូម/VB សំអាត/VB វា/PRO ឥឡូវ_នេះ/RB 
+btec-nict-pos090104: សូម/VB សំអាត/VB ស្បែក_ជើង/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090105: សូម/VB សាំងវិច/PN សាច់/NN មាន់/NN ជាមួយ_និង/IN ស្ពៃ/NN ខៀវ/JJ 
+btec-nict-pos090106: សូម/VB ហត្ថ_លេខា/NN ទី_នេះ/NN 
+btec-nict-pos090107: សូម/VB ហត្ថ_លេខា/NN របស់/IN អ្នក/PRO 
+btec-nict-pos090108: សូម/VB ហាន់/VB វា/PRO ស្តើង/RB ៗ/DBL សម្រាប់/IN ធ្វើ/VB ម្ហូប/NN
+btec-nict-pos090109: សូម/VB ហាន់/VB វា/PRO អោយ/IN ស្តើង/JJ ៗ/DBL សម្រាប់/IN ញ៉ាំ/VB
+btec-nict-pos090110: សូម/VB ហា/VB មាត់/NN អោយ/IN ធំ/JJ 
+btec-nict-pos090112: សូម/VB ហាយឡាយ/VB សក់/NN របស់/IN ខ្ញុំ/PRO ខ្លះ/DT ៗ/DBL ផង/RB 
+btec-nict-pos090113: សូម/VB ហាំបឺហ្គ័រ/PN មួយ/CD និង/CC ទឹក_ដោះ_គោ/NN មួយ/CD 
+btec-nict-pos090114: សូម/VB ហិត/VB ឱ្យ/IN បាន/VCOM យូរ/JJ 
+btec-nict-pos090115: សូម/VB ហីតុន/PN 
+btec-nict-pos090116: សូម/VB ហុច/VB ក្រែម/NN ឱ្យ/IN ខ្ញុំ/PRO 
+btec-nict-pos090117: សូម/VB ហុច/VB ជាតិ/NN ស្ករ/NN នេះ/DT 
+btec-nict-pos090118: សូម/VB ហុច/VB ជុំវិញ/IN 
+btec-nict-pos090119: សូម/VB ហុច/VB ដៃ/NN មក/IN ខ្ញុំ/PRO ភ្លាម/RB 
+btec-nict-pos090120: សូម/VB ហុច/VB ដៃ/NN មក/IN ខ្ញុំ/PRO 
+btec-nict-pos090121: សូម/VB ហុច/VB ដំឡូង/NN 
+btec-nict-pos090122: សូម/VB ហុច/VB ទឹក_ជ្រលក់/NN ប៉េងប៉ោះ/NN អោយ/IN ខ្ញុំ/PRO 
+btec-nict-pos090123: សូម/VB ហុច/VB នំប៉័ង/NN 
+btec-nict-pos090124: សូម/VB ហុច/VB បន្ដិច/JJ មក/PA ?/? 
+btec-nict-pos090125: សូម/VB ហុច/VB បន្លែ/NN 
+btec-nict-pos090126: សូម/VB ហុច/VB បាយ/NN 
+btec-nict-pos090127: សូម/VB ហុច/VB ម្រេច/NN អោយ/IN ខ្ញុំ/PRO ផង/RB 
+btec-nict-pos090128: សូម/VB ហុច/VB ម្រេច/NN 
+btec-nict-pos090129: សូម/VB ហុច/VB សាច់/NN 
+btec-nict-pos090130: សូម/VB ហុច/VB ស្ករ/NN ឱ្យ/IN ខ្ញុំ/PRO 
+btec-nict-pos090131: សូម/VB ហុច/VB ស្ករ/NN 
+btec-nict-pos090132: សូម/VB ហុច/VB  ទឹក_ជ្រលក់/NN ឱ្យ/IN ខ្ញុំ/PRO
+btec-nict-pos090133: សូម/VB ហុច/VB អំបិល/NN ហ្នឹង/DT អោយ/IN ខ្ញុំ/PRO 
+btec-nict-pos090134: សូម/VB ហុច/VB អំបិល/NN ឱ្យ/IN ខ្ញុំ/PRO បន្ដិច/JJ 
+btec-nict-pos090135: សូម/VB ហុច/VB អំបិល/NN ឱ្យ/IN ខ្ញុំ/PRO 
+btec-nict-pos090136: សូម/VB ហុត/VB សម្ល/NN បន្ទាប់_ពីរ/IN អ្នក/PRO ធ្វើ_ឱ្យ/VB វា/PRO ត្រជាក់/JJ 
+btec-nict-pos090137: សូម/VB ហេមប៊ឺហ្គឺ/PN ពីរ/CD សំរាប់/IN ខ្ចប់/VB ទៅ/IN ក្រៅ/NN 
+btec-nict-pos090138: សូម/VB ហេមប៊ឺហ្គឺ/PN ពីរ/CD សំរាប់/IN នៅ/IN ទី_នេះ/NN 
+btec-nict-pos090139: សូម/VB ហេមប៊ឺហ្គឺ/PN មួយ/CD និង/CC កាហ្វេ/NN តូច/JJ មួយ/CD 
+btec-nict-pos090140: សូម/VB ហែក/VB វា/PRO ផង/RB 
+btec-nict-pos090141: សូម/VB ហោះ_ហើរ/VB ដោយ/IN រីករាយ/VB 
+btec-nict-pos090142: សូម/VB ហៅ/VB មីណាកូ/PN ម៉ូរី/PN 
+btec-nict-pos090143: សូម/VB ហៅ/VB ខុស/JJ ការ~កុម្ម៉ង់/NN 
+btec-nict-pos090144: សូម/VB ហៅ/VB ខ្ញុំ/PRO ថា/IN ម៉ាមិ/PN 
+btec-nict-pos090145: សូម/VB ហៅ/VB ខ្ញុំ/PRO ថា/IN ហ៊ិរ៉ូ/PN 
+btec-nict-pos090146: សូម/VB ហៅ/VB ខ្ញុំ/PRO ថា/IN គុមិ/PN ខ្ញុំ/PRO មក_ពី/IN ប្រទេស/NN ជប៉ុន/PN 
+btec-nict-pos090147: សូម/VB ហៅ/VB ខ្ញុំ/PRO ថា/IN មីគីអូ/PN 
+btec-nict-pos090149: សូម/VB ហៅ/VB ខ្ញុំ/PRO នៅ/IN ពេល/NN ដែល/RPN ពួក_យើង/PRO នៅ/VB ជិត/JJ 
+btec-nict-pos090150: សូម/VB ហៅ/VB ខ្ញុំ/PRO នៅ/IN ម៉ោង/NN ៦/CD ព្រឹក/NN ស្អែក/NN ណា/PA 
+btec-nict-pos090151: សូម/VB ហៅ/VB ខ្ញុំ/PRO បាន/VCOM ទេ/PA 
+btec-nict-pos090152: សូម/VB ហៅ/VB ខ្ញុំ/PRO ប្រសិន_បើ/CC មាន/VB រឿង/NN អី/PRO កើត_ឡើង/VB លើ/IN អ្នក/PRO 
+btec-nict-pos090153: សូម/VB ហៅ/VB ខ្ញុំ/PRO ពេល/NN អ្នក/PRO ត្រូវការ/VB អ្វី/PRO មួយ/CD 
+btec-nict-pos090154: សូម/VB ហៅ/VB ខ្ញុំ/PRO មក_វិញ/RB 
+btec-nict-pos090155: សូម/VB ហៅ/VB ខ្ញុំ/PRO មីដូរី/PN 
+btec-nict-pos090156: សូម/VB ហៅ/VB ខ្ញុំ/PRO សូអេ/PN 
+btec-nict-pos090158: សូម/VB ហៅ/VB គិលានុបដ្ឋាយិកា/NN អោយ/IN គាត់/PRO មួយ/CD 
+btec-nict-pos090159: សូម/VB ហៅ/VB គ្រូ_ពេទ្យ/NN ជន_ជាតិ/NN ជប៉ុន/PN ម្នាក់/DT 
+btec-nict-pos090160: សូម/VB ហៅ/VB គ្រូ_ពេទ្យ/NN ជប៉ុន/PN 
+btec-nict-pos090161: សូម/VB ហៅ/VB គ្រូ_ពេទ្យ/NN ម្នាក់/DT មក/PA 
+btec-nict-pos090162: សូម/VB ហៅ/VB គ្រូ_ពេទ្យ/NN ម្នាក់/DT 
+btec-nict-pos090163: សូម/VB ហៅ/VB គ្រូ_ពេទ្យ/NN សំរាប់/IN ខ្ញុំ/PRO 
+btec-nict-pos090164: សូម/VB ហៅ/VB គ្រូ_ពេទ្យ/NN អោយ/IN ខ្ញុំ/PRO ម្នាក់/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090166: សូម/VB ហៅ/VB តាក់ស៊ី/NN នៅ/IN ម៉ោង/NN ប្រាំ_បី/CD ព្រឹក/NN 
+btec-nict-pos090167: សូម/VB ហៅ/VB តាក់ស៊ី/NN មួយ/CD គ្រឿង/NN នៅ/IN ម៉ោង/NN ប្រាំ_បួន/CD ពេល_ព្រឹក/NN 
+btec-nict-pos090168: សូម/VB ហៅ/VB តាក់ស៊ី/NN មួយ/CD នៅ/IN ម៉ោង/NN ដប់/CD 
+btec-nict-pos090169: សូម/VB ហៅ/VB តាក់ស៊ី/NN មួយ/CD នៅ/IN ម្ភៃ/CD នាទី/NN ទៀត/RB 
+btec-nict-pos090170: សូម/VB ហៅ/VB តាក់ស៊ី/NN មួយ/CD សម្រាប់/IN ខ្ញុំ/PRO 
+btec-nict-pos090171: សូម/VB ហៅ/VB តាក់ស៊ី/NN មួយ/CD អោយ/IN មក/VB ម៉ោង/NN ដប់/CD ព្រឹក/NN 
+btec-nict-pos090172: សូម/VB ហៅ/VB តាក់ស៊ី/NN មួយ/CD អោយ/IN មក/VB ម៉ោង/NN ពីរ/CD ល្ងាច/NN 
+btec-nict-pos090173: សូម/VB ហៅ/VB តាក់ស៊ី/NN មួយ/CD 
+btec-nict-pos090174: សូម/VB ហៅ/VB តាក់ស៊ី/NN អោយ/IN ខ្ញុំ/PRO នៅ/IN ម៉ោង/NN ដប់/CD ព្រឹក/NN 
+btec-nict-pos090175: សូម/VB ហៅ/VB តាក់ស៊ី/NN អោយ/IN ខ្ញុំ/PRO មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090176: សូម/VB ហៅ/VB តាក់ស៊ី/NN អោយ/IN ខ្ញុំ/PRO មួយ/CD 
+btec-nict-pos090177: សូម/VB ហៅ_ទូរស័ព្ទ/VB ដាស់/VB ខ្ញុំ/PRO ពេល_ព្រឹក/NN 
+btec-nict-pos090178: សូម/VB ហៅ_ទូរស័ព្ទ/VB ដាស់/VB ខ្ញុំ/PRO 
+btec-nict-pos090179: សូម/VB ហៅ_ទូរស័ព្ទ/VB ដែល/RPN គិត/VB លុយ/NN ពេល/NN ម្ខាង/JJ ទៀត/RB លើក/VB 
+btec-nict-pos090180: សូម/VB ហៅ_ទូរស័ព្ទ/VB ដោយ/IN អោយ/VB អ្នក~ទទួល/NN ជា/IN អ្នក/PRO បង់_ប្រាក់/VB 
+btec-nict-pos090181: សូម/VB ហៅ_ទូរស័ព្ទ/VB ទៅ_កាន់/IN សណ្ឋាគារ/NN ម៉េត្រូ/PN ពេល/NN ដែល/RPN អ្នក/PRO ត្រលប់/VB មក_វិញ/RB 
+btec-nict-pos090182: សូម/VB ហៅ_ទូរស័ព្ទ/VB ទៅ_កាន់/IN កុងស៊ុល/NN ជប៉ុន/PN 
+btec-nict-pos090183: សូម/VB ហៅ_ទូរស័ព្ទ/VB ទៅ_កាន់/IN ក្រុមហ៊ុន/NN ជួល/VB_JJ ឡាន/NN 
+btec-nict-pos090184: សូម/VB ហៅ_ទូរស័ព្ទ/VB ទៅ_កាន់/IN គ្រូ_ពេទ្យ/NN សំរាប់/IN ខ្ញុំ/PRO 
+btec-nict-pos090185: សូម/VB ហៅ_ទូរស័ព្ទ/VB ទៅ_កាន់/IN ឡាន/NN សង្គ្រោះ/VB_JJ បន្ទាន់/RB 
+btec-nict-pos090186: សូម/VB ហៅ_ទូរស័ព្ទ/VB ទៅ/IN ប្រពន្ធ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090187: សូម/VB ហៅ_ទូរស័ព្ទ/VB ទៅ/IN ផ្នែក/NN អគ្គិ_ភ័យ/NN 
+btec-nict-pos090188: សូម/VB ហៅ_ទូរស័ព្ទ/VB ទៅ/IN មេធាវី/NN 
+btec-nict-pos090189: សូម/VB ហៅ_ទូរស័ព្ទ/VB ទៅ/IN អ្នក~ទទួល_ខុស_ត្រូវ/NN 
+btec-nict-pos090190: សូម/VB ហៅ_ទូរស័ព្ទ/VB ផ្ទាល់/JJ ទៅ_កាន់/IN ប្រទេស/NN ជប៉ុន/PN 
+btec-nict-pos090191: សូម/VB ហៅ_ទូរស័ព្ទ/VB មក/IN ដាស់/VB ខ្ញុំ/PRO នៅ/IN ម៉ោង/NN ប្រាំ_មួយ/CD ព្រឹក/NN ស្អែក/NN 
+btec-nict-pos090192: សូម/VB ហៅ/VB ទៅ_កាន់/IN ឈិខាហ្គូ/PN លេខ/NN ប្រាំ_បី/CD ប្រាំ_ពីរ/CD ប្រាំ_ពីរ/CD ប្រាំ_មួយ/CD ប្រាំ/CD សូន្យ/CD ប្រាំ_ពីរ/CD 
+btec-nict-pos090193: សូម/VB ហៅ/VB ទៅ_កាន់/IN លេខ/NN នេះ/DT ហើយ/RB ប្រាប់/VB ពួក_គេ/PRO ថា/IN ខ្ញុំ/PRO ឈឺ/JJ ហើយ/RB 
+btec-nict-pos090194: សូម/VB ហៅ/VB ទៅ_កាន់/IN លេខ/NN បី/CD ប្រាំ_ពីរ/CD ប្រាំ_មួយ/CD ប្រាំ_ពីរ/CD មួយ/CD បី/CD បួន/CD 
+btec-nict-pos090195: សូម/VB ហៅ/VB នគរបាល/NN 
+btec-nict-pos090196: សូម/VB ហៅ/VB នៅ/IN ម៉ោង/NN ប្រាំ_មួយ/CD កន្លះ/JJ ព្រឹក/NN 
+btec-nict-pos090197: សូម/VB ហៅ/VB នៅ/IN ម៉ោង/NN ប្រាំ_មួយ/CD ព្រឹក/NN 
+btec-nict-pos090198: សូម/VB ហៅ/VB ប៉ូលីស/NN និង/CC ឡាន/NN សង្គ្រោះ/VB_JJ បន្ទាន់/RB មួយ/CD មក/PA 
+btec-nict-pos090199: សូម/VB ហៅ/VB ប៉ូលីស/NN ភ្លាម/RB 
+btec-nict-pos090200: សូម/VB ហៅ/VB ប៉ូលីស/NN ឥឡូវ_នេះ/RB 
+btec-nict-pos090202: សូម/VB ហៅ/VB ពី/IN ម្នាក់/DT ទៅ/IN ម្នាក់/DT 
+btec-nict-pos090203: សូម/VB ហៅ/VB ពី/IN ស្ថានីយ/NN ទៅ/IN ស្ថានីយ/NN 
+btec-nict-pos090204: សូម/VB ហៅ/VB ពួក/NN ខ្ញុំ/PRO នៅ_ពេល/IN រៀបចំ/VB តុ/NN រួច/RB 
+btec-nict-pos090205: សូម/VB ហៅ/VB ពួក_យើង/PRO ពេល/NN តុ/NN រៀបចំ/VB_JJ ហើយ/RB 
+btec-nict-pos090206: សូម/VB ហៅ/VB ពេទ្យ/NN បន្តិច/JJ 
+btec-nict-pos090207: សូម/VB ហៅ/VB ភ្ញាក់/VB ខ្ញុំ/PRO ម៉ោង/NN ប្រាំ_មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090208: សូម/VB ហៅ/VB មក/IN ខ្ញុំ/PRO វិញ/RB មុន/JJ គេ/PRO បង្អស់/RB នៅ/IN ពេល_ព្រឹក/NN 
+btec-nict-pos090209: សូម/VB ហៅ/VB មក/VB ដាស់/VB ខ្ញុំ/PRO នៅ/IN ព្រឹក/NN ថ្ងៃ_ស្អែក/NN ម៉ោង/NN ប្រាំ_មួយ/CD 
+btec-nict-pos090210: សូម/VB ហៅ/VB មក/VB ដាស់/VB ខ្ញុំ/PRO នៅ/IN ម៉ោង/NN ប្រាំ_ពីរ/CD ព្រឹក/NN 
+btec-nict-pos090211: សូម/VB ហៅ/VB មនុស្ស/NN ម្នាក់/DT 
+btec-nict-pos090212: សូម/VB ហៅ/VB មេ/NN ចុងភៅ/NN មក/VB ទី_នេះ/RB 
+btec-nict-pos090213: សូម/VB ហៅ/VB ម្តង/RB ទៀត/RB 
+btec-nict-pos090214: សូម/VB ហៅ/VB យានិក/NN ជន_ជាតិ/NN ជប៉ុន/PN ម្នាក់/DT 
+btec-nict-pos090215: សូម/VB ហៅ/VB រថ_យន្ត/NN សង្រ្គោះ/VB_JJ បន្ទាន់/RB មួយ/CD មក/PA 
+btec-nict-pos090216: សូម/VB ហៅ/VB លេខ/NN កាត/NN ឥណទាន/NN 
+btec-nict-pos090217: សូម/VB ហៅ/VB លេខ/NN មក/PA 
+btec-nict-pos090218: សូម/VB ហៅ/VB លោក~គ្រូ_ពេទ្យ/NN 
+btec-nict-pos090219: សូម/VB ហៅ/VB លោក/PRO ស្មីត/PN 
+btec-nict-pos090220: សូម/VB ហៅ/VB វេជ្ជ_បណ្ឌិត/NN មក/VB បន្ទប់/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090221: សូម/VB ហៅ/VB វេជ្ជ_បណ្ឌិត/NN ម្នាក់/DT មក/PA 
+btec-nict-pos090223: សូម/VB ហៅ/VB វេជ្ជ_បណ្ឌិត/NN អោយ/IN ខ្ញុំ/PRO ផង/RB 
+btec-nict-pos090225: សូម/VB ហៅ/VB សមាជិក/NN បុគ្គលិក/NN ជប៉ុន/PN ម្នាក់/DT 
+btec-nict-pos090226: សូម/VB ហៅ/VB ស្ថានីយ៍/NN ទៅ_កាន់/IN ប្រទេស/NN ជប៉ុន/PN 
+btec-nict-pos090227: សូម/VB ហៅ/VB ឡាន_ក្រុង/NN សាត់ធល/PN មួយ/CD 
+btec-nict-pos090228: សូម/VB ហៅ/VB ឡាន/NN តាក់ស៊ី/NN មួយ/CD អោយ/IN ខ្ញុំ/PRO ផង/RB 
+btec-nict-pos090229: សូម/VB ហៅ/VB ឡាន/NN តាក់ស៊ី/NN មួយ/CD 
+btec-nict-pos090230: សូម/VB ហៅ/VB ឡាន/NN តាក់ស៊ី/NN ឲ្យ/IN ខ្ញុំ/PRO មួយ/CD មក/PA 
+btec-nict-pos090231: សូម/VB ហៅ/VB ឡាន/NN តាក់ស៊ី/NN 
+btec-nict-pos090232: សូម/VB ហៅ/VB ឡាន_ពេទ្យ/NN មួយ/CD អោយ/IN ខ្ញុំ/PRO 
+btec-nict-pos090233: សូម/VB ហៅ/VB ឡាន_ពេទ្យ/NN មួយ/CD 
+btec-nict-pos090234: សូម/VB ហៅ/VB ឡាន_ពេទ្យ/NN សង្គ្រោះ/VB_JJ បន្ទាន់/RB មួយ/CD 
+btec-nict-pos090235: សូម/VB ហៅ/VB ឡាន_ពេទ្យ/NN សង្គ្រោះ/VB_JJ បន្ទាន់/RB 
+btec-nict-pos090236: សូម/VB ហៅ/VB ឡាន_ពេទ្យ/NN ឱ្យ/IN ខ្ញុំ/PRO 
+btec-nict-pos090237: សូម/VB ហៅ/VB ឡាន_ពេទ្យ/NN ឱ្យ/IN បាន/VCOM ទេ/PA 
+btec-nict-pos090238: សូម/VB ហៅ/VB អ្នក~កាន់/NN អីវ៉ាន់/NN ប្រុស/NN ម្នាក់/DT 
+btec-nict-pos090239: សូម/VB ហៅ/VB អ្នក~កាន់/NN អីវ៉ាន់/NN ម្នាក់/DT 
+btec-nict-pos090240: សូម/VB ហៅ/VB អ្នក~កាន់/NN អីវ៉ាន់/NN 
+btec-nict-pos090241: សូម/VB ហៅ/VB អ្នក~គ្រប់គ្រង/NN 
+btec-nict-pos090242: សូម/VB ហៅ/VB អ្នក~ជួយ/NN កាន់/VB អីវ៉ាន់/NN ម្នាក់/DT មក/PA 
+btec-nict-pos090243: សូម/VB ហៅ/VB អ្នក~ណា/PRO ម្នាក់/DT ដែល/RPN និយាយ/VB ភាសា/NN ជប៉ុន/PN 
+btec-nict-pos090244: សូម/VB ហៅ/VB អ្នក~ណា/PRO ម្នាក់/DT ដែល/RPN និយាយ/VB ភាសា/NN អង់គ្លេស/PN មក/VB និយាយ/VB ជាមួយ/IN ខ្ញុំ/PRO 
+btec-nict-pos090245: សូម/VB ហៅ/VB អ្នក~ណា/PRO ម្នាក់/DT ឥឡូវ_នេះ/RB 
+btec-nict-pos090246: សូម/VB ហៅ/VB អ្នក~បម្រើ/NN ពេល/NN ដែល/RPN អ្នក/PRO រួច_រាល់/RB ក្នុង/IN ការ~កុម្ម៉ង់/NN 
+btec-nict-pos090247: សូម/VB ហៅ/VB អ្នក~បម្រើ/NN ភេទ/NN ស្រី/NN ជន_ជាតិ/NN ជប៉ុន/PN ម្នាក់/DT 
+btec-nict-pos090248: សូម/VB ហៅ/VB អ្នក~បម្រើ/NN ស្រី/NN ប្រចាំ/JJ តុ/NN នេះ/DT 
+btec-nict-pos090249: សូម/VB ហៅ/VB អ្នក~បម្រើ/NN 
+btec-nict-pos090250: សូម/VB ហៅ/VB អ្នក~បំរើ/NN នៅ_ពេល/IN អ្នក/PRO ចង់/VB កុម្ម៉ង់/VB 
+btec-nict-pos090251: សូម/VB ហៅ/VB អ្នក/PRO យួរ/VB ឥវ៉ាន់/NN ម្នាក់/DT ឱ្យ/IN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090252: សូម/VB ហៅ/VB អ្នក~សន្តិសុខ/NN 
+btec-nict-pos090253: សូម/VB ហ្គាស/NN តំលៃ/NN ដប់/CD ប្រាំ/CD ដុល្លារ/PN 
+btec-nict-pos090254: សូម/VB ហ្វាក់/NN ការ~កក់/NN នេះ/DT 
+btec-nict-pos090255: សូម/VB ហ្វីល/NN ខ្លះ/DT ៗ/DBL សំរាប់/IN កាមេរ៉ា/NN នេះ/DT 
+btec-nict-pos090256: សូម/VB ហ្វីល/NN ថត/VB_JJ រូប/NN សាម_សិប/CD ប្រាំ_មួយ/CD ប៉ុស្តិ/NN មួយ/CD ដុំ/NN មក/PA 
+btec-nict-pos090257: សូម/VB ហ្វីល/NN ផ្តិត/VB_JJ គូល័រ/PN 
+btec-nict-pos090258: សូម/VB ហ្វីល/NN ពណ៌/NN ខ្មៅ/JJ ស/JJ 
+btec-nict-pos090259: សូម/VB ហ្វីល/NN មួយ/CD ដុំ/NN 
+btec-nict-pos090260: សូម/VB ហ្វីល/NN ស្លាយ/NN គូល័រ/PN 
+btec-nict-pos090261: សូម/VB ហាំប័រហ្គឺ/PN និង/CC កាហ្វេ/NN មួយ/CD មក/PA 
+btec-nict-pos090262: សូម/VB ហាំប័រហ្គឺ/PN ពីរ/CD ហើយ/RB កូកា/PN ដប/NN តូច/JJ មួយ/CD 
+btec-nict-pos090263: សូម/VB ឡាតេ/PN ខ្លី/JJ មួយ/CD 
+btec-nict-pos090264: សូម/VB ឡាតេ/PN វែង/JJ មួយ/CD 
+btec-nict-pos090265: សូម/VB ឡាន/NN កង់/NN បួន/CD 
+btec-nict-pos090266: សូម/VB ឡាន_ក្រុង/NN 
+btec-nict-pos090267: សូម/VB ឡាន/NN ដែល/RPN មិន/RB ជក់/VB បារី/NN 
+btec-nict-pos090268: សូម/VB ឡាន/NN តូច/JJ 
+btec-nict-pos090269: សូម/VB ឡាន/NN ធំ/JJ 
+btec-nict-pos090270: សូម/VB ឡាន/NN ប្រចាំ/JJ គ្រួសារ/NN មាន/VB_JJ ទ្វា/NN បួន/CD 
+btec-nict-pos090271: សូម/VB ឡាន/NN ស្វ័យ_ប្រវត្តិ/JJ មួយ/CD 
+btec-nict-pos090272: សូម/VB ឡើង/VB តាម/IN ជណ្តើរ/NN នៅ/IN ច្រក/NN ចេញ/VB_JJ ទី/NN ពីរ/CD 
+btec-nict-pos090273: សូម/VB ឡើង/VB ទៅ/IN ចំណុច/NN នេះ/DT 
+btec-nict-pos090274: សូម/VB ឡើង/VB ឡាន_ក្រុង/NN លីម៉ូស៊ីន/PN ហើយ/RB ប្រាប់/VB អ្នក~បើក_បរ/NN ពី/IN ឈ្មោះ/NN សណ្ឋាគារ/NN 
+btec-nict-pos090275: សូម/VB ឡេ/NN ការពារ/VB_JJ កម្តៅ/NN ថ្ងៃ/NN 
+btec-nict-pos090276: សូម/VB ឡេ/NN លាប/VB_JJ ស្បែក/NN របស់/IN អ៊ីតាលី/PN 
+btec-nict-pos090277: សូម/VB ឯកសារ/NN អំនះអំណាង/NN របស់/IN អ្នក/PRO 
+btec-nict-pos090279: សូម/VB អង្គុយ/VB កៅអី/NN 
+btec-nict-pos090280: សូម/VB អង្គុយ/VB ចុះ/RB នៅ/IN ទី_នោះ/NN 
+btec-nict-pos090281: សូម/VB អង្គុយ/VB ចុះ/RB នៅ_ពេល/IN យន្ត_ហោះ/NN កំពុង/AUX ចត/VB 
+btec-nict-pos090282: សូម/VB អង្គុយ/VB ចុះ/RB បើ/CC អ្នក/PRO ចង់/VB 
+btec-nict-pos090283: សូម/VB អង្គុយ/VB ចុះ/RB មក/PA 
+btec-nict-pos090285: សូម/VB អង្គុយ/VB នៅ/IN កន្លែង/NN របស់/IN អ្នក/PRO 
+btec-nict-pos090286: សូម/VB អង្គុយ/VB នៅ/IN ខាង_ក្រោយ/NN 
+btec-nict-pos090289: សូម/VB អង្គុយ/VB នៅ_នឹង/IN តុ/NN ទំនេរ/JJ ណា_មួយ/DT 
+btec-nict-pos090291: សូម_អញ្ជើញ/VB មក/VB ពិនិត្យ/VB 
+btec-nict-pos090293: សូម_អញ្ជើញ/VB នេះ/DT ជា/VB ឡាន/NN លីមូសស្សីន/PN 
+btec-nict-pos090294: សូម_អញ្ជើញ/VB លោក~ស្រី/PRO 
+btec-nict-pos090295: សូម_អញ្ជើញ/VB អ្នក/PRO គ្រប់/JJ គ្នា/PRO ឡើង/VB មក/PA 
+btec-nict-pos090296: សូម_អញ្ជើញ/VB កញ្ញា/PRO តូម៉ូកូ/PN សាតូ/PN 
+btec-nict-pos090297: សូម_អញ្ជើញ/VB កញ្ញា/PRO រ៉ូសេ/PN 
+btec-nict-pos090298: សូម_អញ្ជើញ/VB កៅអី/NN នេះ/DT 
+btec-nict-pos090299: សូម_អញ្ជើញ/VB ចុះ/VB ពី/IN រថ_យន្ត/NN 
+btec-nict-pos090301: សូម_អញ្ជើញ/VB ចូល_មក/VB ខ្ញុំ/PRO នៅ/VB ខាង_ស្ដាំ/NN ដៃ/NN អ្នក/PRO 
+btec-nict-pos090302: សូម_អញ្ជើញ/VB ចូល_មក/VB ខ្ញុំ/PRO ពិត_ជា/RB មាន/VB ន័យ/NN 
+btec-nict-pos090303: សូម_អញ្ជើញ/VB ចូល_មក/VB ក្នុង/IN មក/PA 
+btec-nict-pos090306: សូម_អញ្ជើញ/VB ចូល_រួម/VB ថ្ងៃ/NN ខួប_កំណើត/NN របស់/IN ខ្ញុំ/PRO នៅ/IN អាទិត្យ/NN ក្រោយ/IN 
+btec-nict-pos090308: សូម_អញ្ជើញ/VB ជា/IN ភ្ញៀវ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090309: សូម_អញ្ជើញ/VB ត/VB ទៅ/PA ទៀត/RB ចុះ/PA 
+btec-nict-pos090310: សូម_អញ្ជើញ/VB តាម/IN ផ្លូវ/NN នេះ/DT ត្រង់/JJ នោះ/DT នឹង/AUX ឃើញ/VB កន្លែង/NN របស់/IN អ្នក/PRO នៅ/IN ខាង_ស្ដាំ/NN ដៃ/NN 
+btec-nict-pos090312: សូម_អញ្ជើញ/VB តាម/IN សម្រួល/JJ 
+btec-nict-pos090313: សូម_អញ្ជើញ/VB ត្រលប់/VB មក_វិញ/RB ក្នុង/IN រយៈ_ពេល/NN ពីរ/CD ថ្ងៃ/NN ទៀត/RB 
+btec-nict-pos090314: សូម_អញ្ជើញ/VB ត្រលប់/VB មក_វិញ/RB នៅ/IN ថ្ងៃ_ស្អែក/NN 
+btec-nict-pos090315: សូម_អញ្ជើញ/VB ទៅ/VB កន្លែង/NN អ្នក/PRO គិត/VB_JJ លុយ/NN 
+btec-nict-pos090316: សូម_អញ្ជើញ/VB ទៅ_កាន់/IN កៅអី/NN លេខ/NN បី/CD អេ/PN 
+btec-nict-pos090317: សូម_អញ្ជើញ/VB ទៅ_កាន់/IN ច្រក_ទ្វារ/NN ឡើង/IN យន្ត_ហោះ/NN មុន/IN ម៉ោង/NN ដប់/CD ពីរ/CD ម្ភៃ/CD នាទី/NN រសៀល/NN 
+btec-nict-pos090318: សូម_អញ្ជើញ/VB ទៅ_កាន់/VB បញ្ជរ/NN ដឹក_ជញ្ជូន/VB_JJ ទំនិញ/NN 
+btec-nict-pos090319: សូម_អញ្ជើញ/VB ទៅ/VB ច្រក/NN ចូល/VB_JJ លេខ/NN ៤/CD 
+btec-nict-pos090320: សូម_អញ្ជើញ/VB ទៅ/VB តាម/IN ផ្លូវ/NN នេះ/DT 
+btec-nict-pos090321: សូម_អញ្ជើញ/VB ទៅ/VB ត្រង់/JJ 
+btec-nict-pos090322: សូម_អញ្ជើញ/VB ទៅ/VB ទី_នោះ/NN ចុះ/PA បាទ/UH 
+btec-nict-pos090323: សូម_អញ្ជើញ/VB ទៅ/VB ព្រលាន_យន្ត_ហោះ/NN 
+btec-nict-pos090324: សូម_អញ្ជើញ/VB ទៅ/VB មាន/VB ភាព~ងាយ_ស្រួល/NN 
+btec-nict-pos090325: សូម_អញ្ជើញ/VB ទៅ/VB រក/VB នៅ/IN ស្ថានីយ៍/NN រថ_ភ្លើង/NN ក្រោម/IN ដី/NN 
+btec-nict-pos090326: សូម_អញ្ជើញ/VB ទៅ/VB អាហារ_ដ្ឋាន/NN នៅ/IN បន្ទប់/NN ជាន់/NN ទី/NN ពីរ/CD 
+btec-nict-pos090327: សូម_អញ្ជើញ/VB ផ្លូវ/NN នេះ/DT 
+btec-nict-pos090328: សូម_អញ្ជើញ/VB ពិសារ/VB នំ/NN សាំងវិច/PN 
+btec-nict-pos090329: សូម_អញ្ជើញ/VB ពិសារ/VB សាច់/NN បន្ថែម/RB ទៀត/RB 
+btec-nict-pos090330: សូម_អញ្ជើញ/VB ពិសារ/VB អាហារ/NN នាំ_មុខ/VB_JJ ជួយ/VB អោយ/IN បរិភោគ/VB ឆ្ងាញ់/JJ 
+btec-nict-pos090332: សូម_អញ្ជើញ/VB ពិសា/VB ស្រា_បៀរ៍/NN 
+btec-nict-pos090333: សូម_អញ្ជើញ/VB មក/VB នោះ/DT ហើយ/CC ជា/VB អាម៉ាស់/JJ 
+btec-nict-pos090334: សូម_អញ្ជើញ/VB មក/VB កាន់តែ/RB ជិត/JJ 
+btec-nict-pos090335: សូម_អញ្ជើញ/VB មក/VB ក្នុង/IN បន្ទប់/NN ទទួល/VB_JJ ភ្ញៀវ/NN 
+btec-nict-pos090336: សូម_អញ្ជើញ/VB មក/VB ខាង_ក្នុង/NN 
+btec-nict-pos090337: សូម_អញ្ជើញ/VB មក/VB ខាង/NN នេះ/DT 
+btec-nict-pos090339: សូម_អញ្ជើញ/VB មក/VB ជាមួយ/IN ខ្ញុំ/PRO 
+btec-nict-pos090340: សូម_អញ្ជើញ/VB មក/VB ដោយ/IN គ្មាន/RB អ្វី/PRO មក/VB ជាមួយ/IN ពេល_ក្រោយ/NN 
+btec-nict-pos090341: សូម_អញ្ជើញ/VB មក/VB តាម/IN ខ្ញុំ/PRO 
+btec-nict-pos090342: សូម_អញ្ជើញ/VB មក/VB តាម/IN នេះ/DT 
+btec-nict-pos090343: សូម_អញ្ជើញ/VB មក/VB តាម/IN ផ្លូវ/NN នេះ/DT 
+btec-nict-pos090344: សូម_អញ្ជើញ/VB មក/VB តាម/IN វិធី/NN នេះ/DT 
+btec-nict-pos090345: សូម_អញ្ជើញ/VB មក/VB តាម/IN វិធី/NN នេះ/DT 
+btec-nict-pos090346: សូម_អញ្ជើញ/VB មក/VB ទី_នេះ/RB ម្តង/RB ទៀត/RB 
+btec-nict-pos090347: សូម_អញ្ជើញ/VB មក/VB ទៀត/RB 
+btec-nict-pos090348: សូម_អញ្ជើញ/VB មក/VB នៅ/IN ទី_នេះ/NN 
+btec-nict-pos090349: សូម_អញ្ជើញ/VB មក/VB ខាង_លើ/NN ឈប់/VB ខាង_ស្ដាំ/NN នៅ/IN ទី_នេះ/NN 
+btec-nict-pos090351: សូម_អញ្ជើញ/VB មក/VB ផ្ទះ/NN ខ្ញុំ/PRO ម្តងម្កាល/RB 
+btec-nict-pos090352: សូម_អញ្ជើញ/VB មក/VB ផ្លូវ/NN ខាង/NN នេះ/DT 
+btec-nict-pos090353: សូម_អញ្ជើញ/VB មក/VB ផ្លូវ/NN នេះ/DT 
+btec-nict-pos090354: សូម_អញ្ជើញ/VB មក/VB ភ្លាម/RB 
+btec-nict-pos090355: សូម_អញ្ជើញ/VB មក/VB ម្តង/RB ទៀត/RB 
+btec-nict-pos090356: សូម_អញ្ជើញ/VB មក/VB យក/VB ឡាន/NN ទៅ_វិញ/RB ចុះ/PA 
+btec-nict-pos090357: សូម_អញ្ជើញ/VB មក/VB រក/VB អេគីកូ/PN 
+btec-nict-pos090358: សូម_អញ្ជើញ/VB មក/VB លើ/IN អេគីកូ/PN 
+btec-nict-pos090359: សូម_អញ្ជើញ/VB មក/VB លើ/IN
+btec-nict-pos090360: អ្នក/PRO កំពុង_តែ/AUX និយាយ/VB លេង/RB 
+btec-nict-pos090362: សូម_អញ្ជើញ/VB មក/VB តាម/IN វិធី/NN នេះ/DT លោក~ស្រី/PRO
+btec-nict-pos090363: សូម_អញ្ជើញ/VB មក/VB ស្តាំ/JJ វិធី/NN នេះ/DT 
+btec-nict-pos090365: សូម_អញ្ជើញ/VB យក/VB តាម/IN ផ្លូវ/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090367: សូម_អញ្ជើញ/VB លោក/PRO ស្មីត/PN 
+btec-nict-pos090368: សូម_អញ្ជើញ/VB លោក/PRO ចនសាន់/PN 
+btec-nict-pos090369: សូម_អញ្ជើញ/VB លោក/PRO រ៉ូលីន/PN 
+btec-nict-pos090370: សូម_អញ្ជើញ/VB លោក/PRO វីល្លៀម/PN 
+btec-nict-pos090371: សូម_អញ្ជើញ/VB ស្នាក់/VB នៅ/IN ដោយ/IN សប្បាយ_រីករាយ/VB 
+btec-nict-pos090372: សូម_អញ្ជើញ/VB ឡើង/VB ឡាន/NN 
+btec-nict-pos090373: សូម_អញ្ជើញ/VB អង្គុយ/VB និង/CC ទុក/VB ដូច_ជា/IN ផ្ទះ/NN របស់/IN អ្នក/PRO 
+btec-nict-pos090374: សូម_អញ្ជើញ/VB អង្គុយ/VB ហើយ/CC មេត្តា/VB រង់ចាំ/VB បន្តិច/JJ សិន/RB 
+btec-nict-pos090375: សូម_អញ្ជើញ/VB អង្គុយ/VB ជាមួយ/IN ពួក_យើង/PRO ហើយ/RB ស្រស់ស្រូប/VB អាហារ/NN និង/CC ភេសជ្ជៈ/NN ជាមួយ_គ្នា/RB ក្នុង/IN ពេល_វេលា/NN ដ៏/RB ល្អ/JJ 
+btec-nict-pos090376: សូម_អញ្ជើញ/VB អង្គុយ/VB នៅ/IN ទី_នោះ/NN 
+btec-nict-pos090377: សូម_អញ្ជើញ/VB អង្គុយ/VB លោក/PRO ណាកាម៉ុរ៉ា/PN 
+btec-nict-pos090379: សូម_អញ្ជើញ/VB អ្នក/PRO បន្ទាប់/JJ 
+btec-nict-pos090381: សូម_អញ្ជើញ/VB តាម/IN ផ្លូវ/NN នេះ/DT 
+btec-nict-pos090382: សូម/VB អត់_ទោស/VB ខ្ញុំ/PRO កំពុង_តែ/AUX រក/VB សួន_ច្បារ/NN 
+btec-nict-pos090383: សូម/VB អត់_ទោស/VB ខ្ញុំ/PRO ជ្រុះ/VB កាំបិត/NN ខ្ញុំ/PRO ហើយ/RB 
+btec-nict-pos090384: សូម/VB អត់_ទោស/VB ខ្ញុំ/PRO នឹង/AUX ទៅ/VB ចូល_រួម/VB កិច្ច~ប្រជុំ/NN នេះ/DT យឺត/RB 
+btec-nict-pos090385: សូម/VB អត់_ទោស/VB ខ្ញុំ/PRO នៅ/RB ខ្វះ/VB សម/NN មួយ/CD ដើម/NN ទៀត/RB 
+btec-nict-pos090386: សូម/VB អត់_ទោស/VB ខ្ញុំ/PRO មាន/VB កក់_ទុក/VB មុន/RB សម្រាប់/IN មនុស្ស/NN ពីរ/CD នាក់/M 
+btec-nict-pos090387: សូម/VB អត់_ទោស/VB តើ/QT ចំនួន/NN នេះ/DT សម្រាប់/IN ថ្លៃ/NN អី/PRO ដែរ/RB ?/? 
+btec-nict-pos090388: សូម/VB អត់_ទោស/VB តើ/QT ទីធ្លា/NN សហ_ព័ន្ធ/NN នៅ/IN ត្រង់_ណា/PRO ?/? 
+btec-nict-pos090389: សូម/VB អត់_ទោស/VB តើ/QT មាន/VB ចំណត/NN ឡាន_ក្រុង/NN នៅ_ក្បែរ/IN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos090390: សូម/VB អត់_ទោស/VB តើ/QT រទេះ_ភ្លើង/NN ជិះ/VB_JJ លើ/IN ស្ពាន/NN អាកាស/NN នៅ/VB ឯ_ណា/PRO ?/? 
+btec-nict-pos090391: សូម/VB អត់_ទោស/VB តើ/QT ស្ថានីយ៍/NN នៅ/VB ឯ_ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos090392: សូម/VB អត់_ទោស/VB តើ/QT អាច/VB ប្រាប់/VB ខ្ញុំ/PRO បាន/VCOM ទេ/PA ក្នុង/IN បញ្ជី/NN មុខ/NN ម្ហូប/NN នេះ/DT តើ/QT អា/PRO មួយ/CD នេះ/DT ជា/VB ស្អី/PRO ដែរ/RB ?/? 
+btec-nict-pos090393: សូម/VB អត់_ទោស/VB តើ/QT អ្នក/PRO សន្និដ្ឋាន/VB យ៉ាង_ម៉េច/RB ដែរ/PA ?/? 
+btec-nict-pos090394: សូម/VB អត់_ទោស/VB តើ/QT អ្នក/PRO អាច/VB ប្រាប់/VB ខ្ញុំ/PRO ពី/IN របៀប/NN ប្រើ/VB_JJ ទូរស័ព្ទ/NN សាធារណៈ/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090395: សូម/VB អត់_ទោស/VB តែ/RB ខ្ញុំ/PRO ចង់/VB លេង/VB វាយ/VB កូន_គោល/NN នៅ/IN ថ្ងៃ/NN ចុង/NN សប្ដាហ៍/NN 
+btec-nict-pos090396: សូម/VB អត់_ទោស/VB តែ/RB ខ្ញុំ/PRO ត្រូវការ/VB សាច់_ប្រាក់/NN ខ្លះ/DT 
+btec-nict-pos090397: សូម/VB អត់_ទោស/VB តែ/CC ពោះ/NN ខ្ញុំ/PRO មិន/RB ស្រួល/JJ ទេ/PA 
+btec-nict-pos090398: សូម/VB អត់_ទោស/VB ប៉ុន្តែ/CC នេះ/DT មិន/RB មែន/RB ជា/VB ការ~កុម្ម៉ង់/NN របស់/IN ខ្ញុំ/PRO ទេ/PA 
+btec-nict-pos090399: សូម/VB អត់_ទោស/VB លោក/PRO 
+btec-nict-pos090400: សូម/VB អត់_ទោស/VB អ្នក~ស្រី/PRO 
+btec-nict-pos090401: សូម/VB អត់_ទោស/VB អោយ/IN ខ្ញុំ/PRO ផង/RB 
+btec-nict-pos090404: សូម/VB អធិប្បាយ/VB អំពី/IN វេជ្ជ_បញ្ជា/NN នេះ/DT 
+btec-nict-pos090405: សូម/VB អធិប្បាយ/VB អំពី/IN អីវ៉ាន់/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090406: សូម/VB អធ្យាស្រ័យ/VB ប៉ុន្តែ/CC វា/PRO មិន/RB ត្រូវ_បាន/VB អនុញ្ញាត/VB នៅ/IN ទី_នេះ/NN ទេ/PA 
+btec-nict-pos090407: សូម/VB អធ្យាស្រ័យ/VB យើង/PRO ទទួល/VB តែ/RB ប្រាក់/NN សុទ្ធ/JJ ទេ/PA 
+btec-nict-pos090408: សូម/VB អធ្យាស្រ័យ/VB យើង/PRO មាន/VB តែ/RB ទឹក_ក្រូច/NN 
+btec-nict-pos090409: សូម/VB អធ្យាស្រ័យ/VB វា/PRO មិន/RB អាច/VB ទៅ/VB រួច/RB ទេ/PA 
+btec-nict-pos090411: សូម/VB អនុញ្ញាត_អោយ/VB ខ្ញុំ/PRO ទារ/VB លុយ/NN ថ្លៃ/NN ចំណាយ/VB_JJ សំរាប់/IN ទិញ/VB ទំនិញ/NN ចាំបាច់/JJ ប្រចាំ/JJ ថ្ងៃ/NN មក_វិញ/RB រហូត_ដល់/IN អ្នក/PRO រក/VB វា/PRO ឃើញ/VCOM  
+btec-nict-pos090412: សូម/VB អនុញ្ញាត_អោយ/VB ខ្ញុំ/PRO 
+btec-nict-pos090413: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO ចូល/VB ទៅ/IN សម្រាប់/IN អ្នក/PRO 
+btec-nict-pos090414: សូម/VB អនុញ្ញាត_ឲ្យ/VB ខ្ញុំ/PRO ឆែក_មើល/VB សៀវភៅ/NN ណាត់_ជួប/VB_JJ បន្តិច/JJ 
+btec-nict-pos090415: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO ដឹង/VB ថា/IN នៅ/IN ពេល/NN ដែល/RPN យើង/PRO បាន/AUX ឈាន/VB ទៅ_ដល់/IN បាត/NN 
+btec-nict-pos090416: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO ដឹង/VB ថា/IN នៅ/IN ពេល_ណា/PRO ដែល/RPN ទៅ_ដល់/VB អេវេននុយ/PN ជើង/NN ទី/NN ប្រាំ/CD 
+btec-nict-pos090417: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO ណែនាំ/VB ខ្លួន/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090418: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO ណែនាំ/VB មិត្ត_ភក្តិ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090420: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO ទៅ/VB 
+btec-nict-pos090421: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO ធ្វើ/VB វា/PRO នៅ/IN ពេល/NN ក្រោយ/JJ 
+btec-nict-pos090422: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO ធ្វើ/VB ឱ្យ/IN  ច្បាស់/JJ 
+btec-nict-pos090423: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO ផ្ទេរ/VB ការ~ហៅ_ទូរស័ព្ទ/NN នេះ/DT ទៅ_កាន់/IN អ្នក/PRO ដែល/RPN ទទួល_បន្ទុក/VB 
+btec-nict-pos090424: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO ព្យាយាម/VB នៅ_លើ/IN អ្វី/PRO មួយ/CD តូច/JJ មួយ/CD ធំ/JJ ជាង/RB នេះ/DT 
+btec-nict-pos090425: សូម/VB អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO សុំ_ទោស/VB 
+btec-nict-pos090426: សូម/VB អនុញ្ញាត_ឱ្យ/VB វា/PRO ចេញ/VB 
+btec-nict-pos090427: សូម/VB អនុញ្ញាតិ_អោយ/VB ខ្ញុំ/PRO ថត/VB រូប/NN អ្នក/PRO 
+btec-nict-pos090428: សូម/VB អនុញ្ញាតិ_អោយ/VB ខ្ញុំ/PRO បិទ/VB នៅ_ឯ/IN ស្ថានីយ/NN បន្ទាប់/JJ 
+btec-nict-pos090429: សូម/VB អនុញ្ញាតិ្ត_អោយ/VB ខ្ញុំ/PRO ណែនាំ/VB ខ្លួន/NN បន្តិច/JJ 
+btec-nict-pos090430: សូម/VB អបអរ_សាទ/VB ជាមួយ_និង/IN ការ~មាន/NN កូន/NN ថ្មី/JJ 
+btec-nict-pos090431: សូម/VB អបអរ_សាទរ/VB ថម/PN 
+btec-nict-pos090432: សូម/VB អបអរ_សាទរ/VB ការ~ប្រឡង/NN ជាប់/VB_JJ របស់/IN អ្នក/PRO 
+btec-nict-pos090433: សូម/VB អបអរ_សាទរ/VB ក្នុង/IN ពិធី/NN ភ្ជាប់_ពាក្យ/VB_JJ របស់/IN អ្នក/PRO 
+btec-nict-pos090434: សូម/VB អបអរ_សាទរ/VB ខួប/NN អនុស្សាវរីយ៍/NN លើក/NN ទី/NN ៥០/CD របស់/IN អ្នក/PRO 
+btec-nict-pos090435: សូម/VB អបអរ_សាទរ/VB ខ្ញុំ/PRO បាន/AUX ឮ/VB អ្នក/PRO មាន/VB កូន_ប្រុស/NN តូច/JJ ម្នាក់/DT 
+btec-nict-pos090436: សូម/VB អបអរ_សាទរ/VB ចំពោះ/IN អាពាហ៍_ពិពាហ៍/NN អ្នក/PRO 
+btec-nict-pos090437: សូម/VB អបអរ_សាទរ/VB ដែល/RPN បាន/AUX ឡើង/VB ជា/IN អ្នក~ចាត់_ការ/NN ថ្មី/JJ 
+btec-nict-pos090438: សូម/VB អបអរ_សាទរ/VB សម្រាប់/IN ការងារ/NN ថ្មី/JJ 
+btec-nict-pos090439: សូម/VB អបអរ_សាទរ/VB សម្រាប់/IN ការ~បញ្ចប់/NN ការ~សិក្សា/NN 
+btec-nict-pos090440: សូម/VB អបអរ_សាទរ/VB សម្រាប់/IN ខួប/NN អាពាហ៍_ពិពាហ៍/NN អ្នក~លើក/NN ទី/NN ៥០/CD 
+btec-nict-pos090441: សូម/VB អបអរ_សាទរ/VB សម្រាប់/IN ភាព~ជោគ_ជ័យ/NN របស់/IN អ្នក/PRO នៅ_ក្នុង/IN ការ~ប្រឡង/NN 
+btec-nict-pos090443: សូម/VB អភិវឌ្ឍ/VB ខ្សែ_ភាពយន្ត/NN នេះ/DT 
+btec-nict-pos090444: សូម/VB អភិវឌ្ឍ/VB និង/CC បោះ_ពុម្ភ/VB ខ្សែ_ភាពយន្ត/NN ទាំង_នេះ/DT 
+btec-nict-pos090445: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB រំកិល/VB បន្តិច/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090446: សូម/VB អភ័យ_ទោស/VB កន្លែង/NN របស់/IN យើង/PRO ពេញ/JJ អស់/RB ហើយ/RB 
+btec-nict-pos090447: សូម/VB អភ័យ_ទោស/VB កាបូប/NN របស់/IN ខ្ញុំ/PRO មិន/RB ទាន់/RB ចេញ_មក/VB ទេ/PA 
+btec-nict-pos090448: សូម/VB អភ័យ_ទោស/VB កាបូប/NN អីវ៉ាន់/NN របស់/IN ខ្ញុំ/PRO មិន/RB ទាន់/RB ចេញ_មក/VB ទេ/PA 
+btec-nict-pos090449: សូម/VB អភ័យ_ទោស/VB កៅអី/NN នៅ/IN ជាន់/NN ទី/NN ពីរ/CD ទាំងអស់/DT បាន/AUX លក់/VB អស់/RB ហើយ/RB 
+btec-nict-pos090450: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO ខ្លី/JJ បន្តិច/JJ 
+btec-nict-pos090451: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO គិត/VB ថា/IN នេះ/DT ជា/VB កន្លែង/NN អង្គុយ/VB_JJ របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090452: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO ចង់/VB កុម្ម៉ង់/VB 
+btec-nict-pos090453: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO ចង់/VB ជួល/VB ឡាន/NN មួយ/CD 
+btec-nict-pos090454: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO ចង់/VB ទៅ/VB ស្ពាន/NN លយ/VB_JJ ក្នុង/IN ទឹក/NN ឈ្មោះ/NN ស៊ី/PN 
+btec-nict-pos090455: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO ចង់/VB ប្រើ/VB បន្ទប់_ទឹក/NN 
+btec-nict-pos090456: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO ចង់/VB ផ្លាស់_ប្ដូរ/VB ចេញ_ពី/IN ការ~តែងតាំង/NN 
+btec-nict-pos090457: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO ធ្វើ/VB ជ្រុះ/VB កាំបិត/NN របស់/IN ខ្ញុំ/PRO ហើយ/RB 
+btec-nict-pos090458: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO បាន/AUX ចាក់_សោរ/VB ចេញ/PA ហើយ/RB 
+btec-nict-pos090459: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO មាន_អារម្មណ៍/VB មិន/RB ស្រួល/JJ ខ្លួន/NN ទេ/PA 
+btec-nict-pos090460: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO មិន/RB ចូល_ចិត្ត/VB នេះ/DT 
+btec-nict-pos090461: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO មិន/RB យល់/VB ពី/IN អ្វី/PRO ដែល/RPN អ្នក/PRO និយាយ/VB ទេ/PA 
+btec-nict-pos090462: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO មិន/RB សូវ/RB ស្រួល/JJ ខ្លួន/NN ទេ/PA 
+btec-nict-pos090463: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO មិន/RB អាច/VB ធ្វើ/VB បាន/VCOM ទេ/PA 
+btec-nict-pos090464: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO រវល់/JJ 
+btec-nict-pos090465: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO វង្វេង/VB ហើយ/RB 
+btec-nict-pos090466: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO ស្តាប់/VB អត់/RB ទាន់/RB ថា/IN អ្នក/PRO បាន/AUX និយាយ/VB អ្វី/PRO ខ្លះ/DT ទេ/PA 
+btec-nict-pos090467: សូម/VB អភ័យ_ទោស/VB ខ្ញុំ/PRO អាច/VB ធ្វើ/VB ម្តង/RB ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090468: សូម/VB អភ័យ_ទោស/VB ចិញ្ចៀន/NN នេះ/DT គឺ/VB រលុង/JJ ពេក/RB 
+btec-nict-pos090469: សូម/VB អភ័យ_ទោស/VB ច្រលំ/VB លេខ/NN 
+btec-nict-pos090470: សូម/VB អភ័យ_ទោស/VB ដែល/RPN ពួក_គេ/PRO ត្រូវ_បាន/VB ភ្ញៀវ/NN កក់/VB ទាំងអស់/DT ផង_ដែរ/RB 
+btec-nict-pos090471: សូម/VB អភ័យ_ទោស/VB តម្លៃ/NN នេះ/DT មិន/RB ត្រឹមត្រូវ/JJ ទេ/PA 
+btec-nict-pos090472: សូម/VB អភ័យ_ទោស/VB តើ/QT កន្លែង_ណា/PRO ខ្ញុំ/PRO អាច/VB រក/VB សៀវភៅ/NN ដែល/RPN និយាយ/VB ពី/IN សត្វ/NN ល្អិត/JJ បាន/VCOM ?/? 
+btec-nict-pos090473: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO ទៅ/VB ស្ថានីយ៍/NN រថ_ភ្លើង/NN ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos090474: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO អាច/VB កុម្ម៉ង់/VB ឥឡូវ/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090475: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO អាច/VB ចេញ/VB ពី/IN ទី_នេះ/NN ទៅ/IN ធនាគារ/NN នេះ/DT បាន/VCOM យ៉ាង_ដូច_ម្តេច/RB ដែរ/PA ?/? 
+btec-nict-pos090476: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO អាច/VB ឆ្លង_កាត់/VB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090477: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO អាច/VB ដើរ/VB ចូល/IN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090478: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO អាច/VB ទៅ/VB ស៊េនត្រល់/PN ផាក/PN ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos090479: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO អាច/VB ប្ដូរ/VB លុយ/NN បាន/VCOM នៅ/IN កន្លែង_ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos090480: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO អាច/VB រក/VB ហាង/NN លក់/VB_JJ ថ្នាំ/NN នៅ/IN កន្លែង_ណា/PRO បាន/VCOM ដែរ/RB ?/? 
+btec-nict-pos090481: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ថត/VB រូប/NN ជាមួយ/IN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090482: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ថត/VB រូប/NN អ្នក/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090483: សូម/VB អភ័យ_ទោស/VB តើ/QT ខ្ញុំ/PRO អាច/VB សុំ/VB ភួយ/NN មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090484: សូម/VB អភ័យ_ទោស/VB តើ/QT ផ្លូវ/NN ប្រសព្វ/JJ ណា/PRO ដែល/RPN យើង/PRO កំពុង/AUX នៅ/VB ?/? 
+btec-nict-pos090485: សូម/VB អភ័យ_ទោស/VB តើ/QT ម៉ោង/NN ប៉ុន្មាន/PRO ដែល/RPN យន្ត_ហោះ/NN នឹង/AUX ទៅ_ដល់/VB តូក្យូ/PN ?/? 
+btec-nict-pos090486: សូម/VB អភ័យ_ទោស/VB តើ/QT មាន/VB ឡាន_ក្រុង/NN ដែល/RPN ទៅ/VB ទីក្រុង/NN ទេ/PA ?/? 
+btec-nict-pos090487: សូម/VB អភ័យ_ទោស/VB តើ/QT រុក្ខ_វិថី/NN ណា/PRO ដែល/RPN យើង/PRO កំពុង/AUX នៅ/VB ?/? 
+btec-nict-pos090488: សូម/VB អភ័យ_ទោស/VB តើ/QT ហាង/NN លក់/VB_JJ ទំនិញ/NN ធំ/JJ ៗ/DBL នៅ/VB ឯ_ណា/PRO ?/? 
+btec-nict-pos090489: សូម/VB អភ័យ_ទោស/VB តើ/QT ឡាន_ក្រុង/NN នេះ/DT ទៅ/VB យ៉ុស៊ឹយ៉ា/PN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos090490: សូម/VB អភ័យ_ទោស/VB តើ/QT ឡាន_ក្រុង/NN នេះ/DT ទៅ/VB រ៉ូប៉ុងហ្គី/PN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos090491: សូម/VB អភ័យ_ទោស/VB តើ/QT អាហារ/NN របស់/IN អ្នក/PRO ឈ្មោះ/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos090492: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB គូស/VB ផែនទី/NN ឲ្យ/IN ខ្ញុំ/PRO មួយ/CD បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090493: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB ជួយ/VB ខ្ញុំ/PRO តេ/VB ទៅ/IN ប៉ូលីស/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090494: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB ជួយ/VB ខ្ញុំ/PRO ផង/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090495: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB ជួយ/VB រក/VB ផ្លូវ/NN អោយ/IN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090496: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB ថត/VB រូប/NN ពួក_យើង/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090497: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB នាំ_ផ្លូវ/VB ខ្ញុំ/PRO ទៅ_កាន់/IN អាសយ_ដ្ឋាន/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090498: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB និយាយ/VB វា/PRO ម្តង/RB ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090499: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB ប្ដូរ/VB កៅអី/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090500: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB ប្ដូរ/VB របស់/NN នេះ/DT អោយ/IN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090501: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB ប្រាប់/VB ទូរស័ព្ទ/NN សាធារណះ/NN នៅ/VB ទី_ណា/PRO ?/? 
+btec-nict-pos090502: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB ពិនិត្យ_មើល/VB សាឡាត់/NN របស់/IN ខ្ញុំ/PRO បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos090503: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB រើស/VB បាល់/NN របស់/IN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090504: សូម/VB អភ័យ_ទោស/VB តើ/QT អ្នក/PRO អាច/VB លើក/NN កៅអី/NN របស់/IN អ្នក/PRO ឡើង/IN បន្តិច/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090505: សូម/VB អភ័យ_ទោស/VB តែ/CC កៅអី/NN នេះ/DT ត្រូវ_បាន/VB គេ/PRO យក/VB ហើយ/RB ឬ/IN ?/? 
+btec-nict-pos090506: សូម/VB អភ័យ_ទោស/VB តែ/CC ខ្ញុំ/PRO ត្រូវការ/VB អ្នក~ណា/PRO ម្នាក់/DT ជួយ/VB ខ្ញុំ/PRO 
+btec-nict-pos090507: សូម/VB អភ័យ_ទោស/VB បន្ទប់/NN មួយ/CD ដែល/RPN នៅ_សល់/VB គឺ/VB មាន/VB តែ/RB ទឹក/NN ផ្កា/NN ឈូក/NN 
+btec-nict-pos090508: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC ការ~ជក់/NN បារី/NN មិន/RB ត្រូវ_បាន/VB អនុញ្ញាត/VB នៅ/IN ទី_នេះ/NN 
+btec-nict-pos090509: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC ការិយាល័យ/NN កក់/VB_JJ នៅ/VB ឯ_ណា/PRO ?/? 
+btec-nict-pos090510: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO ខ្លាច/VB មាន/VB កំហុស/NN លើ/IN វិក័យប័ត្រ/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090511: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO ជាប់_សោរ/VB ហើយ/RB 
+btec-nict-pos090512: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO ជឿ/VB ថា/IN នេះ/DT ជា/VB កៅអី/NN របស់/IN ខ្ញុំ/PRO 
+btec-nict-pos090513: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO មិន/RB អាច/VB ជួយ/VB វា/PRO 
+btec-nict-pos090514: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC ខ្ញុំ/PRO វង្វេង/VB ផ្លូវ/NN ហើយ/RB 
+btec-nict-pos090515: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC ចុះ/VB ផ្នែក/NN ខាង_ក្រោម/NN វិញ/RB ?/? 
+btec-nict-pos090516: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC តើ/QT អ្នក/PRO អាច/VB ប្រាប់/VB ខ្ញុំ/PRO ថា/IN ទៅ/VB ភោជនីយ_ដ្ឋាន/NN ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos090517: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC នោះ/DT គឺ_ជា/VB គោល_នយោបាយ/NN របស់/IN យើង/PRO 
+btec-nict-pos090518: សូម/VB អភ័យ_ទោស/VB ប៉ុន្តែ/CC មិន/RB មាន/VB តុ/NN បែប/NN នេះ/DT ទេ/PA 
+btec-nict-pos090519: សូម/VB អភ័យ_ទោស/VB ពួក_យើង/PRO មិន/RB មាន/VB ទេ/PA 
+btec-nict-pos090520: សូម/VB អភ័យ_ទោស/VB យើង/PRO ពុំ/RB មាន/VB ស៊ុត/NN ចៀន/VB_JJ នៅ/IN ជ័រ/NN ភ្នៅ/NN ទេ/PA 
+btec-nict-pos090521: សូម/VB អភ័យ_ទោស/VB លោក/PRO មាន/VB បន្ទប់/NN ដែល/RPN មាន/VB តម្លៃ/NN មិន/RB សូវ/RB ថ្លៃ/JJ នៅ/IN ពេល/NN នេះ/DT 
+btec-nict-pos090522: សូម/VB អភ័យ_ទោស/VB វា/PRO អាច_នឹង/VB មាន/VB កំហុស/NN ក្នុង/IN វិក័យប័ត្រ/NN មួយ/CD 
+btec-nict-pos090523: សូម/VB អភ័យ_ទោស/VB សូម/VB ចុច/VB កន្លែង/NN ថត/VB រូប/NN នេះ/DT 
+btec-nict-pos090524: សូម/VB អភ័យ_ទោស/VB សូម/VB ជួយ/VB តេ_ហៅ/VB ឡាន_ពេទ្យ/NN មក/VB 
+btec-nict-pos090525: សូម/VB អភ័យ_ទោស/VB សូម/VB ជួយ/VB រុញ/VB សន្ទះ/NN បើក/VB ពន្លឺ/NN អោយ/IN ចូល/VB ផង/RB 
+btec-nict-pos090526: សូម/VB អភ័យ_ទោស/VB សូម/VB បង្ហាញ/VB ខ្សែ_ក/NN មាស/NN អោយ/IN ខ្ញុំ/PRO រាប់/VB ពី/IN ខាង_ស្តាំ/NN ដៃ/NN ទី/NN បី/CD 
+btec-nict-pos090527: សូម/VB អភ័យ_ទោស/VB សូម/VB អោយ/IN ខ្ញុំ/PRO ឆ្លង/VB ទៅ/IN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos090528: សូម/VB អភ័យ_ទោស/VB ស្មៀន/NN 
+btec-nict-pos090529: សូម/VB អភ័យ_ទោស/VB អាច/VB យឺត/JJ អ្នក/PRO ពន្យល់/VB ?/? 
+btec-nict-pos090530: សូម/VB អភ័យ_ទោស/VB អ្នក~បំរើ/NN 
+btec-nict-pos090531: សូម/VB អភ័យ_ទោស/VB អ្នក/PRO មិន/RB អាច/VB 
+btec-nict-pos090532: សូម/VB អភ័យ_ទោស/VB ,/SYM កញ្ញា/PRO ខ្ញុំ/PRO សូម/VB មួយ/CD ទៀត/RB 
+btec-nict-pos090533: សូម/VB អភ័យ_ទោស/VB ,/SYM ខ្ញុំ/PRO កំពុង_តែ/AUX រក/VB ទូ/NN ទូរស័ព្ទ/NN 
+btec-nict-pos090534: សូម/VB អភ័យ_ទោស/VB ,/SYM ខ្ញុំ/PRO មិន/RB ស្រួល/JJ ខ្លួន/NN ទេ/PA 
+btec-nict-pos090535: សូម/VB អភ័យ_ទោស/VB ,/SYM តើ/QT ខ្ញុំ/PRO អាច/VB ញ៉ាំ/VB នៅ_លើ/IN រថ_ភ្លើង/NN បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+អនុញ្ញាត_ឱ្យ/VB ខ្ញុំ/PRO មាន/VB ភេសជ្ជៈ/NN មួយ/CD 
+អ្នក/PRO ច្រក/NN ចេញ/VB_JJ នៅ/VB ខាង_ក្រោយ/NN

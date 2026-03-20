@@ -1,0 +1,895 @@
+btec-nict-pos050000: តើ/QT អ្នក/PRO ចង់/VB ទុក/VB យូរ/JJ ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos050001: តើ/QT អ្នក/PRO ចង់/VB ទុក/VB សារ/NN មួយ/CD ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050002: តើ/QT អ្នក/PRO ចង់/VB ទូទាត់/VB ទុក/VB ជា_មុន/RB មែន/RB ទេ/PA ?/? 
+btec-nict-pos050003: តើ/QT អ្នក/PRO ចង់/VB ទូទាត់/VB ប្រាក់/NN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050004: តើ/QT អ្នក/PRO ចង់/VB ទូរសព្ទ/VB ពី/IN ចំណត/NN មួយ/CD ទៅ/IN ចំណត/NN មួយ/CD មែន/RB ទេ/PA ?/? 
+btec-nict-pos050005: តើ/QT អ្នក/PRO ចង់/VB ទូរស័ព្ទ/NN ទៅ/IN លេខ/NN ណា/PRO ?/? 
+btec-nict-pos050006: តើ/QT អ្នក/PRO ចង់/VB ទូរស័ព្ទ/NN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050007: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050008: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ស្នួល/PN ទេ/PA ?/? 
+btec-nict-pos050009: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB កន្លែង/NN ណា/PRO មួយ/CD ទេ/PA ?/? 
+btec-nict-pos050010: តើ/QT អ្នក/PRO ចង់/VB ទៅ_កាន់/VB បន្ទប់_ទឹក/NN មែន/RB ទេ/PA ?/? 
+btec-nict-pos050011: តើ/QT អ្នក/PRO ចង់/VB ទៅ_កាន់/VB ភោជនីយ_ដ្ឋាន/NN ថ្នាក់/NN លេខ/NN មួយ/CD ជា/IN លើក/NN ដំបូង/JJ ?/? 
+btec-nict-pos050012: តើ/QT អ្នក/PRO ចង់/VB ទៅ_កាន់/VB ស្រុក/NN នៅ_ជិត/JJ ទេ/PA ?/? 
+btec-nict-pos050013: តើ/QT អ្នក/PRO ចង់/VB ទៅ_កាន់/VB ហារ៉ាជូគូ/PN ?/? 
+btec-nict-pos050014: តើ/QT អ្នក/PRO ចង់/VB ទៅ_កាន់/VB អេកាសាកា/PN ?/? 
+btec-nict-pos050015: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ក្រៅ/RB ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050016: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ក្រៅ/RB ជាមួយ/IN ខ្ញុំ/PRO យប់/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050017: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ក្រៅ/RB ដើម្បី/IN អាហារ/NN ពេល_ល្ងាច/NN ទេ/PA ?/? 
+btec-nict-pos050018: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ក្រៅ/RB បរិភោគ/VB អាហារ/NN ទេ/PA ?/? 
+btec-nict-pos050019: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ក្រៅ/RB ផឹក/VB បៀរ៍/NN ក្រោយ_ពេល/IN ការងារ/NN ?/? 
+btec-nict-pos050020: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ក្លឹប/NN រាំ/VB ទេ/PA ?/? 
+btec-nict-pos050022: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ជាមួយ/IN ខ្ញុំ/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050023: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050024: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ជិះ/VB ស្គី/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050025: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ជួប/VB គាត់/PRO ហើយ/RB ត្រឡប់/VB មក_វិញ/RB នៅ/IN ទី_នេះ/NN ក្នុង/IN ប៉ុន្មាន/PRO ម៉ោង/NN ?/? 
+btec-nict-pos050026: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ជើង/NN មួយ/CD ណា/PRO ជាង/RB ?/? 
+btec-nict-pos050027: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ញ៉ាំ/VB អាហារ/NN ពេល_ល្ងាច/NN ទាំងអស់/DT គ្នា/PRO នៅ/IN យប់/NN ស្អែក/NN ទេ/PA ?/? 
+btec-nict-pos050028: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ដើរ/VB ទិញ/VB ឥវ៉ាន់/NN ?/? 
+btec-nict-pos050029: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050030: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ណា/PRO ?/? 
+btec-nict-pos050031: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050032: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ណា/PRO ពេល_នេះ/RB ?/? 
+btec-nict-pos050033: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ណា/PRO មែន/RB ទេ/PA ?/? 
+btec-nict-pos050034: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB តាម/IN ក្រុម/NN ដំណើរ_កំសាន្ត/NN ឬ/IN បើក/VB ឡាន/NN ខ្លួន_ឯង/PRO ?/? 
+btec-nict-pos050035: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ទី_នោះ/NN ជាមួយ/IN ពួក_យើង/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050036: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ទី_នោះ/NN នៅ/IN យប់/NN នេះ/DT ?/? 
+btec-nict-pos050037: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB នៅ/IN ដោយ/IN ទូក/NN នោះ/DT ?/? 
+btec-nict-pos050038: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB នៅ/IN ពេល_ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050039: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB បន្ទប់_ទឹក/NN មែន/RB ទេ/PA ?/? 
+btec-nict-pos050040: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB បរិភោគ/VB អាហារ/NN ពេល_ល្ងាច/NN ទេ/PA ?/? 
+btec-nict-pos050041: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB បា/NN ទេ/PA ?/? 
+btec-nict-pos050042: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ផឹក/VB អី/PRO សិន/RB ទេ/PA ?/? 
+btec-nict-pos050043: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ផ្ទាល់/RB ជាមួយ_និង/IN ការ~សហ_ការណ៍/NN នេះ/DT មែន/RB ទេ/PA ?/? 
+btec-nict-pos050044: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ផ្សារ/NN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos050045: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ភោជនីយ_ដ្ឋាន/NN ទេ/PA ?/? 
+btec-nict-pos050046: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ភោជនីយ_ដ្ឋាន/NN ប្រភេទ/NN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050047: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មក/VB ?/? 
+btec-nict-pos050048: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មក/VB នៅ/IN តាម/IN បណ្តោយ/IN ផ្លូវ/NN មុន្នីរ៉េត/PN ?/? 
+btec-nict-pos050049: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB ការ~ប្រគំ_តន្ត្រី/NN ទេ/PA ?/? 
+btec-nict-pos050050: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB ការ~លេង/NN សៀក/NN ទេ/PA ?/? 
+btec-nict-pos050051: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB កីឡា/NN បេសបល/PN ទេ/PA ?/? 
+btec-nict-pos050052: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB កុន/NN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050053: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB កុន/NN ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050054: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB កុន/NN ទេ/PA ?/? 
+btec-nict-pos050055: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB កុន/NN ទេ/PA យប់/NN នេះ/DT ?/? 
+btec-nict-pos050056: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB កុន/NN ហ្នឹង/DT ទេ/PA ?/? 
+btec-nict-pos050057: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB ភាពយន្ត/NN ជាមួយ_គ្នា/RB ?/? 
+btec-nict-pos050058: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB វា/PRO ជាមួយ/IN ខ្ញុំ/PRO នៅ/IN យប់/NN ថ្ងៃ_អាទិត្យ/PN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050059: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB មើល/VB សារមន្ទីរ/NN ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050060: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB រ៉ូបប៉ង/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050061: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB រាំ/VB ឌីស្កូ/NN ទេ/PA ?/? 
+btec-nict-pos050062: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB រាំ/VB ទេ/PA ?/? 
+btec-nict-pos050063: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB លេង/VB កីឡា/NN តិន្នីស/PN ជាមួយ/IN ខ្ញុំ/PRO នៅ/IN សប្ដាហ៍/NN ក្រោយ/IN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050064: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ស្នាក់/VB នៅ/IN កន្លែង/NN ណា/PRO ?/? 
+btec-nict-pos050065: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ហ្គីនហ្សា/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050066: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ហ្សីជូគូ/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050067: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ហ្សីប៊ូយ៉ា/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050068: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ឡើង/VB ភ្នំ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050069: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB ឯ_ណា/PRO ?/? 
+btec-nict-pos050070: តើ/QT អ្នក/PRO ចង់/VB ទៅ/VB អាង/NN ហែល_ទឹក/VB_JJ ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050071: តើ/QT អ្នក/PRO ចង់/VB ធានា_រ៉ាប់រង/VB កញ្ចប់/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050072: តើ/QT អ្នក/PRO ចង់/VB ធានា_រ៉ាប់រង/VB វា/PRO ទេ/PA ?/? 
+btec-nict-pos050073: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB ការ~កក់/NN សម្រាប់/IN លោក/PRO ទេ/PA ?/? 
+btec-nict-pos050074: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB ការ~ណែនាំ/NN អំពី/IN មគ្គទេសក៍/NN របស់/IN អ្នក/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050075: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ_ការ/VB ប្រភេទ/NN អ្វី/PRO ប្រសិន_បើ/CC ខ្ញុំ/PRO ស្នើ_អោយ/VB ?/? 
+btec-nict-pos050076: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ_ជា/VB កីឡាករ/NN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050077: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB ដូច_ម្ដេច/RB ចំពោះ/IN អាការ/NN ផ្ដាសាយ/NN នេះ/DT ?/? 
+btec-nict-pos050078: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ_ដំណើរ_កម្សាន្ត/VB កន្លះ/JJ ថ្ងៃ/NN ឬ/IN ពេញ/JJ មួយ/CD ថ្ងៃ/NN ?/? 
+btec-nict-pos050079: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ_ដំណើរ_កម្សាន្ត/VB តាម/IN រថ_យន្ត/NN ក្រុង/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050080: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB បែប/NN ហ្នឹង/DT ឬ/IN ?/? 
+btec-nict-pos050081: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB ម្ហូប/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050082: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB យ៉ាង_ម៉េច/RB ?/? 
+btec-nict-pos050083: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB វា/PRO ជាមួយ/IN យើង/PRO ?/? 
+btec-nict-pos050084: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB វា/PRO អត់/RB គេច/VB ពន្ធ/NN មែន/RB ទេ/PA ?/? 
+btec-nict-pos050085: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB សក់/NN របស់/IN អ្នក/PRO យ៉ាង_ម៉េច/JJ នៅ/IN ថ្ងៃ/NN នេះ/DT ?/? 
+btec-nict-pos050086: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ_ឲ្យ/VB សក់/NN លាប/VB ពណ៌/NN នេះ/DT បះ/VB ឡើង/RB បន្តិច/JJ ៗ/DBL ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050087: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB អ្វី/PRO ?/? 
+btec-nict-pos050088: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB អ្វី/PRO បន្ត/RB ទៀត/RB ?/? 
+btec-nict-pos050089: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB អ្វី/PRO ពេល_នេះ/RB ?/? 
+btec-nict-pos050090: តើ/QT អ្នក/PRO ចង់/VB ធ្វើ/VB អ្វី/PRO លើ/IN វា/PRO ?/? 
+btec-nict-pos050091: តើ/QT អ្នក/PRO ចង់/VB ធំ/JJ ឬ/IN តូច/JJ ?/? 
+btec-nict-pos050092: តើ/QT អ្នក/PRO ចង់/VB និយាយ/VB ជាមួយ/IN នាង/PRO ទេ/PA ?/? 
+btec-nict-pos050093: តើ/QT អ្នក/PRO ចង់/VB និយាយ/VB ជាមួយ/IN នរណា/PRO ម្នាក់/DT ផ្សេង/JJ ទៀត/RB ?/? 
+btec-nict-pos050094: តើ/QT អ្នក/PRO ចង់/VB និយាយ/VB ជាមួយ/IN អ្នក~ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050095: តើ/QT អ្នក/PRO ចង់/VB និយាយ/VB ទៅ/IN អ្នក~ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050096: តើ/QT អ្នក/PRO ចង់/VB និយាយ/VB ពី/IN វា/PRO ទេ/PA ?/? 
+btec-nict-pos050097: តើ/QT អ្នក/PRO ចង់/VB និយាយ/VB ពី/IN វា/PRO មែន/RB ទេ/PA ?/? 
+btec-nict-pos050098: តើ/QT អ្នក/PRO ចង់/VB នៅ/VB មើល/VB ទូរទស្សន៍/NN ទេ/PA យប់/NN នេះ/DT ?/? 
+btec-nict-pos050099: តើ/QT អ្នក/PRO ចង់/VB នៅ/VB រង់ចាំ/VB រឺ/IN មួយ/CD ក៏/RB ចង់/VB ត្រលប់/VB មក_វិញ/RB ពេល/NN បន្ទាប់/JJ ?/? 
+btec-nict-pos050100: តើ/QT អ្នក/PRO ចង់/VB បង្វិល/VB សង/VB ប្រាក់/NN ?/? 
+btec-nict-pos050101: តើ/QT អ្នក/PRO ចង់/VB បង់/VB ជា/IN ប្រាក់/NN ឬ/IN កាត/NN ?/? 
+btec-nict-pos050102: តើ/QT អ្នក/PRO ចង់/VB បង់/VB ជា/IN លុយ/NN សុទ្ធ/JJ ឬ/IN ប្រើ/VB កាត/NN ?/? 
+btec-nict-pos050103: តើ/QT អ្នក/PRO ចង់/VB បង់/VB ជា/IN សាច់_ប្រាក់/NN ឬ/IN ប័ណ្ណ/NN ឥណទាន/NN ?/? 
+btec-nict-pos050104: តើ/QT អ្នក/PRO ចង់/VB បង់/VB ជា/IN សាច់_ប្រាក់/NN ?/? 
+btec-nict-pos050105: តើ/QT អ្នក/PRO ចង់/VB បង់/VB ដោយ/IN របៀប/NN ណា/PRO លុយ/NN សុទ្ធ/JJ ឬ_ក៏/IN មូលប្បទានប័ត្រ/NN ?/? 
+btec-nict-pos050106: តើ/QT អ្នក/PRO ចង់/VB បង់/VB ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050107: តើ/QT អ្នក/PRO ចង់/VB បង់/VB ដោយ/IN សាច់_ប្រាក់/NN ឬ/IN ការ~គិត/NN ថ្លៃ/NN ?/? 
+btec-nict-pos050108: តើ/QT អ្នក/PRO ចង់/VB បង់/VB តាម/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050109: តើ/QT អ្នក/PRO ចង់/VB បង់_ប្រាក់/VB ?/? 
+btec-nict-pos050110: តើ/QT អ្នក/PRO ចង់/VB បង់_ប្រាក់/VB ជា/IN សាច់_ប្រាក់/NN រឺ_ក៏/IN ប្រើ/VB កាត/NN ឥណទាន/NN ?/? 
+btec-nict-pos050111: តើ/QT អ្នក/PRO ចង់/VB បង់_ប្រាក់/VB ដោយ/IN វិធី/NN ណា/PRO ?/? 
+btec-nict-pos050112: តើ/QT អ្នក/PRO ចង់/VB បង់_ប្រាក់/VB តាម_រយៈ/IN អ្វី/PRO ?/? ប័ណ្ណ/NN ឥណទាន/NN រឺ_ក៏/IN សាច់_ប្រាក់/NN ?/? 
+btec-nict-pos050113: តើ/QT អ្នក/PRO ចង់/VB បង់_ប្រាក់/VB យ៉ាង_ម៉េច/RB ?/? 
+btec-nict-pos050114: តើ/QT អ្នក/PRO ចង់/VB បង់_ប្រាក់/VB សម្រាប់/IN ការ~លក់/NN សំបុត្រ/NN នេះ/DT ?/? 
+btec-nict-pos050115: តើ/QT អ្នក/PRO ចង់/VB បង់_លុយ/VB ឬ/IN ?/? 
+btec-nict-pos050116: តើ/QT អ្នក/PRO ចង់/VB បង់_លុយ/VB សម្រាប់/IN សំបុត្រ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050117: តើ/QT អ្នក/PRO ចង់/VB បង់_លុយ/VB សុទ្ធ/JJ ឬ_ក៏/IN កាត/NN ឥណទាន/NN ?/? 
+btec-nict-pos050118: តើ/QT អ្នក/PRO ចង់/VB បង់_លុយ/VB សុទ្ធ/JJ ឬ/IN ដោយ/IN ប្រើប្រាស់/VB កាត/NN ឥណទាន/NN ?/? 
+btec-nict-pos050119: តើ/QT អ្នក/PRO ចង់/VB បង់_លុយ/VB សំរាប់/IN វា/PRO យ៉ាង_ម៉េច/RB ដែរ/PA ?/? 
+btec-nict-pos050120: តើ/QT អ្នក/PRO ចង់/VB បង់/VB វិក័យប័ត្រ/NN នេះ/DT យ៉ាង_ម៉េច/RB ដែរ/PA ?/? 
+btec-nict-pos050121: តើ/QT អ្នក/PRO ចង់/VB បង់/VB សំបុត្រ/NN នេះ/DT យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050122: តើ/QT អ្នក/PRO ចង់/VB បន្ត/VB ប្រតិបត្តិការ/NN ផ្សេង/JJ ទេ/PA ?/? 
+btec-nict-pos050123: តើ/QT អ្នក/PRO ចង់/VB បន្សល់_ទុក/VB សារ/NN ទេ/PA ?/? 
+btec-nict-pos050124: តើ/QT អ្នក/PRO ចង់/VB បរិភោគ/VB នៅ/IN ទី_នេះ/NN រឺ/IN ខ្ចប់/VB ទៅ/VB ?/? 
+btec-nict-pos050125: តើ/QT អ្នក/PRO ចង់/VB បរិភោគ/VB អាហារ/NN អ្នក/PRO មែន/RB ទេ/PA ?/? 
+btec-nict-pos050126: តើ/QT អ្នក/PRO ចង់/VB ប៉ូលា/VB ក្រចក/NN ដៃ/NN ប៉ុន្មាន/PRO បែប/NN ?/? 
+btec-nict-pos050127: តើ/QT អ្នក/PRO ចង់/VB ប៉េងប៉ោះ/NN និង/CC ឈីស/NN ដាក់/VB_JJ លើ/IN ហាំបឺហ្គ័រ/PN របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos050128: តើ/QT អ្នក/PRO ចង់_បាន/VB កូដាក់/PN ហ្វូជី/PN ឬ/IN សាគូរ៉ា/PN ?/? 
+btec-nict-pos050129: តើ/QT អ្នក/PRO ចង់_បាន/VB កញ្ចក់/NN ពេល_នេះ/RB ?/? 
+btec-nict-pos050130: តើ/QT អ្នក/PRO ចង់_បាន/VB កញ្ចប់/NN ចំនួន/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050131: តើ/QT អ្នក/PRO ចង់_បាន/VB កន្លែង/NN ជក់/VB_JJ បារី/NN ឬ/IN កន្លែង/NN ហាម/VB_JJ ជក់/VB_NN បារី/NN ?/? 
+btec-nict-pos050132: តើ/QT អ្នក/PRO ចង់_បាន/VB កន្លែង/NN អង្គុយ/VB_JJ ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050133: តើ/QT អ្នក/PRO ចង់_បាន/VB កន្សែង/NN ទំហំ/NN ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos050134: តើ/QT អ្នក/PRO ចង់_បាន/VB ការ~កាត់/NN សក់/NN របស់/IN អ្នក/PRO ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050136: តើ/QT អ្នក/PRO ចង់_បាន/VB ការ~ធានា_រ៉ាប់រង/NN ទេ/PA ?/? 
+btec-nict-pos050137: តើ/QT អ្នក/PRO ចង់_បាន/VB ការ~ម៉ាស្សា/NN មុខ/NN ទេ/PA ?/? 
+btec-nict-pos050138: តើ/QT អ្នក/PRO ចង់_បាន/VB ការ៉េម/NN ស្ករ/NN ការ៉េម/NN ដាក់/VB_JJ នំ/NN ឬ/IN ពែង/NN ?/? 
+btec-nict-pos050139: តើ/QT អ្នក/PRO ចង់_បាន/VB កាសែត/NN ឬ/IN ទស្សនាវដ្តី/NN ?/? 
+btec-nict-pos050140: តើ/QT អ្នក/PRO ចង់_បាន/VB កាសែត/NN មួយ/CD ទេ/PA ?/? 
+btec-nict-pos050141: តើ/QT អ្នក/PRO ចង់_បាន/VB កាសែត/NN អាន/VB ទេ/PA ?/? 
+btec-nict-pos050142: តើ/QT អ្នក/PRO ចង់_បាន/VB កាហ្វ/NN មួយ/CD ពែង/NN ទេ/PA ?/? 
+btec-nict-pos050143: តើ/QT អ្នក/PRO ចង់_បាន/VB កាហ្វេ/NN ឬ/IN តែ/NN បន្ទាប់_ពី/IN អាហារ/NN ?/? 
+btec-nict-pos050144: តើ/QT អ្នក/PRO ចង់_បាន/VB កាហ្វេ/NN ឬ/IN តែ/NN ?/? 
+btec-nict-pos050145: តើ/QT អ្នក/PRO ចង់_បាន/VB កាហ្វេ/NN មុន/IN ឬ/IN ក្រោយ/IN អាហារ/NN ពេល_ល្ងាច/NN ?/? 
+btec-nict-pos050146: តើ/QT អ្នក/PRO ចង់_បាន/VB កាហ្វេ/NN របស់/IN របៀប/NN យ៉ាង_ណា/JJ ?/? 
+btec-nict-pos050147: តើ/QT អ្នក/PRO ចង់_បាន/VB កូកាកូឡា/PN អា/PRO ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos050148: តើ/QT អ្នក/PRO ចង់_បាន/VB កៅអី/NN ក្បែ/IN បង្អួច/NN ទេ/PA ?/? 
+btec-nict-pos050149: តើ/QT អ្នក/PRO ចង់_បាន/VB កៅអី/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050150: តើ/QT អ្នក/PRO ចង់_បាន/VB កៅអី/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050151: តើ/QT អ្នក/PRO ចង់_បាន/VB កៅអី/NN មិន/RB ជក់/VB_JJ បារី/NN ?/? 
+btec-nict-pos050152: តើ/QT អ្នក/PRO ចង់_បាន/VB កៅអី/NN មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050153: តើ/QT អ្នក/PRO ចង់_បាន/VB ក្តៅ/JJ រឺ/IN ត្រជាក់/JJ ?/? 
+btec-nict-pos050154: តើ/QT អ្នក/PRO ចង់_បាន/VB ក្រដាស/NN ប្រាក់/NN ដូច_ម្តេច/RB ដែរ/PA ?/? 
+btec-nict-pos050155: តើ/QT អ្នក/PRO ចង់_បាន/VB ក្រម៉ា/NN សូត្រ/NN ទេ/PA ?/? 
+btec-nict-pos050156: តើ/QT អ្នក/PRO ចង់_បាន/VB ក្រវ៉ាត់_ក/NN សូត្រ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050157: តើ/QT អ្នក/PRO ចង់_បាន/VB ខេក/PN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050158: តើ/QT អ្នក/PRO ចង់_បាន/VB ខ្លី/JJ ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos050159: តើ/QT អ្នក/PRO ចង់_បាន/VB ខ្សែ_បូ/NN ទេ/PA ?/? 
+btec-nict-pos050160: តើ/QT អ្នក/PRO ចង់_បាន/VB គម្រប/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050161: តើ/QT អ្នក/PRO ចង់_បាន/VB គ្រប_ដណ្តប់/VB បន្ថែម/RB ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos050162: តើ/QT អ្នក/PRO ចង់_បាន/VB ចំណិត/NN ក្រូច_ឆ្មា/NN ខ្លះ/DT ជាមួយ_និង/IN តែ/NN របស់/IN អ្នក/PRO ទេ/PA ?/? 
+btec-nict-pos050163: តើ/QT អ្នក/PRO ចង់_បាន/VB ឆ្អិន/JJ ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos050164: តើ/QT អ្នក/PRO ចង់_បាន/VB ជា/IN សូត្រ/NN ឬ/IN ក្រណាត់/NN រលោង/JJ ៗ/DBL ?/? 
+btec-nict-pos050165: តើ/QT អ្នក/PRO ចង់_បាន/VB ជាតិ/NN កាបូន/PN ឬ/IN គ្មាន/RB ?/? 
+btec-nict-pos050166: តើ/QT អ្នក/PRO ចង់_បាន/VB ជា/IN ភាសា/NN ជប៉ុន/PN មែន/RB ទេ/PA ?/? 
+btec-nict-pos050167: តើ/QT អ្នក/PRO ចង់_បាន/VB ដប/NN ធំ/JJ ឬ/IN តូច/JJ ?/? 
+btec-nict-pos050168: តើ/QT អ្នក/PRO ចង់_បាន/VB ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050169: តើ/QT អ្នក/PRO ចង់_បាន/VB ដែល/RPN នៅ/IN ស្រស់/JJ ៗ/DBL ទេ/PA ?/? 
+btec-nict-pos050170: តើ/QT អ្នក/PRO ចង់_បាន/VB ដំឡូង_បារាំង/NN ប្រភេទ/NN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050171: តើ/QT អ្នក/PRO ចង់_បាន/VB ដំឡូង_បារាំង/NN របស់/IN យ៉ាង_ណា/JJ ដែរ/PA ?/? 
+btec-nict-pos050172: តើ/QT អ្នក/PRO ចង់_បាន/VB ដំឡូង/NN ចៀន/VB_JJ ទេ/PA ?/? 
+btec-nict-pos050173: តើ/QT អ្នក/PRO ចង់_បាន/VB តម្លៃ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050174: តើ/QT អ្នក/PRO ចង់_បាន/VB តម្លៃ/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050175: តើ/QT អ្នក/PRO ចង់_បាន/VB តុ/NN ជិត/JJ បង្អួច/NN ឬ/IN ?/? 
+btec-nict-pos050176: តើ/QT អ្នក/PRO ចង់_បាន/VB តុ/NN ដែល/RPN អនុញ្ញាត_អោយ/VB ជក់/VB បារី/NN ឬ/IN អត់/RB ?/? 
+btec-nict-pos050177: តើ/QT អ្នក/PRO ចង់_បាន/VB តុ/NN នៅ_ក្នុង/IN ភោជនីយ_ដ្ឋាន/NN មេ/JJ ឬ/IN នៅ_ក្នុង/IN បន្ទប់/NN ឯក_ជន/JJ ?/? 
+btec-nict-pos050178: តើ/QT អ្នក/PRO ចង់_បាន/VB តុ/NN មួយ/CD នៅ/IN កន្លែង/NN ជក់/VB_JJ បារី/NN ឬ/IN មិន/RB ជក់/VB_JJ បារី/NN ?/? 
+btec-nict-pos050179: តើ/QT អ្នក/PRO ចង់_បាន/VB តែ/NN ឬ_ក៏/IN កាហ្វេ/NN ?/? 
+btec-nict-pos050180: តើ/QT អ្នក/PRO ចង់_បាន/VB តែ/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050181: តើ/QT អ្នក/PRO ចង់_បាន/VB តែម/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050182: តើ/QT អ្នក/PRO ចង់_បាន/VB តែម/NN រម្លឹក/VB_JJ អនុស្សាវរីយ៍/NN មែន/RB ទេ/PA ?/? 
+btec-nict-pos050183: តើ/QT អ្នក/PRO ចង់_បាន/VB តែ/NN មួយ/CD ឬ/IN ពីរ/CD ?/? 
+btec-nict-pos050184: តើ/QT អ្នក/PRO ចង់_បាន/VB តែ/NN យ៉ាង_ម៉េច/JJ ?/? 
+btec-nict-pos050185: តើ/QT អ្នក/PRO ចង់_បាន/VB តែ/NN របស់/IN អ្នក/PRO ឥលូវ/RB ឬ/IN ?/? 
+btec-nict-pos050186: តើ/QT អ្នក/PRO ចង់_បាន/VB តែ/NN រឺ/IN កាហ្វេ/NN ?/? 
+btec-nict-pos050187: តើ/QT អ្នក/PRO ចង់_បាន/VB តំណាប់/NN ឬ_ក៏/IN ទឹក/NN សារ៉ូ/NN សម្រាប់/IN នំ/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050188: តើ/QT អ្នក/PRO ចង់_បាន/VB ថង់/NN ក្រដាស់/NN ឬ/IN ប្លាស្ទិច/NN ?/? 
+btec-nict-pos050189: តើ/QT អ្នក/PRO ចង់_បាន/VB ថ្នាំ/NN ខ្លះ/DT សម្រាប់/IN ពុល/VB យន្ត_ហោះ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050190: តើ/QT អ្នក/PRO ចង់_បាន/VB ទស្សនាវដ្ដី/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050191: តើ/QT អ្នក/PRO ចង់_បាន/VB ទស្សនាវដ្តី/NN មួយ/CD ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050192: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក_កក/NN ទេ/PA ?/? 
+btec-nict-pos050193: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក_ជ្រលក់/NN ប្រភេទ/NN អ្វី/PRO ដែរ/PA សម្រាប់/IN សាឡាត់/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos050194: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក_ជ្រលក់/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050195: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក/NN ប៉េងប៉ោះ/NN ឬ/IN ប៊ឺ/NN លើ/IN វា/PRO ?/? 
+btec-nict-pos050196: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក/NN ប៉េងបោះ/NN និង/CC ការ~រីករាយ/NN ណាស់/RB ?/? 
+btec-nict-pos050197: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក/NN ផ្លែ_ឈើ/NN ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos050198: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក/NN ផ្លែ_ឈើ/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050199: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក/NN មួយ/CD កែវ/NN ទេ/PA ?/? 
+btec-nict-pos050200: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក/NN សាឡាដ/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050201: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក/NN សាឡាត់/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050202: តើ/QT អ្នក/PRO ចង់_បាន/VB ទឹក/NN ស្រូប/VB_JJ មួយ/CD ណា/PRO លើ/IN សាលាដ/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos050203: តើ/QT អ្នក/PRO ចង់_បាន/VB ទេ/PA ក្រដាស/NN ប្រាក់/NN ទេ/PA ?/? 
+btec-nict-pos050204: តើ/QT អ្នក/PRO ចង់_បាន/VB ទេសចរណ៍/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050205: តើ/QT អ្នក/PRO ចង់_បាន/VB ទំនិញ/NN ប្រភេទ/NN អ្វី/PRO ខ្លះ/DT ?/? 
+btec-nict-pos050206: តើ/QT អ្នក/PRO ចង់_បាន/VB ទំហំ/NN ប៉ុណ្ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050207: តើ/QT អ្នក/PRO ចង់_បាន/VB ទំហំ/NN ពេញ/JJ ឬ/IN ?/? 
+btec-nict-pos050208: តើ/QT អ្នក/PRO ចង់_បាន/VB ធានា_រ៉ាប់រង/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050209: តើ/QT អ្នក/PRO ចង់_បាន/VB ធានា_រ៉ាប់រង/NN ទាំងអស់/DT ទេ/PA ?/? 
+btec-nict-pos050210: តើ/QT អ្នក/PRO ចង់_បាន/VB ធានា_រ៉ាប់រង/NN ទាំងអស់/DT ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050211: តើ/QT អ្នក/PRO ចង់_បាន/VB ធានា_រ៉ាប់រង/NN ទេ/PA ?/? 
+btec-nict-pos050212: តើ/QT អ្នក/PRO ចង់_បាន/VB ធំ/JJ មធ្យម/JJ ឬ/IN តូច/JJ ?/? 
+btec-nict-pos050213: តើ/QT អ្នក/PRO ចង់_បាន/VB នារី/NN ឬ_ក៏/IN បុរស/NN ?/? 
+btec-nict-pos050214: តើ/QT អ្នក/PRO ចង់_បាន/VB នូវ/IN សាច់/NN ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos050215: តើ/QT អ្នក/PRO ចង់_បាន/VB នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050216: តើ/QT អ្នក/PRO ចង់_បាន/VB នំ/NN ដុត/VB_JJ មួយ/CD ដុំ/NN ទៀត/JJ ទេ/PA ?/? 
+btec-nict-pos050217: តើ/QT អ្នក/PRO ចង់_បាន/VB នំបុ័ង/NN ដុត/VB_JJ ទេ/PA ?/? 
+btec-nict-pos050218: តើ/QT អ្នក/PRO ចង់_បាន/VB នំបុ័ង/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050219: តើ/QT អ្នក/PRO ចង់_បាន/VB នំបុ័ង/NN របស់/IN អ្នក/PRO អាំង/VB ល្មម/RB ឬ/IN រាង/RB ងងឹត/JJ ?/? 
+btec-nict-pos050220: តើ/QT អ្នក/PRO ចង់_បាន/VB បង្អែម/NN ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos050221: តើ/QT អ្នក/PRO ចង់_បាន/VB បង្អែម/NN ទេ/PA ?/? 
+btec-nict-pos050222: តើ/QT អ្នក/PRO ចង់_បាន/VB បង្អែម/NN ប្រភេទ/NN អ្វី/PRO ?/? 
+btec-nict-pos050223: តើ/QT អ្នក/PRO ចង់_បាន/VB បន្ទប់/NN គ្រែ/NN មួយ/CD ឬ/IN ពីរ/CD ?/? 
+btec-nict-pos050224: តើ/QT អ្នក/PRO ចង់_បាន/VB បន្ទប់/NN ជក់/VB_JJ បារី/NN រឺ/IN បន្ទប់/NN មិន/RB ជក់/VB_JJ បារី/NN ?/? 
+btec-nict-pos050225: តើ/QT អ្នក/PRO ចង់_បាន/VB បន្ទប់/NN បែប/NN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050226: តើ/QT អ្នក/PRO ចង់_បាន/VB បន្ទប់/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050227: តើ/QT អ្នក/PRO ចង់_បាន/VB បន្ទប់/NN ប្រភេទ/NN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050228: តើ/QT អ្នក/PRO ចង់_បាន/VB បន្ទប់/NN ប្រភេទ/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050229: តើ/QT អ្នក/PRO ចង់_បាន/VB បន្ទប់/NN អាច/VB_JJ ជក់/VB_JJ បារី/NN ឬ_ក៏/IN អត់/RB ?/? 
+btec-nict-pos050230: តើ/QT អ្នក/PRO ចង់_បាន/VB ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050231: តើ/QT អ្នក/PRO ចង់_បាន/VB ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050232: តើ/QT អ្នក/PRO ចង់_បាន/VB ប៉ុន្មាន/PRO ថ្ងៃ/NN ?/? 
+btec-nict-pos050233: តើ/QT អ្នក/PRO ចង់_បាន/VB បាត/NN តែ/RB មួយ/CD ឬ/IN ចុង/NN ជើង/NN ឌុប/JJ នៅ_ក្នុង/IN ខោ/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos050234: តើ/QT អ្នក/PRO ចង់_បាន/VB បាយ/NN ឬ/IN នំប៉័ង/NN មូល/JJ ?/? 
+btec-nict-pos050235: តើ/QT អ្នក/PRO ចង់_បាន/VB បាយ/NN ទេ/PA ?/? 
+btec-nict-pos050236: តើ/QT អ្នក/PRO ចង់_បាន/VB របៀប/NN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050237: តើ/QT អ្នក/PRO ចង់_បាន/VB បែប/NN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050238: តើ/QT អ្នក/PRO ចង់_បាន/VB បែប_បទ/NN ធម្មតា/JJ ឬ/IN ឡូយឆាយ/JJ ?/? 
+btec-nict-pos050239: តើ/QT អ្នក/PRO ចង់_បាន/VB ប្រភេទ/NN អ្វី/PRO ខ្លះ/DT ?/? 
+btec-nict-pos050240: តើ/QT អ្នក/PRO ចង់_បាន/VB ប្រាក់/NN របស់/IN អ្នក/PRO យ៉ាង_ម៉េច/JJ ?/? 
+btec-nict-pos050241: តើ/QT អ្នក/PRO ចង់_បាន/VB ប័រ/NN ទន់/JJ លើ/IN វា/PRO ទេ/PA ?/? 
+btec-nict-pos050242: តើ/QT អ្នក/PRO ចង់_បាន/VB ពណ៌/NN ក្រហម/JJ ឬ/IN ពណ៌/NN ស/JJ ?/? 
+btec-nict-pos050243: តើ/QT អ្នក/PRO ចង់_បាន/VB ពណ៌/NN ខៀវ/JJ ឬ/IN ពណ៌/NN បៃតង/JJ ?/? 
+btec-nict-pos050244: តើ/QT អ្នក/PRO ចង់_បាន/VB ពណ៌/NN ដិត/JJ ជាង/RB ហ្នឹង/DT ដែរ/RB អត់/PA ?/? 
+btec-nict-pos050245: តើ/QT អ្នក/PRO ចង់_បាន/VB ពណ៌/NN អ្វី/PRO ?/? 
+btec-nict-pos050246: តើ/QT អ្នក/PRO ចង់_បាន/VB ពណ៌/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050247: តើ/QT អ្នក/PRO ចង់_បាន/VB ពែង/NN មួយ/CD ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos050248: តើ/QT អ្នក/PRO ចង់_បាន/VB ភួយ/NN មួយ/CD ទេ/PA ?/? 
+btec-nict-pos050249: តើ/QT អ្នក/PRO ចង់_បាន/VB ភេសជ្ជះ/NN បន្ទាប់_ពី/IN អាហារ/NN ពេល_ល្ងាច/NN ទេ/PA ?/? 
+btec-nict-pos050250: តើ/QT អ្នក/PRO ចង់_បាន/VB ភេសជ្ជះ/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050251: តើ/QT អ្នក/PRO ចង់_បាន/VB ភេសជ្ជៈ/NN ជា/IN ការ~ចាប់ផ្តើម/NN ទេ/PA ?/? 
+btec-nict-pos050252: តើ/QT អ្នក/PRO ចង់_បាន/VB ភេសជ្ជៈ/NN ថែម/VB_JJ ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos050253: តើ/QT អ្នក/PRO ចង់_បាន/VB ភេសជ្ជៈ/NN អ្វី/PRO ?/? 
+btec-nict-pos050254: តើ/QT អ្នក/PRO ចង់_បាន/VB ភេសជ្ជៈ/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050255: តើ/QT អ្នក/PRO ចង់_បាន/VB ភេសជ្ជៈ/NN អ្វី/PRO បន្ទាប់_ពី/IN អាហារ/NN ពេល_ល្ងាច/NN រួច/RB ?/? 
+btec-nict-pos050256: តើ/QT អ្នក/PRO ចង់_បាន/VB ភេសជ្ជៈ/NN អ្វី/PRO ពិសារ/VB ទេ/PA ?/? 
+btec-nict-pos050257: តើ/QT អ្នក/PRO ចង់_បាន/VB ម៉ាក/NN អី/PRO ខ្លាំង/JJ ជាង/RB គេ/PRO ?/? 
+btec-nict-pos050258: តើ/QT អ្នក/PRO ចង់_បាន/VB ម៉ាក/NN អ្វី/PRO ?/? 
+btec-nict-pos050259: តើ/QT អ្នក/PRO ចង់_បាន/VB ម៉ូដែល/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050260: តើ/QT អ្នក/PRO ចង់_បាន/VB ម៉ូដែល/NN មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050261: តើ/QT អ្នក/PRO ចង់_បាន/VB ម៉ូដែល/NN អ្វី/PRO ?/? 
+btec-nict-pos050262: តើ/QT អ្នក/PRO ចង់_បាន/VB ម៉ូត/NN មួយ/CD ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050263: តើ/QT អ្នក/PRO ចង់_បាន/VB ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050264: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO កន្លែង/NN អង្គុយ/VB_JJ មាន/VB_JJ ជក់/VB_JJ ឬ/IN មិន/RB ជក់/VB_JJ បារី/NN ?/? 
+btec-nict-pos050265: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO ការ៉េម/NN ឬ/IN ផ្លែ_ឈើ/NN ?/? 
+btec-nict-pos050266: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO ក្រហម/JJ ឬ/IN ប្រផេះ/JJ ?/? 
+btec-nict-pos050267: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO សាច់/NN ឬ/IN បន្លែ/NN ?/? 
+btec-nict-pos050268: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO ស្រា/NN ក្រហម/JJ ឬ/IN ស្រា/NN ស/JJ ?/? 
+btec-nict-pos050269: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO សំពត់/NN ដែល/RPN ពាត់/VB ជុំវិញ/IN ឬ/IN មាន/VB បិទ/VB ឡេវ/NN នៅ/IN ខាង_ក្រោយ/NN ?/? 
+btec-nict-pos050270: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050271: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050272: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO បែប/NN អ៊ីតាលី/PN ឬ/IN បែប/NN ចិន/PN ?/? 
+btec-nict-pos050273: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO សម្រាប់/IN នំប៉័ង/NN ស្រូវ/NN ស/JJ ស្រូវ/NN រ៉ៃ/PN ឬ/IN ស្រូវ/NN សាឡី/PN ?/? 
+btec-nict-pos050274: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO សំរាប់/IN អាហារ/NN ពេល_ល្ងាច/NN សាច់/NN គោ/NN ឬ_ក៏/IN សាច់/NN មាន់/NN ?/? 
+btec-nict-pos050275: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ណា/PRO សំរាប់/IN អាហារ/NN ពេល_ល្ងាច/NN សាច់/NN គោ/NN ឬ/IN សាច់/NN មាន់/NN ?/? 
+btec-nict-pos050276: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ទៀត/RB ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050277: តើ/QT អ្នក/PRO ចង់_បាន/VB មួយ/CD ទេ/PA ?/? 
+btec-nict-pos050278: តើ/QT អ្នក/PRO ចង់_បាន/VB ម្ហូប/NN អ្វី/PRO ពេល/NN អាហារ/NN ថ្ងៃ_ត្រង់/NN មាន់/NN ឬ/IN ត្រី/NN ?/? 
+btec-nict-pos050279: តើ/QT អ្នក/PRO ចង់_បាន/VB យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050280: តើ/QT អ្នក/PRO ចង់_បាន/VB យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050281: តើ/QT អ្នក/PRO ចង់_បាន/VB របស់/NN ដែល/RPN ធ្វើ/VB សំរាប់/IN កុម្ម៉ង់/VB ?/? 
+btec-nict-pos050282: តើ/QT អ្នក/PRO ចង់_បាន/VB របស់/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050283: តើ/QT អ្នក/PRO ចង់_បាន/VB លុយ/NN ក្រដាស/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050284: តើ/QT អ្នក/PRO ចង់_បាន/VB លុយ/NN បែប/NN ណា/PRO ដែរ/PA ?/?
+btec-nict-pos050285: តើ/QT អ្នក/PRO ចង់_បាន/VB លុយ/NN យ៉ាង_ម៉េច/JJ ខ្លះ/DT ?/? 
+btec-nict-pos050286: តើ/QT អ្នក/PRO ចង់_បាន/VB លុយ/NN រាយ/JJ ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos050287: តើ/QT អ្នក/PRO ចង់_បាន/VB លុយ/NN វិញ/RB ទេ/PA ឬ/IN ចង់/VB ដូរ/VB របស់/NN ?/? 
+btec-nict-pos050288: តើ/QT អ្នក/PRO ចង់_បាន/VB លេខ/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050289: តើ/QT អ្នក/PRO ចង់_បាន/VB លោក/PRO ពិសិដ្ឋ/PN ?/? 
+btec-nict-pos050290: តើ/QT អ្នក/PRO ចង់_បាន/VB លំដាប់/NN ខ្ពស់/JJ ឬ/IN ធម្មតា/JJ ?/? 
+btec-nict-pos050291: តើ/QT អ្នក/PRO ចង់_បាន/VB វា/PRO ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050292: តើ/QT អ្នក/PRO ចង់_បាន/VB វា/PRO យ៉ាង_ម៉េច/JJ ទៅ/PA ?/? 
+btec-nict-pos050293: តើ/QT អ្នក/PRO ចង់_បាន/VB វិក័យបត្រ/NN ទេ/PA ?/? 
+btec-nict-pos050294: តើ/QT អ្នក/PRO ចង់_បាន/VB វែង/JJ ឬ/IN ខ្លី/JJ ?/? 
+btec-nict-pos050295: តើ/QT អ្នក/PRO ចង់_បាន/VB សក់/NN ម៉ូត/NN យ៉ាង_ម៉េច/JJ ?/? 
+btec-nict-pos050296: តើ/QT អ្នក/PRO ចង់_បាន/VB សក់/NN របស់/IN អ្នក/PRO យ៉ាង_ម៉េច/JJ ?/? 
+btec-nict-pos050297: តើ/QT អ្នក/PRO ចង់_បាន/VB សក់/NN អ៊ុត/VB របស់/IN អ្នក/PRO បែប/NN ធម្ម_ជាតិ/NN រឺ_ក៏/IN មធ្យម/JJ ?/? 
+btec-nict-pos050298: តើ/QT អ្នក/PRO ចង់_បាន/VB សក់/NN អ៊ុត/VB របៀប/NN យ៉ាង_ម៉េច/JJ រួញ/JJ ខ្លាំង/RB ?/? 
+btec-nict-pos050299: តើ/QT អ្នក/PRO ចង់_បាន/VB សក់/NN អ៊ុត/VB របៀប/NN យ៉ាង_ម៉េច/JJ រួញ/JJ រយាល/JJ ៗ/DBL ?/? 
+btec-nict-pos050300: តើ/QT អ្នក/PRO ចង់_បាន/VB សក់/NN អ៊ុត/VB របៀប/NN យ៉ាង_ម៉េច/JJ រួញ/JJ ល្មម/JJ ?/? 
+btec-nict-pos050301: តើ/QT អ្នក/PRO ចង់_បាន/VB សក់/NN អ៊ុត/VB របៀប/NN យ៉ាង_ម៉េច/JJ សក់/NN ទឹក/NN រលក/NN ?/? 
+btec-nict-pos050302: តើ/QT អ្នក/PRO ចង់_បាន/VB សណ្ឋាគារ/NN ប្រភេទ/NN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050303: តើ/QT អ្នក/PRO ចង់_បាន/VB ការ~សន្និដ្ឋាន/NN ?/? 
+btec-nict-pos050304: តើ/QT អ្នក/PRO ចង់_បាន/VB សន្លឹក/NN ប៉ុន្មាន/PRO ខ្លះ/DT ?/? 
+btec-nict-pos050305: តើ/QT អ្នក/PRO ចង់_បាន/VB សម្ល/NN ប្រភេទ/NN យ៉ាង_ម៉េច/JJ ដែរ/PA ?/? 
+btec-nict-pos050306: តើ/QT អ្នក/PRO ចង់_បាន/VB ស៊ុត/NN ប៉ុន្មាន/PRO គ្រាប់/NN ដែរ/RB ?/? 
+btec-nict-pos050307: តើ/QT អ្នក/PRO ចង់_បាន/VB ស៊ុត/NN របស់/IN អ្នក/PRO យ៉ាង_ដូច_ម្តេច/JJ ?/? 
+btec-nict-pos050308: តើ/QT អ្នក/PRO ចង់_បាន/VB ស៊ុត/NN របស់/IN អ្នក/PRO ស្ងោរ/VB ទេ/PA ?/? 
+btec-nict-pos050309: តើ/QT អ្នក/PRO ចង់_បាន/VB ស៊ុប/NN រឺ/IN សាឡាត់/NN ?/? 
+btec-nict-pos050310: តើ/QT អ្នក/PRO ចង់_បាន/VB សាច់/NN ឬ/IN ត្រី/NN ?/? 
+btec-nict-pos050311: តើ/QT អ្នក/PRO ចង់/VB បាន/AUX សាច់/NN គោ/NN ឬ/IN មាន់/NN ?/? 
+btec-nict-pos050312: តើ/QT អ្នក/PRO ចង់/VB បាន/AUX សាច់/NN គោ/NN រឺ/IN សាច់/NN ត្រី/NN ?/? 
+btec-nict-pos050313: តើ/QT អ្នក/PRO ចង់_បាន/VB សាច់/NN ជ្រូក/NN បី/CD ជាន់/NN និង/CC សាច់ក្រក/NN នៅ_លើ/IN វា/PRO ?/? 
+btec-nict-pos050314: តើ/QT អ្នក/PRO ចង់_បាន/VB សាច់/NN ជ្រូក/NN ឬ/IN សាច់/NN មាន់/NN ?/? 
+btec-nict-pos050315: តើ/QT អ្នក/PRO ចង់_បាន/VB សាច់/NN ត្រី/NN ឬ/IN សាច់/NN គោ/NN ?/? 
+btec-nict-pos050316: តើ/QT អ្នក/PRO ចង់_បាន/VB សាច់/NN បន្ទះ/NN របស់/IN អ្នក/PRO បែប/NN ណា/PRO ?/? 
+btec-nict-pos050317: តើ/QT អ្នក/PRO ចង់_បាន/VB សាច់/NN បី/CD ជាន់/NN ឬ/IN ហាំ/PN ជាមួយ_និង/IN ស៊ុត/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos050318: តើ/QT អ្នក/PRO ចង់_បាន/VB សាច់/NN ឬ/IN ត្រី/NN ?/? 
+btec-nict-pos050319: តើ/QT អ្នក/PRO ចង់_បាន/VB សាច់/NN របស់/IN អ្នក/PRO ចំអិន/VB យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050320: តើ/QT អ្នក/PRO ចង់_បាន/VB សាច់/NN ស្ទេក/PN របស់/IN អ្នក/PRO យ៉ាង_ម៉េច/JJ ?/? 
+btec-nict-pos050321: តើ/QT អ្នក/PRO ចង់_បាន/VB សាច់/NN ហាំ/PN ឬ/IN សាច់/NN បី/CD ជាន់/NN ជាមួយ_និង/IN ស៊ុត/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos050322: តើ/QT អ្នក/PRO ចង់_បាន/VB សាំងវ៉ិច/PN ប្រភេទ/NN អ្វី/PRO ?/? 
+btec-nict-pos050323: តើ/QT អ្នក/PRO ចង់_បាន/VB សុរា/NN អ្វី/PRO ?/? 
+btec-nict-pos050324: តើ/QT អ្នក/PRO ចង់_បាន/VB សេវា^កម្ម/NN អ្វី/PRO ?/? 
+btec-nict-pos050325: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្ករ/NN និង/CC ទឹក_ដោះ_គោ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050326: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្ពៃ/NN ខៀវ/JJ ឬ/IN ទឹក/NN ប៉េងបោះ/NN ?/? 
+btec-nict-pos050327: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្រា/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050328: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្រា_បៀរ/NN មួយ/CD ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos050329: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្រា/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050330: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្រា/NN ផឹក/VB អោយ/IN ឆ្ងាញ់/JJ បាយ/NN ទេ/PA ?/? 
+btec-nict-pos050331: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្រា/NN ស/JJ ឬ/IN ក្រហម/JJ ?/? 
+btec-nict-pos050332: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្រា/NN ស/JJ ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos050333: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្រូវ/NN សាលី/PN ទាំង_មូល/DT ឬ/IN នំបុ័ង/NN ស/JJ ទេ/PA ?/? 
+btec-nict-pos050334: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្រោម/NN ជើង/NN ទេ/PA ?/? 
+btec-nict-pos050335: តើ/QT អ្នក/PRO ចង់_បាន/VB សំបុត្រ/NN និង/CC កន្លែង/NN អង្គុយ/VB_JJ មែន/RB ទេ/PA ?/? 
+btec-nict-pos050336: តើ/QT អ្នក/PRO ចង់_បាន/VB ហេម/PN ឬ/IN លើ/IN ស៊ុត/NN របស់/IN អ្នក/PRO ទេ/PA ?/? 
+btec-nict-pos050337: តើ/QT អ្នក/PRO ចង់_បាន/VB ហេមបឺរហ្គ័រ/PN របស់/IN អ្នក/PRO ដូច_ម្តេច/JJ ?/? 
+btec-nict-pos050338: តើ/QT អ្នក/PRO ចង់_បាន/VB ឡាន/NN ទំហំ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050339: តើ/QT អ្នក/PRO ចង់_បាន/VB ឡាន/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050340: តើ/QT អ្នក/PRO ចង់_បាន/VB ឡាន/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050341: តើ/QT អ្នក/PRO ចង់_បាន/VB អា/PRO តម្លៃ/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050342: តើ/QT អ្នក/PRO ចង់_បាន/VB អា/PRO ម៉ាក/NN អ៊ីមឹ/PA ទេ/PA ?/? 
+btec-nict-pos050343: តើ/QT អ្នក/PRO ចង់_បាន/VB អា/PRO មួយ/CD ពណ៌/NN ក្រហម/JJ ឬ/IN ?/? 
+btec-nict-pos050344: តើ/QT អ្នក/PRO ចង់_បាន/VB អាហារ/NN សំរន់/NN មុន/IN បាយ/NN ឬ/IN ហ្វ្រូម៉ា/PN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050345: តើ/QT អ្នក/PRO ចង់_បាន/VB អាហារ/NN សំរ៉ន់/NN ប្រភេទ/NN អ្វី/PRO ខ្លះ/DT ?/? 
+btec-nict-pos050346: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ?/? 
+btec-nict-pos050347: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050348: តើ/QT អ្នក/PRO ក/NN ចង់/VB ល/VB អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050349: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ដែរ/PA សម្រាប់/IN ជា/IN អាហារ/NN ត្រី/NN មាន់/NN ឬ_ក៏/IN សាច់/NN គោ/NN ?/? 
+btec-nict-pos050350: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ដែរ/PA សំរាប់/IN អាហារ/NN ពេល_ព្រឹក/NN ?/? 
+btec-nict-pos050351: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ដែល/RPN ជា/VB ប្រភេទ/NN នៃ/IN ការ/NN នំបុ័ង/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050352: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ដែល/RPN ជា/VB ប្រភេទ/NN នៃ/IN ការ/NN រថ_យន្ត/NN យ៉ាង_ណា/JJ ដែរ/PA ?/? 
+btec-nict-pos050353: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ដែល/RPN ជា/VB ប្រភេទ/NN នៃ/IN កៅអី/NN ?/? 
+btec-nict-pos050354: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ដែល/RPN ជា/VB ប្រភេទ/NN រថ_យន្ត/NN ?/? 
+btec-nict-pos050355: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ដែល/RPN ប្រភេទ/NN នៃ/IN ខ្សែ_ភាពយន្ត/NN ?/? 
+btec-nict-pos050356: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ទាំងអស់/DT នៅ_លើ/IN វា/PRO ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050357: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos050358: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ផឹក/VB ជាមួយ/IN អាហារ/NN របស់/IN អ្នក/PRO ទេ/PA ?/? 
+btec-nict-pos050359: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ផឹក/VB នៅ_ពេល/IN អ្នក/PRO កំពុង/AUX មើល/VB ទេ/PA ?/? 
+btec-nict-pos050360: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ផ្សេង/JJ ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos050361: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO ពិសារ/VB សិន/RB ទេ/PA ខណៈ/NN ដែល/RPN កំពុង/AUX មើល/VB បញ្ជី/NN មុខ/NN ម្ហូប/NN ?/? 
+btec-nict-pos050362: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO មួយ/CD ដែរ/PA ?/? 
+btec-nict-pos050363: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO មួយ/CD មុន_ពេល/IN អាហារ/NN ពេល_ល្ងាច/NN ទេ/PA ?/? 
+btec-nict-pos050364: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO រោយ/VB ពី_លើ/IN ទេ/PA ?/? 
+btec-nict-pos050365: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO លើ/IN វា/PRO ?/? 
+btec-nict-pos050366: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO សម្រាប់/IN ញ៉ាំ/VB ផ្ទាប់/VB ?/? 
+btec-nict-pos050367: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO សម្រាប់/IN អង្គុយ/VB ?/? 
+btec-nict-pos050368: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO សម្រាប់/IN អាហារ/NN ពេល_ល្ងាច/NN សាច់/NN គោ/NN ឬ/IN សាច់/NN មាន់/NN ?/? 
+btec-nict-pos050369: តើ/QT អ្នក/PRO ចង់_បាន/VB អ្វី/PRO សំរាប់/IN អាហារ/NN ពេល_ល្ងាច/NN សាច់/NN គោ/NN ឬ_ក៏/IN សាច់/NN ត្រី/NN ?/? 
+btec-nict-pos050370: តើ/QT អ្នក/PRO ចង់/VB បើក/VB កាបូប/NN អ្នក/PRO ឬ/IN ?/? 
+btec-nict-pos050371: តើ/QT អ្នក/PRO ចង់/VB បើក/VB គណនី/NN ជាមួយ/IN ការ~តំកល់/NN ប្រាក់/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050372: តើ/QT អ្នក/PRO ចង់/VB បើក/VB ប្រាក់/NN ដល់/IN ឈ្មោះ/NN អ្វី/PRO ?/? 
+btec-nict-pos050373: តើ/QT អ្នក/PRO ចង់/VB បើក/VB ឡាន/NN ដើរ_លេង/VB ទេ/PA ?/? 
+btec-nict-pos050374: តើ/QT អ្នក/PRO ចង់/VB ប្ដូរ/VB កៅអី/NN ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050375: តើ/QT អ្នក/PRO ចង់/VB ប្ដូរ/VB ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050376: តើ/QT អ្នក/PRO ចង់/VB ប្ដូរ/VB យក/VB កញ្ចក់/NN ដែល/RPN មាំ/JJ ជាង/RB នេះ/DT ?/?
+btec-nict-pos050377: តើ/QT អ្នក/PRO ចង់/VB ប្ដូរ/VB វា/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050378: តើ/QT អ្នក/PRO ចង់/VB ប្ដូរ/VB វា/PRO ទៅ/VB ទំហំ/NN ធំ/JJ ជាង/RB នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050379: តើ/QT អ្នក/PRO ចង់/VB ប្ដូរ/VB វា/PRO បែប/NN ណា/PRO ?/? 
+btec-nict-pos050380: តើ/QT អ្នក/PRO ចង់/VB ប្រាប់/VB អាសយ_ដ្ឋាន/NN របស់/IN អ្នក/PRO មក/IN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ទើប/RB ខ្ញុំ/PRO អាច/VB ផ្ញើរ/VB រូប^ភាព/NN ខ្លះ/DT ទៅ/IN អ្នក/PRO ?/? 
+btec-nict-pos050381: តើ/QT អ្នក/PRO ចង់/VB ប្រើ/VB វា/PRO នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050382: តើ/QT អ្នក/PRO ចង់/VB ប្រើ/VB ស្ករ/NN ឬ/IN ក្រែម/NN ទេ/PA ?/? 
+btec-nict-pos050383: តើ/QT អ្នក/PRO ចង់/VB ប្រើ/VB ស្បែក_ជើង/NN ?/? 
+btec-nict-pos050384: តើ/QT អ្នក/PRO ចង់/VB ផាត់/VB មុខ/NN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050385: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB ជាមួយ/IN ពួក_យើង/PRO ទេ/PA ?/? 
+btec-nict-pos050386: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB តែ/RB មួយ/CD ពែង/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050387: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB ទឹក/NN ទេ/PA ?/? 
+btec-nict-pos050388: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB ទឹក/NN អ្វី/PRO ?/? 
+btec-nict-pos050389: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB ទេ/PA ?/? 
+btec-nict-pos050390: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB មួយ/CD កែវ/NN ទេ/PA ?/? 
+btec-nict-pos050391: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB អី/PRO ?/? 
+btec-nict-pos050394: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB អ្វី/PRO កាហ្វេ/NN ឬ_ក៏/IN តែ/NN ?/? 
+btec-nict-pos050396: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB អ្វី/PRO ទេ/PA ?/? 
+btec-nict-pos050397: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB អ្វី/PRO មុន/IN អាហារ/NN ល្ងាច/NN ទេ/PA ?/? 
+btec-nict-pos050398: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB ទឹក_ក្រូច/NN ទេ/PA ?/? 
+btec-nict-pos050399: តើ/QT អ្នក/PRO ចង់/VB ផ្ញើ/VB ក្បាល_ដី/NN នេះ/DT ដោយ/IN សំបុត្រ/NN ។/KAN 
+btec-nict-pos050400: តើ/QT អ្នក/PRO ចង់/VB ផ្ញើ/VB តាម/IN ផ្លូវ/NN អាកាស/NN ឬ/IN ផ្លូវ/NN ទឹក/NN ?/? 
+btec-nict-pos050401: តើ/QT អ្នក/PRO ចង់/VB ផ្ញើ/VB ពួក_វា/PRO តាម/IN យន្ត_ហោះ/NN ឬ_ក៏/IN កប៉ាល/NN ?/? 
+btec-nict-pos050402: តើ/QT អ្នក/PRO ចង់/VB ផ្ញើរ/VB វា/PRO តាម/IN ផ្លូវ/NN អាកាស/NN ឬ/IN ផ្លូវ/NN ទឹក/NN ?/? 
+btec-nict-pos050403: តើ/QT អ្នក/PRO ចង់/VB ផ្ញើ/VB វា/PRO ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050404: តើ/QT អ្នក/PRO ចង់/VB ផ្ញើ/VB វា/PRO ដោយ/IN សំបុត្រ/NN ផើ្ញរ/VB តាម/IN ផ្លូវ/NN យន្ដ_ហោះ/NN ឬ/IN តាម/IN អ៊ីម៉ែល/NN ?/? 
+btec-nict-pos050405: តើ/QT អ្នក/PRO ចង់/VB ផ្ញើ/VB វា/PRO តាម/IN អាកាស/NN ឬ/IN តាម/IN សមុទ្រ/NN ?/? 
+btec-nict-pos050406: តើ/QT អ្នក/PRO ចង់/VB ផ្ញើ/VB វា/PRO យ៉ាង_ម៉េច/RB ?/? 
+btec-nict-pos050407: តើ/QT អ្នក/PRO ចង់/VB ផ្ញើ/VB ឥវ៉ាន់/NN របស់/IN អ្នក/PRO ទៅ_ដល់/IN ឡាស/PN វេសហ្គាស/PN តែ_ម្តង/RB ឬ/IN ?/? 
+btec-nict-pos050408: តើ/QT អ្នក/PRO ចង់/VB ផ្ញើ/VB ឱ្យ/IN ទៅ/IN ចុះ_ឈ្មោះ/VB ទេ/PA ?/? 
+btec-nict-pos050409: តើ/QT អ្នក/PRO ចង់/VB ផ្តល់/VB អនុសាសន៍/NN អ្វី/PRO សម្រាប់/IN ថ្ងៃ/NN នេះ/DT ?/? 
+btec-nict-pos050410: តើ/QT អ្នក/PRO ចង់/VB ផ្តាំ/VB អ្វី/PRO តាម/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050411: តើ/QT អ្នក/PRO ចង់/VB ផ្ទេរ/VB ប្រាក់/NN មក_វិញ/RB ទេ/PA ឬ_មួយ/IN អ្នក/PRO ចង់/VB ផ្លាស់_ប្ដូរ/VB វា/PRO ?/? 
+btec-nict-pos050412: តើ/QT អ្នក/PRO ចង់/VB ផ្លាស់_ប្ដូរ/VB ?/? 
+btec-nict-pos050413: តើ/QT អ្នក/PRO ចង់/VB ផ្លាស់_ប្ដូរ/VB ណា/PRO មួយ/CD ?/? 
+btec-nict-pos050414: តើ/QT អ្នក/PRO ចង់/VB ពន្យល់/VB វា/PRO ទៅ_កាន់/IN សហ_ការី/NN ដែរ/RB រឺ/IN ទេ/PA ?/? 
+btec-nict-pos050415: តើ/QT អ្នក/PRO ចង់/VB ពាក់ព័ន្ធ/VB ក្នុង/IN ការងារ/NN នៅ/IN សហ_រដ្ឋ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050416: តើ/QT អ្នក/PRO ចង់/VB ពិនិត្យ/VB កាបូប/NN ចំនួន/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050417: តើ/QT អ្នក/PRO ចង់/VB ពិនិត្យ_មើល/VB ម្តង/RB ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos050418: តើ/QT អ្នក/PRO ចង់/VB ពិនិត្យ_មើល/VB សម្ពាធ/NN កង់/NN ឡាន/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050419: តើ/QT អ្នក/PRO ចង់/VB ពិភាក្សា/VB វា/PRO កំឡុង/IN បាយ/NN ថ្ងៃ_ត្រង់/NN ?/? 
+btec-nict-pos050420: តើ/QT អ្នក/PRO ចង់/VB ពិភាក្សា/VB វា/PRO កំឡុង/IN ពេល/NN បរិភោគ/VB ភេសជ្ជះ/NN ទេ/PA ?/? 
+btec-nict-pos050421: តើ/QT អ្នក/PRO ចង់/VB ពិភាក្សា/VB ជាមួយ/IN សិស្ស/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050422: តើ/QT អ្នក/PRO ចង់/VB ពិសា/VB កាហ្វេ/NN ទេ/PA ?/? 
+btec-nict-pos050423: តើ/QT អ្នក/PRO ចង់/VB ពិសា/VB កាហ្វ/NN 
+btec-nict-pos050424: តើ/QT អ្នក/PRO ចង់/VB ពិសា/VB ភេសជ្ជៈ/NN អ្វី/PRO ?/? 
+btec-nict-pos050425: តើ/QT អ្នក/PRO ចង់/VB ពិសា/VB ភេសជ្ជៈ/NN អ្វី/PRO មុន/IN អាហារ/NN ទេ/PA ?/? 
+btec-nict-pos050426: តើ/QT អ្នក/PRO ចង់/VB ពិសារ/VB ភេសជ្ជៈ/NN អ្វី/PRO ?/? 
+btec-nict-pos050427: តើ/QT អ្នក/PRO ចង់/VB ពិសារ/VB ភេសជ្ជៈ/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050428: តើ/QT អ្នក/PRO ចង់/VB ពិសារ/VB ស្រា/NN វីស្គី/PN ទេ/PA ?/? 
+btec-nict-pos050429: តើ/QT អ្នក/PRO ចង់/VB ពិសា/VB ស្រា/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050430: តើ/QT អ្នក/PRO ចង់/VB ពិសា/VB អាហារ/NN ពេល_ល្ងាច/NN នេះ/DT ?/? 
+btec-nict-pos050431: តើ/QT អ្នក/PRO ចង់/VB ពិសា/VB អ្វី/PRO មុន_ពេល/IN អាហារ/NN ពេល_ល្ងាច/NN ?/? 
+btec-nict-pos050432: តើ/QT អ្នក/PRO ចង់/VB ពិសា/VB អ្វី/PRO សម្រាប់/IN អាហារ/NN ពេល_ព្រឹក/NN ?/? 
+btec-nict-pos050433: តើ/QT អ្នក/PRO ចង់/VB ភេសជ្ជៈ/NN ណា/PRO មួយ/CD ទេ/PA ?/? 
+btec-nict-pos050434: តើ/QT អ្នក/PRO ចង់/VB ភេសជ្ជៈ/NN អ្វី/PRO ខ្លះ/DT ទេ/PA មុន_ពេល/IN អាហារ/NN ពេល_ល្ងាច/NN លោក/PRO ?/? 
+btec-nict-pos050435: តើ/QT អ្នក/PRO ចង់/VB ភេសជ្ជៈ/NN អ្វី/PRO ខ្លះ/DT ទេ/PA មុន_ពេល/IN អាហារ/NN ពេល_ល្ងាច/NN លោក~ស្រី/PRO ?/? 
+btec-nict-pos050436: តើ/QT អ្នក/PRO ចង់/VB ភ្ជាប់/VB កុំព្យូទ័រ/NN យួរ/VB_JJ ដៃ/NN របស់/IN អ្នក/PRO ទៅ/IN បណ្តាញ/NN ទូរស័ព្ទ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050437: តើ/QT អ្នក/PRO ចង់/VB ភ្លក់/VB ស្រា/NN ខកថែល/PN ធ្វើ/VB_JJ ដោយ/IN ផ្ទាល់/JJ ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050438: តើ/QT អ្នក/PRO ចង់/VB មក/VB ចូល_រួម/VB ទេ/PA ?/? 
+btec-nict-pos050439: តើ/QT អ្នក/PRO ចង់/VB មក/VB ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050440: តើ/QT អ្នក/PRO ចង់/VB មក/VB ទេ/PA ?/? 
+btec-nict-pos050441: តើ/QT អ្នក/PRO ចង់/VB មក/VB ធ្វើ/VB អ្វី/PRO ?/? 
+btec-nict-pos050442: តើ/QT អ្នក/PRO ចង់/VB មក/VB បន្ទប់/NN ខ្ញុំ/PRO នៅ/VB ពេល/NN ក្រោយ/JJ ទេ/PA ?/? 
+btec-nict-pos050443: តើ/QT អ្នក/PRO ចង់/VB មក/VB ផ្ទះ/NN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050444: តើ/QT អ្នក/PRO ចង់/VB មក/VB ពិធី/NN ជប់លៀង/NN របស់/IN យើង/PRO ទេ/PA ?/? 
+btec-nict-pos050445: តើ/QT អ្នក/PRO ចង់/VB មក/VB ពិសារ/VB ភេសជ្ជៈ/NN ទេ/PA នៅ/IN ល្ងាច/NN នេះ/DT ?/? 
+btec-nict-pos050446: តើ/QT អ្នក/PRO ចង់/VB មក/VB ពិសារ/VB អាហារ/NN ល្ងាច/NN នៅ/IN យប់/NN ថ្ងៃ_សុក្រ/PN ទេ/PA ?/? 
+btec-nict-pos050447: តើ/QT អ្នក/PRO ចង់/VB មក/VB ព្រឹក/NN រឺ_ក៏/IN ល្ងាច/NN ?/? 
+btec-nict-pos050448: តើ/QT អ្នក/PRO ចង់/VB មក/VB សម្រាប់/IN អាហារ/NN ពេល_ល្ងាច/NN ?/? 
+btec-nict-pos050449: តើ/QT អ្នក/PRO ចង់/VB ម៉ាស្សា/VB មុខ/NN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050450: តើ/QT អ្នក/PRO ចង់/VB មាន/VB នរណា/PRO ម្នាក់/DT ដើម្បី/IN មក/VB យក/VB អ្នក/PRO ឡើង/RB ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050451: តើ/QT អ្នក/PRO ចង់/VB មាន/VB នៅ_ក្នុង/IN រូប^ភាព/NN ផង_ដែរ/RB ?/? 
+btec-nict-pos050452: តើ/QT អ្នក/PRO ចង់/VB មាន/VB ន័យ/NN ថា/IN ប្រជា_ជន/NN ជប៉ុន/PN យក_ចិត្ត_ទុក_ដាក់/VB ការ~ទិញ/NN ផលិត_ផល/NN ដែល/RPN ជា/VB ម៉ូដ/NN ថ្មី/JJ ៗ/DBL មែន/RB ទេ/PA ?/? 
+btec-nict-pos050453: តើ/QT អ្នក/PRO ចង់/VB មាន/VB ន័យ/NN ថា/IN អ្នក/PRO ចាប់ផ្តើម/VB ចូល_រៀន/VB ក្នុង/IN ខែ_មេសា/PN ?/? 
+btec-nict-pos050454: តើ/QT អ្នក/PRO ចង់/VB មាន/VB អាហារ/NN ថ្ងៃ_ត្រង់/NN ជាមួយ/IN យើង/PRO ?/? 
+btec-nict-pos050455: តើ/QT អ្នក/PRO ចង់/VB មាន/VB អ្វី/PRO មួយ/CD ផឹក/VB មុន_ពេល/IN អាហារ/NN ពេល_ល្ងាច/NN ទេ/PA ?/? 
+btec-nict-pos050456: តើ/QT អ្នក/PRO ចង់/VB មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050457: តើ/QT អ្នក/PRO ចង់/VB មើល/VB ខោ/NN ស្រី/NN ម៉ូត/NN ថ្មី/JJ ទេ/PA ?/? 
+btec-nict-pos050458: តើ/QT អ្នក/PRO ចង់/VB មើល/VB ខ្សែ_ភាពយន្ដ/NN របស់/IN យើង/PRO ?/? 
+btec-nict-pos050459: តើ/QT អ្នក/PRO ចង់/VB មើល/VB នៅ_ក្នុង/IN ខិតប័ណ្ណ/NN តូច/JJ នេះ/DT ?/? 
+btec-nict-pos050460: តើ/QT អ្នក/PRO ចង់/VB មើល/VB ប័ណ្ណ/NN ប្រកាស/VB_JJ នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050461: តើ/QT អ្នក/PRO ចង់/VB មើល/VB ម៉ាក/NN មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050462: តើ/QT អ្នក/PRO ចង់/VB មើល/VB មុខ/NN ម្ហូប/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050463: តើ/QT អ្នក/PRO ចង់/VB មើល/VB រូប_ថត/NN គ្រួសារ/NN របស់/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050464: តើ/QT អ្នក/PRO ចង់/VB មើល/VB លិខិត/NN ឆ្លង/JJ ដែន/NN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050465: តើ/QT អ្នក/PRO ចង់/VB មើល/VB ល្ខោន/NN ទេ/PA ?/? 
+btec-nict-pos050466: តើ/QT អ្នក/PRO ចង់/VB មើល/VB អ្វី/PRO ?/? 
+btec-nict-pos050467: តើ/QT អ្នក/PRO ចង់/VB មើល/VB អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050468: តើ/QT អ្នក/PRO ចង់/VB យក/VB កាហ្វេ/NN របស់/IN អ្នក/PRO យ៉ាង_ដូច_ម្តេច/JJ ?/? 
+btec-nict-pos050469: តើ/QT អ្នក/PRO ចង់/VB យក/VB កាហ្វេ/NN របស់/IN អ្នក/PRO យ៉ាង_ម៉េច/JJ ?/? 
+btec-nict-pos050470: តើ/QT អ្នក/PRO ចង់/VB យក/VB ជើង_ហោះ_ហើរ/NN មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050471: តើ/QT អ្នក/PRO ចង់/VB យក/VB ថ្នាំ/NN អាស្ពីរីន/PN ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos050472: តើ/QT អ្នក/PRO ចង់/VB យក/VB ទស្សនាវដ្តី/NN មួយ/CD ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050473: តើ/QT អ្នក/PRO ចង់/VB យក/VB កន្សែង/NN ដៃ/NN បន្ថែម/VB ទេ/PA ?/? 
+btec-nict-pos050474: តើ/QT អ្នក/PRO ចង់/VB យក/VB ភី/PN អេ/PN អាយ/PN ភី/PN អ៊ី/PN ស៊ិ/PN សំបុត្រ/NN បដិសេធ/VB_JJ ការ~ខូច_ខាត/NN និង/CC ការ~ធានា_រ៉ាប់រង/NN បន្ថែម/JJ ចេញ/PA ?/? 
+btec-nict-pos050475: តើ/QT អ្នក/PRO ចង់/VB យក/VB មួយ/CD នេះ/DT ចេញ/PA ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050476: តើ/QT អ្នក/PRO ចង់/VB យក/VB វា/PRO ទៅ/IN ផ្ទះ/NN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050477: តើ/QT អ្នក/PRO ចង់/VB រក/VB បន្ដ/VB ទៀត/RB ឬ/IN រក/VB របស់/NN ផ្សេង/JJ ?/? 
+btec-nict-pos050478: តើ/QT អ្នក/PRO ចង់/VB រក/VB ភោជនីយ_ដ្ឋាន/NN បែប/NN ណា/PRO ?/? 
+btec-nict-pos050479: តើ/QT អ្នក/PRO ចង់/VB រក/VB អី/PRO ញ៉ាំ/VB មុន/IN អាហារ/NN ពេល_ល្ងាច/NN ទេ/PA ?/? 
+btec-nict-pos050480: តើ/QT អ្នក/PRO ចង់/VB រងចាំ/VB នៅ_ក្នុង/IN បា/NN ទេ/PA ?/? 
+btec-nict-pos050481: តើ/QT អ្នក/PRO ចង់/VB រង់ចាំ/VB ឬ/IN ហៅ/VB មក/VB ម្តង/RB ទៀត/RB ?/? 
+btec-nict-pos050482: តើ/QT អ្នក/PRO ចង់/VB រង់ចាំ/VB ?/? 
+btec-nict-pos050483: តើ/QT អ្នក/PRO ចង់/VB រង់ចាំ/VB ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050484: តើ/QT អ្នក/PRO ចង់/VB រង់ចាំ/VB ទេ/PA ?/? 
+btec-nict-pos050485: តើ/QT អ្នក/PRO ចង់/VB រង់ចាំ/VB នៅ/IN កន្លែង/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050486: តើ/QT អ្នក/PRO ចង់/VB រង់ចាំ/VB នៅ/IN បារ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050487: តើ/QT អ្នក/PRO ចង់/VB រង់ចាំ/VB មែន/RB ទេ/PA ?/? 
+btec-nict-pos050488: តើ/QT អ្នក/PRO ចង់/VB ឬ/IN បង្អួច/NN កៅអី/NN ច្រក/NN ផ្លូវ/NN មួយ/CD ?/? 
+btec-nict-pos050489: តើ/QT អ្នក/PRO ចង់/VB រលោង/JJ ឬ/IN ម៉ាត/JJ ?/? 
+btec-nict-pos050490: តើ/QT អ្នក/PRO ចង់/VB រាយ_ការណ៍/VB អំពី/IN វា/PRO ទេ/PA ?/? 
+btec-nict-pos050491: តើ/QT អ្នក/PRO ចង់/VB រាំ/VB ទេ/PA ?/? 
+btec-nict-pos050492: តើ/QT អ្នក/PRO ចង់_បាន/VB រូបមន្ត/NN នេះ/DT ?/? 
+btec-nict-pos050493: តើ/QT អ្នក/PRO ចង់/VB រៀន/VB បន្ថែម/RB ទៀត/RB ឬ/IN ?/? 
+btec-nict-pos050494: តើ/QT អ្នក/PRO ចង់/VB រៀបចំ/VB ទុក/RB មុន/RB ទេ/PA ?/? 
+btec-nict-pos050495: តើ/QT អ្នក/PRO ចង់/VB ឮ/VB កាន់_តែ/RB ច្រើន/JJ ?/? 
+btec-nict-pos050496: តើ/QT អ្នក/PRO ចង់/VB លាប/VB ថ្នាំ/NN ពេល_នេះ/RB ?/? 
+btec-nict-pos050497: តើ/QT អ្នក/PRO ចង់/VB លេង/VB កីឡា/NN មួយ/CD ជាមួយ_គ្នា/RB បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050498: តើ/QT អ្នក/PRO ចង់/VB លេង/VB កីឡា/NN វាយ/VB_JJ កូន_គោល/NN ជាមួយ/IN ខ្ញុំ/PRO នេះ/DT ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050499: តើ/QT អ្នក/PRO ចង់/VB លេង/VB កីឡា/NN វាយ/VB_JJ កូន_គោល/NN ថ្ងៃ_អាទិត្យ/PN ក្រោយ/IN ទេ/PA ?/? 
+btec-nict-pos050500: តើ/QT អ្នក/PRO ចង់/VB លេង/VB កីឡា/NN វាយ/VB_JJ កូន_គោល/NN នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050501: តើ/QT អ្នក/PRO ចង់/VB លេង/VB តិននីស/PN នៅ/IN ឯ_ណា/PRO ?/? 
+btec-nict-pos050502: តើ/QT អ្នក/PRO ចង់/VB លេង/VB តិនិស្ត/PN ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050503: តើ/QT អ្នក/PRO ចង់/VB លេង/VB តិនីស្ត/PN ជាមួយ/IN ពួក_យើង/PRO ទេ/PA ?/? 
+btec-nict-pos050504: តើ/QT អ្នក/PRO ចង់/VB លេង/VB នៅ_ពេល/IN ?/? មាន/VB ទំនេរ/JJ នៅ/IN ពេល_ព្រឹក/NN ទេ/PA  ?/? 
+btec-nict-pos050505: តើ/QT អ្នក/PRO ចង់/VB លេង/VB នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050506: តើ/QT អ្នក/PRO ចង់/VB លេង/VB ហ្គេម/PN មួយ/CD ទេ/PA ?/? 
+btec-nict-pos050507: តើ/QT អ្នក/PRO ចង់/VB វិច_ខ្ចប់/VB វា/PRO ធ្វើ_ជា/VB អំណោយ/NN មែន/RB ទេ/PA ?/? 
+btec-nict-pos050508: តើ/QT អ្នក/PRO ចង់/VB សង្កត់/VB លើ/IN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050509: តើ/QT អ្នក/PRO ចង់/VB សម្រាក/VB ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050510: តើ/QT អ្នក/PRO ចង់/VB សម្អាត/VB សក់/NN ដែរ/RB រឺ/IN ទេ/PA ?/? 
+btec-nict-pos050511: តើ/QT អ្នក/PRO ចង់/VB ស៊ុប/NN ឬ/IN សាលាដ/NN ជាមួយ/IN សាច់/NN ដែរ/RB ?/? 
+btec-nict-pos050512: តើ/QT អ្នក/PRO ចង់/VB សាក/VB ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos050513: តើ/QT អ្នក/PRO ចង់/VB សាក/VB ញ៉ាំ/VB ទឹក_ជ្រលក់/NN ផ្អែម/JJ ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050514: តើ/QT អ្នក/PRO ចង់/VB សាក/VB ទំហំ/NN ធំ/JJ ជាង/RB នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050515: តើ/QT អ្នក/PRO ចង់/VB សាក_មើល/VB ទេ/PA ?/? 
+btec-nict-pos050516: តើ/QT អ្នក/PRO ចង់/VB សាក/VB ល/VB វា/PRO ទេ/PA ?/? 
+btec-nict-pos050518: តើ/QT អ្នក/PRO ចង់/VB សាក_ល្បង/VB តែម/NN ប៊ូរ៉ា/PN ?/? 
+btec-nict-pos050519: តើ/QT អ្នក/PRO ចង់/VB សាក_ល្បង/VB ទេ/PA ?/? 
+btec-nict-pos050520: តើ/QT អ្នក/PRO ចង់/VB សាក_ល្បង/VB យ៉ាគិ/PN និគូ/PN ?/? 
+btec-nict-pos050521: តើ/QT អ្នក/PRO ចង់/VB សាក_ល្បង/VB សូប៉ា/PN ?/? 
+btec-nict-pos050522: តើ/QT អ្នក/PRO ចង់/VB សាក_ល្បង/VB អូដូន/PN មែន/RB ទេ/PA ?/? 
+btec-nict-pos050523: តើ/QT អ្នក/PRO ចង់/VB សាក/VB វា/PRO ទេ/PA ?/? 
+btec-nict-pos050524: តើ/QT អ្នក/PRO ចង់/VB សាក/VB វា/PRO នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050525: តើ/QT អ្នក/PRO ចង់/VB សៀត/VB សក់/NN របស់/IN អ្នក/PRO នៅ/IN ត្រចៀក/NN របស់/IN អ្នក/PRO ទេ/PA ?/? 
+btec-nict-pos050526: តើ/QT អ្នក/PRO ចង់/VB ស្នាក់/VB នៅ/IN កន្លែង/NN ណា/PRO លោក~ស្រី/PRO ?/? 
+btec-nict-pos050527: តើ/QT អ្នក/PRO ចង់/VB ស្នាក់/VB នៅ/IN កន្លែង/NN ណា/PRO ?/? 
+btec-nict-pos050528: តើ/QT អ្នក/PRO ចង់/VB ស្នាក់/VB នៅ/IN ទី_ណា/PRO លោក/PRO នៅ/IN ព្រលាន_យន្ត_ហោះ/NN ឬ/IN ទីក្រុង/NN ?/? 
+btec-nict-pos050529: តើ/QT អ្នក/PRO ចង់/VB ស្នាក់/VB នៅ/IN ទី_នេះ/NN រយៈ_ពេល/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050530: តើ/QT អ្នក/PRO ចង់/VB ស្នាក់/VB នៅ/IN ប៉ុន្មាន/PRO ថ្ងៃ/NN ?/? 
+btec-nict-pos050531: តើ/QT អ្នក/PRO ចង់/VB ស្នាក់/VB នៅ/IN ប៉ុន្មាន/PRO យប់/NN ដែរ/RB ?/? 
+btec-nict-pos050532: តើ/QT អ្នក/PRO ចង់/VB ស្នាក់/VB នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050533: តើ/QT អ្នក/PRO ចង់/VB ស្នាក់/VB នៅ/IN ពេល_ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050534: តើ/QT អ្នក/PRO ចង់/VB ស្នាក់/VB នៅ/IN យូរ/JJ ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos050535: តើ/QT អ្នក/PRO ចង់/VB ស្នើ_សុំ/VB ដើរ_លេង/VB កន្លែង/NN ល្អ/JJ ៗ/DBL នៅ/IN តំបន់/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050536: តើ/QT អ្នក/PRO ចង់_បាន/VB ស្រា/NN ក្រឡុក/VB_JJ មួយ/CD ?/? 
+btec-nict-pos050537: តើ/QT អ្នក/PRO ចង់/VB ស្រា/NN ច្រើន/JJ ជាង/RB ?/? 
+btec-nict-pos050538: តើ/QT អ្នក/PRO ចង់/VB ស្រា/NN ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos050539: តើ/QT អ្នក/PRO ចង់/VB ស្រូប/VB យក/VB ខ្យល់/NN បរិសុទ្ធ/JJ ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos050540: តើ/QT អ្នក/PRO ចង់/VB សំដៅ/VB ទៅ/IN មួយ/CD នេះ/DT លោក/PRO ?/? 
+btec-nict-pos050541: តើ/QT អ្នក/PRO ចង់/VB ហៅ/VB នៅ/IN ពេល/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050542: តើ/QT អ្នក/PRO ចង់/VB អង្គុយ/VB ចុះ/RB ?/? 
+btec-nict-pos050543: តើ/QT អ្នក/PRO ចង់/VB អង្គុយ/VB ចុះ/RB ទេ/PA ?/? 
+btec-nict-pos050544: តើ/QT អ្នក/PRO ចង់/VB អង្គុយ/VB នៅ/IN ខាង/NN ជាប់/IN បង្អួច/NN ឬ/IN នៅ/IN ជាប់/IN ផ្លូវ/NN ?/? 
+btec-nict-pos050545: តើ/QT អ្នក/PRO ចង់/VB អង្គុយ/VB នៅ/IN ជាប់/IN បង្អួច/NN ឬ/IN នៅ/IN ជាប់/IN ផ្លូវ/NN ដើរ/VB_JJ ?/? 
+btec-nict-pos050546: តើ/QT អ្នក/PRO ចង់/VB អង្គុយ/VB នៅ/IN ម្ដុំ/IN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050547: តើ/QT អ្នក/PRO ចង់/VB អង្គុយ/VB សាក/VB កៅអី/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050548: តើ/QT អ្នក/PRO ចង់/VB អញ្ជើញ/VB មក/VB ទេ/PA ?/? 
+btec-nict-pos050549: តើ/QT អ្នក/PRO ចង់/VB អ៊ុត/VB ឬ/IN គ្រាន់_តែ/RB មូល/VB សក់/NN ហើយ/RB ផ្លុំ/VB ធម្មតា/JJ ?/? 
+btec-nict-pos050550: តើ/QT អ្នក/PRO ចង់/VB អាន/VB ទស្សនាវដ្ដី/NN ទេ/PA ?/? 
+btec-nict-pos050551: តើ/QT អ្នក/PRO ចង់/VB អាន/VB ទស្សនាវដ្ដី/NN ជា/IN ភាសា/NN ជប៉ុន/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050552: តើ/QT អ្នក/PRO ចង់/VB អាន/VB សៀវភៅ/NN ពី/IN ប្រភេទ/NN អ្វី/PRO ?/? 
+btec-nict-pos050553: តើ/QT អ្នក/PRO ចង់/VB អាហារ/NN ណា/PRO មួយ/CD ទេ/PA ?/? 
+btec-nict-pos050554: តើ/QT អ្នក/PRO ចង់/VB អាហារ/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050555: តើ/QT អ្នក/PRO ចង់/VB អិចស្ពូសស័រ/PN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050556: តើ/QT អ្នក/PRO ចង់_អោយ/VB ខ្ញុំ/PRO ខ្ចប់/VB វា/PRO ទាំងអស់/DT ជាមួយ_គ្នា/RB មែន/RB ទេ/PA ?/? 
+btec-nict-pos050557: តើ/QT អ្នក/PRO ចង់_អោយ/VB ខ្ញុំ/PRO ជូន/VB អ្នក/PRO ទៅ/IN ទេ/PA ?/? 
+btec-nict-pos050558: តើ/QT អ្នក/PRO ចង់_អោយ/VB ខ្ញុំ/PRO ថត/VB រូប/NN អ្នក/PRO ទេ/PA ?/? 
+btec-nict-pos050559: តើ/QT អ្នក/PRO ចង់_អោយ/VB ខ្ញុំ/PRO ទៅ/VB ហៅ/VB សន្តិសុខ/NN ទេ/PA ?/? 
+btec-nict-pos050560: តើ/QT អ្នក/PRO ចង់_អោយ/VB ខ្ញុំ/PRO ធ្វើ/VB អ្វី/PRO ?/? 
+btec-nict-pos050561: តើ/QT អ្នក/PRO ចង់_អោយ/VB ខ្ញុំ/PRO បោក/VB ខោ_អាវ/NN ឫ/IN ?/? 
+btec-nict-pos050562: តើ/QT អ្នក/PRO ចង់_អោយ/VB គាត់/PRO ទូរស័ព្ទ/VB ត្រលប់/RB ទៅ_វិញ/RB ទេ/PA ?/? 
+btec-nict-pos050563: តើ/QT អ្នក/PRO ចង់_អោយ/VB គេ/PRO ខ្ចប់/VB វា/PRO យ៉ាង_ដូច_ម្តេច/RB ដែរ/RB ?/? 
+btec-nict-pos050564: តើ/QT អ្នក/PRO ចង់_អោយ/VB គេ/PRO ចំអិន/VB វា/PRO យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050565: តើ/QT អ្នក/PRO ចង់_អោយ/VB គេ/PRO ចំអិន/VB ស៊ុត/NN របស់/IN អ្នក/PRO បែប/NN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050566: តើ/QT អ្នក/PRO ចង់_អោយ/VB គេ/PRO ដឹក/VB វា/PRO ទៅ/VB សណ្ឋាគារ/NN អ្នក/PRO ឆាប់/RB ៗ/DBL ទេ/PA ?/? 
+btec-nict-pos050567: តើ/QT អ្នក/PRO ចង់_អោយ/VB គេ/PRO សំអាត/VB បន្ទប់/NN មែន/RB ទេ/PA ?/? 
+btec-nict-pos050568: តើ/QT អ្នក/PRO ចង់_អោយ/VB ចំណិត/NN សាច់/NN របស់/IN អ្នក/PRO ត្រូវ_បាន/VB ចំអិន/VB យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050569: តើ/QT អ្នក/PRO ចង់_អោយ/VB ចំអិន/VB ស៊ុត/NN របស់/IN អ្នក/PRO យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050570: តើ/QT អ្នក/PRO ចង់_អោយ/VB ចំអិន/VB សាច់/NN គោ/NN របស់/IN អ្នក/PRO យ៉ាង/RB ដូច_ម្ត៉េច/RB ទៅ/PA ?/? 
+btec-nict-pos050571: តើ/QT អ្នក/PRO ចង់_អោយ/VB យើង/PRO កុម្ម៉ង់/VB ទេ/PA ?/? 
+btec-nict-pos050572: តើ/QT អ្នក/PRO ចង់_អោយ/VB យើង/PRO ដាក់/VB អ្នក/PRO ក្នុង/IN បញ្ជី/NN រង់ចាំ/VB_JJ ទេ/PA ?/? 
+btec-nict-pos050573: តើ/QT អ្នក/PRO ចង់_អោយ/VB វា/PRO ជា/VB អាត្រា/NN ពេញ/JJ ឬ/IN ?/? 
+btec-nict-pos050574: តើ/QT អ្នក/PRO ចង់_អោយ/VB វិក្កយបត្រ/NN ទៅ/IN បន្ទប់/NN អ្នក/PRO ទេ/PA ?/? 
+btec-nict-pos050575: តើ/QT អ្នក/PRO ចង់_អោយ/VB សាច់/NN របស់/IN អ្នក/PRO ចំអិន/VB យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050576: តើ/QT អ្នក/PRO ចង់_អោយ/VB ស្ងោរ/VB វា/PRO ប៉ុន្មាន/PRO នាទី/NN ដែរ/RB ?/? 
+btec-nict-pos050577: តើ/QT អ្នក/PRO ចង់_អោយ/VB ស្ទេក/PN របស់/IN អ្នក/PRO ចំអិន/VB យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050578: តើ/QT អ្នក/PRO ចង់_អោយ/VB ហៅ/VB នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050579: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO កាត់_បន្ថយ/VB វា/PRO បាន/VCOM ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050580: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO កាត់/VB ស្បែក/NN គល់/NN ក្រចក/NN របស់/IN អ្នក/PRO ទេ/PA ?/? 
+btec-nict-pos050581: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO កាន់/VB អីវ៉ាន់/NN របស់/IN អ្នក/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050582: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO ជួយ/VB ទិញ/VB សំបុត្រ/NN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050583: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO ត្រួត_ពិនិត្យ/VB សៀវភៅ/NN លេខ/NN ទូរស័ព្ទ/NN ទេ/PA ?/? 
+btec-nict-pos050584: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO ទិញ/VB តែម/NN បិទ/VB_JJ ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050585: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO ទៅ/VB ជួយ/VB អ្នក/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050586: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO ទៅ/VB ញ៉ាំ/VB អាហារ/NN ថ្ងៃ_ត្រង់/NN រួម/IN គា្ន/PRO មែន/RB ទេ/PA ?/? 
+btec-nict-pos050587: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO បង់_ប្រាក់/VB ពេល_នេះ/RB ឬ/IN ចាំ/VB ពេល/NN ក្រោយ/JJ ?/? 
+btec-nict-pos050588: តើ/QT អ្នក/PRO ចង់_ឲ្យ/VB ខ្ញុំ/PRO ប្ដូរ/VB កន្លែង/NN ទេ/PA ?/? 
+btec-nict-pos050589: តើ/QT អ្នក/PRO ចង់_ឲ្យ/VB ខ្ញុំ/PRO បំពេញ/VB វា/PRO ?/? 
+btec-nict-pos050590: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO ផ្លាស់_ប្ដូរ/VB សម្លៀកបំពាក់/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050591: តើ/QT អ្នក/PRO ចង់_ឲ្យ/VB ខ្ញុំ/PRO ពិនិត្យ/VB ប្រេង/NN និង/CC ទឹក/NN ទេ/PA ?/? 
+btec-nict-pos050592: តើ/QT អ្នក/PRO ចង់_ឲ្យ/VB ខ្ញុំ/PRO ពិនិត្យ_មើល/VB ក្នុង/IN គំរប/NN ឡាន/NN ទេ/PA ?/? 
+btec-nict-pos050593: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO យក/VB កាហ្វេ/NN ទៅ/IN នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050594: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO យក/VB រូប^ភាព/NN របស់/IN អ្នក/PRO ទេ/PA ?/? 
+btec-nict-pos050595: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO យក/VB វា/PRO ចេញ/PA ?/? 
+btec-nict-pos050596: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ខ្ញុំ/PRO រត់/VB តាម_រយៈ/IN ថា/IN ជា/IN ថ្មី/JJ ម្តង/RB ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos050597: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB គាត់/PRO ហៅ/VB អ្នក/PRO វិញ/RB ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050598: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB គេ/PRO ធ្វើ/VB វា/PRO របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050599: តើ/QT អ្នក/PRO ចង់_ឲ្យ/VB ថ្លៃ/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050600: តើ/QT អ្នក/PRO ចង់_ឲ្យ/VB បញ្ជូន/VB វា/PRO មក/IN ហាង/NN នេះ/DT ឬ/IN អ្នក/PRO ទៅ/VB ហាង/NN នោះ/DT ដោយ/IN ផ្ទាល់/JJ ?/? 
+btec-nict-pos050601: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ពិនិត្យ/VB ការ~ធ្វើ_ដំណើរ/NN របស់/IN លោក/PRO ?/? 
+btec-nict-pos050602: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB មាន/VB ការ~កក់/NN សម្រាប់/IN អាហារ/NN ពេល_ព្រឹក/NN ?/? 
+btec-nict-pos050603: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB មាន/VB ស្រា/NN ប្រែនលី/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050604: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB យើង/PRO ចេញ/VB សំបុត្រ/NN ធ្វើ_ដំណើរ/VB_JJ ជា/IN លើក/NN ទី/NN ពីរ/CD ទេ/PA ?/? 
+btec-nict-pos050605: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB យើង/PRO ទូរសព្ទ/VB ដាស់/VB អ្នក/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050606: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB វា/PRO លោក/PRO ?/? 
+btec-nict-pos050607: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ស៊ុត/NN ចំអិន/VB យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050608: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB ស៊ុត/NN ធ្វើ/VB យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050609: តើ/QT អ្នក/PRO ចង់_ឱ្យ/VB សាឡាត់/NN របស់/IN អ្នក/PRO មាន/VB ដាក់/VB អ្វី/PRO ខ្លះ/DT ?/? 
+btec-nict-pos050610: តើ/QT អ្នក/PRO ចង់/VB ផឹក/VB អ្វី/PRO  ?/? 
+btec-nict-pos050611: តើ/QT អ្នក/PRO ចង់/VB អ្វី/PRO មួយ/CD ដើម្បី/IN ផឹក/VB លោក/PRO ?/? 
+btec-nict-pos050612: តើ/QT អ្នក/PRO ចត/VB រួច_រាល់/RB ហើយ/RB នៅ/RB ?/? 
+btec-nict-pos050613: តើ/QT អ្នក/PRO ចប់/VB ហើយ/RB ឬ/IN ?/? 
+btec-nict-pos050614: តើ/QT អ្នក/PRO ចម្អិន/VB នេះ/DT ដោយ/IN របៀប/NN ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050615: តើ/QT អ្នក/PRO ចរចារ/VB តំលៃ/NN ទេ/PA ?/? 
+btec-nict-pos050616: តើ/QT អ្នក/PRO ចាក_ចេញ/VB នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050617: តើ/QT អ្នក/PRO ចាក_ចេញ/VB នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050618: តើ/QT អ្នក/PRO ចាក_ចេញ/VB ពី/IN ទី_នេះ/NN នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050619: តើ/QT អ្នក/PRO ចាក_ចេញ/VB ពី/IN សហ_រដ្ឋ/NN អាមេរិក/PN នៅ/IN ពេល_ណា/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050620: តើ/QT អ្នក/PRO ចាក_ចេញ/VB ពេល_ណា/PRO ?/? 
+btec-nict-pos050621: តើ/QT អ្នក/PRO ចាក_ចេញ/VB ហើយ/RB ?/? 
+btec-nict-pos050622: តើ/QT អ្នក/PRO ចាក_ចេញ/VB ហើយ/RB ឬ/IN ?/? 
+btec-nict-pos050623: តើ/QT អ្នក/PRO ចាក_ចេញ/VB ចាន/NN គោះ/VB_JJ បារី/NN ហ្នឹង/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050624: តើ/QT អ្នក/PRO ចាក់/VB បម្រើ/VB ស្រា/NN សំប៉ាញ/PN មួយ/CD កែវ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050625: តើ/QT អ្នក/PRO ចាក់_សោរ/VB ទ្វារ/NN មុខ/JJ នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050626: តើ/QT អ្នក/PRO ចាក់_សោរ/VB នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050627: តើ/QT អ្នក/PRO ចាត់ការ/VB រឿង/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050628: តើ/QT អ្នក/PRO ចាប់ផ្ដើម/VB បម្រើ/VB អាហារ/NN ពេល_ព្រឹក/NN នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050629: តើ/QT អ្នក/PRO ចាប់ផ្តើម/VB ការ~រាំ/NN កម្សាន្ត/VB_JJ នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050630: តើ/QT អ្នក/PRO ចាប់ផ្តើម/VB ចុះ_ឈ្មោះ/VB ចូល/PA នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050631: តើ/QT អ្នក/PRO ចាប់ផ្តើម/VB ចុះ_ឈ្មោះ/VB ចូល/PA បញ្ជី/NN នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050632: តើ/QT អ្នក/PRO ចាប់ផ្តើម/VB ដំណើរ/NN ទេសចរណ៍/NN មាន/VB មគ្គទេសន៍/NN នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050633: តើ/QT អ្នក/PRO ចាប់ផ្តើម/VB ដំណើរ/NN ទេសចរ/NN មាន/VB មគ្គទេសន៍/NN នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050634: តើ/QT អ្នក/PRO ចាប់ផ្តើម/VB បំរើ/VB អាហារ/NN ថ្ងៃ_ត្រង់/NN នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050635: តើ/QT អ្នក/PRO ចាប់ផ្តើម/VB បំរើ/VB អាហារ/NN ពេល_ល្ងាច/NN នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050636: តើ/QT អ្នក/PRO ចាប់ផ្តើម/VB រៀន/VB កីឡា/NN វាយ/VB_JJ កូន/NN បាល់/NN នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050637: តើ/QT អ្នក/PRO ចាប់ផ្តើម/VB រៀន/VB អ៊ីតាលី/PN នៅ/IN ពេល_ណា/PRO ?/? 
+btec-nict-pos050638: តើ/QT អ្នក/PRO ចាប់ផ្តើម/VB ឡើង_ជិះ/VB នៅ/IN ម៉ោង/NN ប៉ុន្មាន/PRO ?/? 
+btec-nict-pos050639: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB ការ~ស្ទូច/NN ត្រី/NN ទេ/PA ?/? 
+btec-nict-pos050640: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB ទៅ/IN មើល/VB កាម៉ូកូរ៉ា/PN ទេ/PA ?/? 
+btec-nict-pos050641: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB នឹង/IN ការ~មើល/NN ការ~លេង/NN កីឡា/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050642: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB នឹង/IN ជន_ជាតិ/NN ជប៉ុន/PN រឺ/IN ទេ/PA ?/? 
+btec-nict-pos050643: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB នឹង/IN ដំណើរ_កំសាន្ត/NN ទៅ_កាន់/IN ការ~លេង/NN ជាតិ/NN ហ្រ្គេន/PN ខេន្យ៉ន/PN ?/? 
+btec-nict-pos050644: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB នឹង/IN ទី/NN សក្ការៈ/NN និង/CC ប្រាសាទ/NN ផ្សេង/JJ ៗ/DBL ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050645: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB នឹង/IN ប្រវត្តិ/NN របស់/IN ប្រទេស/NN ជប៉ុន/PN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050646: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB នឹង/IN ស្ទីល/NN ដូច_ម្តេច/RB ដែរ/PA ?/? 
+btec-nict-pos050647: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB នឹង/IN ហូប/VB_NN ទឹក_តែ/NN ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050648: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB លើ/IN អ្វី/PRO មួយ/CD ជា_ពិសេស/RB ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050649: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB ស្បែក_ជើង/NN បែប/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050650: តើ/QT អ្នក/PRO ចាប់_អារម្មណ៍/VB អ្វី/PRO ជា/IN ទំលាប់/NN ?/? 
+btec-nict-pos050651: តើ/QT អ្នក/PRO ចាប់/VB អ្វី/PRO បំផុត/RB នា/IN ពេល/NN ឥឡូវ_នេះ/RB ?/? 
+btec-nict-pos050652: តើ/QT អ្នក/PRO ចាយ/VB កាត/NN ឥនទាន/NN ទេ/PA ?/? 
+btec-nict-pos050653: តើ/QT អ្នក/PRO ចាយ/VB ជា/IN លុយ/NN យេន/PN ជប៉ុន/PN ឬ/IN ជា/IN លុយ/NN ដុល្លារ/PN ?/? 
+btec-nict-pos050654: តើ/QT អ្នក/PRO ចាយ/VB លុយ/NN សម្រាប់/IN ការ~ធ្វើ_ដំណើរ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050655: តើ/QT អ្នក/PRO ចាយ/VB លុយ/NN សម្រាប់/IN វា/PRO ?/? 
+btec-nict-pos050656: តើ/QT អ្នក/PRO ចាំ/VB ការ~ស្នើ_សុំ/NN របស់/IN ខ្ញុំ/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050657: តើ/QT អ្នក/PRO ចាំ/VB ក្រុមហ៊ុន/NN តាក់ស៊ី/NN ឬ_ក៏/IN ឈ្មោះ/NN អ្នក~បើក_បរ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050658: តើ/QT អ្នក/PRO ចាំ/VB ក្រុមហ៊ុន/NN តាក់ស៊ី/NN បាន/VCOM ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050659: តើ/QT អ្នក/PRO ចាំ/VB ខ្ញុំ/PRO ឆែកអ៊ិន/VB សិន/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050660: តើ/QT អ្នក/PRO ចាំ/VB ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050661: តើ/QT អ្នក/PRO ចាំ/VB គាត់/PRO បាន/VCOM ?/? 
+btec-nict-pos050662: តើ/QT អ្នក/PRO ចាំ/VB ឈ្មោះ/NN របស់/IN ក្រុមហ៊ុន/NN តាក់ស៊ី/NN ទេ/PA ?/? 
+btec-nict-pos050663: តើ/QT អ្នក/PRO ចាំ/VB ថត/VB ជាមួយ/IN ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050664: តើ/QT អ្នក/PRO ចាំ/VB ថា/IN ឡាន/NN លេខ/NN ប៉ុន្មាន/PRO ដែរ/PA ?/? 
+btec-nict-pos050665: តើ/QT អ្នក/PRO ចាំ/VB ថា/IN អ្នក/PRO បាន/AUX ទុក/VB វា/PRO នៅ/IN ឯ_ណា/PRO ទេ/PA ?/? 
+btec-nict-pos050666: តើ/QT អ្នក/PRO ចាំ/VB ថា/IN អ្នក/PRO បាត់/VB វា/PRO នៅ/IN ឯ_ណា/PRO ទេ/PA ?/? 
+btec-nict-pos050667: តើ/QT អ្នក/PRO ចាំ/VB ទទួល_យក/VB រូប^ភាព/NN របស់/IN យើង/PRO ?/? 
+btec-nict-pos050668: តើ/QT អ្នក/PRO ចាំ/VB ទេ/PA ប្រសិន_បើ/CC ខ្ញុំ/PRO ចាក_ចេញ/VB ពី/IN បើក/VB ចំហ/VB បង្អួច/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050669: តើ/QT អ្នក/PRO ចាំ/VB ទេ/PA ប្រសិន_បើ/CC ខ្ញុំ/PRO ដាក់/VB កៅអី/NN របស់/IN ខ្ញុំ/PRO មក_វិញ/VB បាន/VCOM ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050670: តើ/QT អ្នក/PRO ចាំ/VB ទេ/PA ប្រសិន_បើ/CC ខ្ញុំ/PRO ប្រើ/VB កាមេរ៉ា/NN របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos050671: តើ/QT អ្នក/PRO ចាំ/VB នាង/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050672: តើ/QT អ្នក/PRO ចាំ/VB នូវ/IN ដំណើរ_កម្សាន្ត/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050673: តើ/QT អ្នក/PRO ចាំ/VB នៅ/IN ទី_នេះ/NN ដប់/CD នាទី/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050674: តើ/QT អ្នក/PRO ចាំ/VB បន្តិច/JJ បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050675: តើ/QT អ្នក/PRO ចាំ/VB បើ/CC ខ្ញុំ/PRO ស្នាក់/VB នៅ/IN ទី_នេះ/NN ខណៈ_ពេល/NN ដែល/RPN អ្នក/PRO សម្អាត/VB ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050676: តើ/QT អ្នក/PRO ចាំ/VB បើ/CC ខ្ញុំ/PRO អង្គុយ/VB កៅអី/NN របស់/IN ខ្ញុំ/PRO ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050677: តើ/QT អ្នក/PRO ចាំ/VB បើ/CC យើង/PRO ផ្លាស់/VB ប្ដូរ/VB ប្រធាន_បទ/NN នេះ/DT ?/? 
+btec-nict-pos050678: តើ/QT អ្នក/PRO ចាំ/VB ប្រសិន_បើ/CC ខ្ញុំ/PRO អង្គុយ/VB នៅ/IN ទី_នេះ/NN ?/? 
+btec-nict-pos050679: តើ/QT អ្នក/PRO ចាំ/VB យក/VB រូប^ភាព/NN ជាមួយ/IN យើង/PRO ?/? 
+btec-nict-pos050680: តើ/QT អ្នក/PRO ចាំ/VB យូរ/JJ ប៉ុណ្ណា/PRO ហើយ/RB ?/? 
+btec-nict-pos050681: តើ/QT អ្នក/PRO ចាំ/VB រង់ចាំ/VB ?/? 
+btec-nict-pos050682: តើ/QT អ្នក/PRO ចាំ/VB លេខ/NN ប័ណ្ណ/NN បើក_បរ/VB_JJ ទេ/PA ?/? 
+btec-nict-pos050683: តើ/QT អ្នក/PRO ចាំ/VB អ្នក~បើក_បរ/NN ទេ/PA ?/? 
+btec-nict-pos050684: តើ/QT អ្នក/PRO ចង់/VB ខ្ចប់/VB ឱ្យ/IN ពួក_គេ/PRO ជាមួយ_គ្នា/RB ?/? 
+btec-nict-pos050685: តើ/QT អ្នក/PRO ចង់/VB ខ្ចប់/VB ម្តង/RB មួយ/CD ?/? 
+btec-nict-pos050686: តើ/QT អ្នក/PRO អាច/VB គូរ/VB ផែនទី/NN សម្រាប់/IN ខ្ញុំ/PRO បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050689: តើ/QT អ្នក/PRO ចង់/VB ទទួល_យក/VB រូប^ភាព/NN មួយ/CD នេះ/DT ?/? 
+btec-nict-pos050690: តើ/QT អ្នក/PRO  ចង់/VB  នាំ_យក/VB ទឹក_កក/NN មួយ_ចំនួន/DT និង/CC កែវ/NN  ចំនួន/NN បី/CD ទៅ/IN បន្ទប់/NN លេខ/NN ប្រាំ_ពីរ/CD ម្ភៃ/CD 
+btec-nict-pos050691: តើ/QT អ្នក/PRO   ចង់/VB ខ្ចប់/VB វា/PRO ជា/IN អំណោយ/NN មួយ/CD ?/? 
+btec-nict-pos050692: តើ/QT អ្នក/PRO   ចង់/VB បញ្ចុះ/VB ចុះ/RB បន្តិច/JJ ?/? 
+btec-nict-pos050693: តើ/QT អ្នក/PRO   ចង់_បាន/VB ជួយ/VB ខ្ញុំ/PRO យក/VB ប្រអប់/NN នេះ/DT ?/? 
+btec-nict-pos050694: តើ/QT អ្នក/PRO  ចង់/VB បើក/VB វា/PRO ?/? 
+btec-nict-pos050695: តើ/QT អ្នក/PRO ចង់/VB ប្រាប់/VB ខ្ញុំ/PRO ថា/IN វា/PRO ជា/VB កន្លែង/NN ដែល/RPN ខ្ញុំ/PRO អាច/VB រក/VB ល្ខោន/NN ល្អ/JJ បាន/VCOM ?/? 
+btec-nict-pos050696: តើ/QT អ្នក/PRO ចង់/VB រង់ចាំ/VB នៅ_ក្នុង/IN បារ/NN នោះ/DT 
+btec-nict-pos050697: តើ/QT អ្នក/PRO ចង់/VB រង់ចាំ/VB ឱកាស/NN មួយ/CD ?/? 
+btec-nict-pos050698: តើ/QT អ្នក/PRO ចុះ_ឈ្មោះ/VB ចេញ/PA ឬ/IN ?/? 
+btec-nict-pos050699: តើ/QT អ្នក/PRO ចុះ_ឈ្មោះ/VB បំពេញ/VB ?/? 
+btec-nict-pos050700: តើ/QT អ្នក/PRO ចុះ/VB តម្លៃ/NN ទេ/PA បើ/CC ទិញ/VB ដុំ/RB ?/? 
+btec-nict-pos050701: តើ/QT អ្នក/PRO ចុះ/VB តម្លៃ/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050702: តើ/QT អ្នក/PRO ចុះ/VB តម្លៃ/NN សំរាប់/IN គ្រួសារ/NN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050703: តើ/QT អ្នក/PRO ចុះ/VB តម្លៃ/NN អី/PRO ទេ/PA បើ/CC ទិញ/VB ដុំ/RB ?/? 
+btec-nict-pos050704: តើ/QT អ្នក/PRO ចុះ/VB តម្លៃ/NN អោយ/IN ខ្ញុំ/PRO បាន/VCOM ទេ/PA បើ/CC ទិញ/VB មួយ/CD ឡូ/NN ?/? 
+btec-nict-pos050705: តើ/QT អ្នក/PRO ចុះ/VB ត្រឹម/IN មួយ/CD រយ/CD ដុល្លារ/PN បាន/VCOM ទេ/PA សម្រាប់/IN មួយ/CD នេះ/DT ?/? 
+btec-nict-pos050706: តើ/QT អ្នក/PRO ចុះ/VB ត្រឹម/IN សាម_សិប/CD ដុល្លារ/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050707: តើ/QT អ្នក/PRO ចុះ/VB ថ្លៃ/NN ខ្លះ/DT ទេ/PA ?/? 
+btec-nict-pos050708: តើ/QT អ្នក/PRO ចុះ/VB ថ្លៃ/NN ទេ/PA ?/? 
+btec-nict-pos050709: តើ/QT អ្នក/PRO ចុះ/VB បន្ដិច/JJ ទៀត/RB បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050710: តើ/QT អ្នក/PRO ចុះ/VB មែន/RB ទេ/PA ?/? 
+btec-nict-pos050711: តើ/QT អ្នក/PRO ចុះ_ហត្ថ_លេខា/VB លើ/IN វិក័យបត្រ/NN នេះ/DT បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050712: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB កីឡា/NN ទេ/PA ?/? 
+btec-nict-pos050713: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB ថ្នាក់/NN របស់/IN លោក~គ្រូ/NN ថន/PN ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos050714: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB ប៉ុណ្ណា/PRO ដែរ/PA កញ្ញា/PRO ?/? 
+btec-nict-pos050715: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB ប្រទេស/NN នេះ/DT ប៉ុណ្ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050716: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB ប្រភេទ/NN អ្វី/PRO ?/? 
+btec-nict-pos050717: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB ផ្លែ/NN ប៉ោម/NN ទេ/PA ?/? 
+btec-nict-pos050718: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB មួយ/CD ណា/PRO កាហ្វេ/NN ឬ/IN តែ/NN ?/? 
+btec-nict-pos050719: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB មួយ/CD ណា/PRO ស្រា_បៀរ/NN ឬ/IN សាច់/NN មាន់/NN ?/? 
+btec-nict-pos050720: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050721: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB មួយ/CD ណា/PRO ជាង/RB គេ/PRO តែ/RB ឬ/IN កាហ្វេ/NN ?/? 
+btec-nict-pos050722: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB រដូវ/NN ក្ដៅ/JJ ផ្កា/NN រីក/VB_JJ ទេ/PA ?/? 
+btec-nict-pos050723: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB រាំ/VB ទេ/PA ?/? 
+btec-nict-pos050724: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB ស្នាក់/VB នៅ_ក្នុង/IN សណ្ឋាគារ/NN តាម/IN បែប/NN ជប៉ុន/PN ប៉ុណ្ណា/PRO ដែរ/PA ?/? 
+btec-nict-pos050725: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB អាវ/NN យឺត/JJ វៀល/VB_JJ ក្លៀក/NN របស់/IN អ្នក/PRO ទេ/PA ?/? 
+btec-nict-pos050726: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB អាហារ/NN របស់/IN អ្នក/PRO យ៉ាង_ម៉េច/JJ ដែរ/PA ?/? 
+btec-nict-pos050727: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB អាហារ/NN ល្ងាច/NN ល្ងាច/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050728: តើ/QT អ្នក/PRO ចូល_ចិត្ដ/VB អ្វី/PRO ?/? 
+btec-nict-pos050729: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB យ៉ាង_ម៉េច/RB ដែរ/PA ?/? 
+btec-nict-pos050730: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO ?/? 
+btec-nict-pos050731: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ស្ទូច/VB ត្រី/NN ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050732: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាបាឡូន/PN ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050733: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB កាបូប/NN នេះ/DT ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050734: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ការងារ/NN ទេ/PA ?/? 
+btec-nict-pos050735: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ការងារ/NN នេះ/DT ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050736: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ការ~រស់_នៅ/NN យ៉ាង_ម៉េច/JJ ដែរ/PA ?/? 
+btec-nict-pos050737: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ការ~ហោះ_ហើរ/NN ពេល_ណា/PRO ?/? 
+btec-nict-pos050738: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB កាហ្វេ/NN កាន់_តែ/RB ច្រើន/JJ ?/? 
+btec-nict-pos050739: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB កាហ្វេ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050740: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB កាហ្វេ/NN ឬ/IN តែ/NN ?/? 
+btec-nict-pos050741: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB កីឡា/NN វាយ/VB_JJ កូន/NN បាល់/NN ទេ/PA ?/? 
+btec-nict-pos050742: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB កីឡា/NN ស្គី/NN ទេ/PA ?/? 
+btec-nict-pos050743: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB កីឡា/NN អ្វី/PRO ?/? 
+btec-nict-pos050744: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB កែង_ជើង/NN ទាប/JJ ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050745: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB កៅអី/NN ក្បែរ/IN បង្អួច/NN ឬ/IN ក្បែរ/IN ផ្លូវ/NN ?/? 
+btec-nict-pos050746: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ក្លឹប/NN រថ_យន្ត/NN ឫ/IN គ្រូ_បង្វឹក/NN ?/? 
+btec-nict-pos050747: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ខ្ញុំ/PRO ទេ/PA ?/? 
+btec-nict-pos050748: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ខ្ទឹម_បារាំង/NN ឬ_ក៏/IN ប៉េងបោះ/NN ?/? 
+btec-nict-pos050749: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ខ្សែ_ក្រវ៉ាត់/NN ?/? 
+btec-nict-pos050750: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB គ្រប_ដណ្តប់/VB ទាំង_អស់/DT ទេ/PA ?/? 
+btec-nict-pos050751: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ចម្រៀង/NN យ៉ាង_ណា/JJ ដែរ/PA ?/? 
+btec-nict-pos050752: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ចម្អិន/VB អាហារ/NN ?/? 
+btec-nict-pos050753: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ចំរៀង/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050754: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ជាតិ/NN ទឹក/NN ប៉េងបោះ/NN ខ្ទឹម_បារាំង/NN និង/CC ស្ពៃ/NN ខៀវ/JJ ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050755: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ដើរ_កម្សាន្ត/VB កន្លះ/JJ ថ្ងៃ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050756: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ដើរ_កម្សាន្ត/VB គ្រប់/JJ ពេល/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050757: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ដំណើរ_កម្សាន្ត/NN ពេល/NN យប់/NN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050758: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ដំឡូង_បារាំង/NN ចាន/NN ធំ/JJ កណ្តាល/JJ ឬ/IN តូច/JJ ?/? 
+btec-nict-pos050759: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ដំឡូង/NN របស់/IN អ្នក/PRO ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050760: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ណា/PRO មួយ/CD ?/? 
+btec-nict-pos050761: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB តន្ត្រី/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050762: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB តន្ត្រី/NN តិចណូ/PN ទេ/PA ?/? 
+btec-nict-pos050763: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB តន្ត្រី/NN ប៉ប់/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050764: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB តន្ត្រី/NN បុរាណ/JJ ?/? 
+btec-nict-pos050765: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB តន្ត្រី/NN រ៉េប/PN ទេ/PA ?/? 
+btec-nict-pos050766: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB តារា/NN ចម្រៀង/NN រូប/NN ណា/PRO ?/? 
+btec-nict-pos050767: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB តុ/NN នៅ_លើ/IN ល្បាក់/NN ជម្រាល/NN ភ្នំ/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050768: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB តុ/NN របស់/IN អ្នក/PRO នៅ_ក្នុង/IN ផ្នែក/NN ជក់/VB_JJ បារី/NN ឬ/IN ផ្នែក/NN អ្នក/PRO ដែល/RPN មិន/RB ជក់/VB បារី/NN ?/? 
+btec-nict-pos050769: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ត្រី/NN ឆៅ/JJ ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050770: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ត្រូវការ/VB កាហ្វេ/NN ខ្លះ/DT ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050771: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ថេននីស/PN ដែរ/RB ?/? 
+btec-nict-pos050772: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ថ្នាំ/NN ទេ/PA ?/? 
+btec-nict-pos050773: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ទីក្រុង/NN បែប/NN ណា/PRO ខ្លះ/DT ?/? 
+btec-nict-pos050774: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ទី_នេះ/NN ទេ/PA ?/? 
+btec-nict-pos050775: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ទេ/PA ?/? 
+btec-nict-pos050776: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ទៅ/VB មួយ/CD កន្លែង/NN មួយ/CD ណា/PRO រវាង/IN តូក្យូ/PN និង/CC ក្យូតូ/PN ?/? 
+btec-nict-pos050777: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ធូណាត់/PN យ៉ាង_ណា/JJ ដែរ/PA ?/? 
+btec-nict-pos050778: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ធ្វើ_ដំណើរ/VB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050779: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ធ្វើ/VB អ្វី/PRO ?/? 
+btec-nict-pos050780: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ធ្វើ/VB អ្វី/PRO នៅ/IN ពេល/NN ទំនេរ/JJ ?/? 
+btec-nict-pos050781: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ធ្វើ/VB អ្វី/PRO ពេល/NN ទំនេរ/JJ ?/? 
+btec-nict-pos050782: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB នូវ/IN អ្វី/PRO ដែល/RPN សម្រាប់/IN សាលាដ/NN ?/? 
+btec-nict-pos050783: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB នូវ/IN អ្វី/PRO ដែល/RPN សម្រាប់/IN ស៊ុប/NN ?/? 
+btec-nict-pos050784: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB នំប៉័ង/NN ឬ/IN នំ/NN ស្រូវ/NN សាឡី/PN ?/? 
+btec-nict-pos050785: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB នំបុ័ង/NN អាំង/VB_JJ ឬ/IN រមូរ/JJ ?/? 
+btec-nict-pos050786: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB បង្កង/NN ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050787: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB បង្អែម/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050788: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB បង្អែម/NN អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050789: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB បទ/NN ចម្រៀង/NN របស់/IN ពួក_គេ/PRO ?/? 
+btec-nict-pos050790: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB បន្ទប់/NN មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050791: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB បម្រាម/NN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050792: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB បូ/NN បែប/NN ណា/PRO ?/? 
+btec-nict-pos050793: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB បេសបល/PN ទេ/PA ?/? 
+btec-nict-pos050794: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB បែប/NN ណា/PRO នៅ_ក្នុង/IN ស៊ុត/NN ចៀន/VB_JJ របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos050795: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ប្រទេស/NN ជប៉ុន/PN ទេ/PA ?/? 
+btec-nict-pos050796: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ប្រភេទ/NN ដំណើរ_កំសាន្ត/NN អ្វី/PRO ?/? 
+btec-nict-pos050797: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ប្រភេទ/NN អ្វី/PRO ?/? 
+btec-nict-pos050798: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ផឹក/VB ភេសជ្ជៈ/NN បែប/NN ណា/PRO ?/? 
+btec-nict-pos050799: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ផឹក/VB ភេសជ្ជៈ/NN ម៉ាក/NN មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050800: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ផ្សងព្រេង/VB បែប/NN ណា/PRO ?/? 
+btec-nict-pos050801: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ពណ៌/NN ខៀវ/JJ ឬ/IN ក្រហម/JJ ?/? 
+btec-nict-pos050802: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ពណ៌/NN នេះ/DT ទេ/PA ?/? 
+btec-nict-pos050803: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ពណ៌/NN មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050804: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ពណ៌/NN អ្វី/PRO ?/? 
+btec-nict-pos050805: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ភាពយន្ត/NN ចាស់/JJ ៗ/DBL ទេ/PA ?/? 
+btec-nict-pos050806: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មនុស្ស/NN ទាំង_នេះ/DT បាន/VCOM ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050807: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ម៉ាស្សា/VB បែប/NN ស្វីស/PN ?/? 
+btec-nict-pos050808: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មួយ/CD ណា/PRO កាហ្វេ/NN ឬ/IN ទឹក_តែ/NN ?/? 
+btec-nict-pos050809: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មួយ/CD ណា/PRO ជិត/JJ បង្អូច/NN ឬ/IN ច្រក/NN ចូល/VB_JJ ?/? 
+btec-nict-pos050810: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មួយ/CD ណា/PRO ពណ៌/NN ខ្មៅ/JJ រឺ/IN ពណ៌/NN ត្នោត/JJ ចាស់/JJ ?/? 
+btec-nict-pos050811: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មួយ/CD ណា/PRO ឬ/IN ?/? 
+btec-nict-pos050812: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មួយ/CD ណា/PRO ?/? 
+btec-nict-pos050813: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មួយ/CD ណា/PRO ជាង/RB គ្រែ/NN ខាង_លើ/NN ឬ/IN ខាង_ក្រោម/NN ?/? 
+btec-nict-pos050814: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មួយ/CD ណា/PRO ជាង/RB ឆ្កែ/NN ឬ/IN ឆ្មា/NN ?/? 
+btec-nict-pos050815: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មួយ/CD ណា/PRO ជាង/RB មួយ/CD នេះ/DT ឬ_មួយ/IN នោះ/DT ?/? 
+btec-nict-pos050816: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មួយ/CD ណា/PRO ជាង/RB គេ/PRO ,/SYM កាហ្វេ/NN រឺ/IN តែ/RB ?/? 
+btec-nict-pos050817: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB មួយ/CD ណា/PRO សម្រាប់/IN បង្អែម/NN និង/CC ការ៉េម/NN ឬ/IN សើប៉ែតេ/PN ?/? 
+btec-nict-pos050818: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ម្ហូប/NN ជប៉ុន/PN ជាង/IN គេ/PRO ដែរ/RB ឬ/IN ?/? 
+btec-nict-pos050819: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ម្ហូប/NN ជប៉ុន/PN ទេ/PA ?/? 
+btec-nict-pos050820: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ម្ហូប/NN ប្រទេស/NN ម៉ិចស៊ីកូ/PN ទេ/PA ?/? 
+btec-nict-pos050821: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ម្ហូប/NN ប្រភេទ/NN អ្វី/PRO ?/? 
+btec-nict-pos050822: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ម្ហូប/NN ហឹរ/JJ ទេ/PA ?/? 
+btec-nict-pos050823: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ម្ហូប/NN អ្នក/PRO ទេ/PA ?/? 
+btec-nict-pos050824: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ម្ហូប/NN អ្វី/PRO ?/? 
+btec-nict-pos050825: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB យ៉ាង_ម៉េច/RB ដែរ/PA ?/? 
+btec-nict-pos050826: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB របស់/IN អង់គ្លេស/PN ឬ/IN ?/? 
+btec-nict-pos050827: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB រាំង/JJ ទេ/PA ?/? 
+btec-nict-pos050828: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB លេង/VB កូន_គោល/NN ហើយ_និង/CC អ្វី/PRO ទៀត/RB ?/? 
+btec-nict-pos050829: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ធ្វើ/VB ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050830: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB វា/PRO ?/? 
+btec-nict-pos050831: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB វា/PRO ទេ/PA ?/? 
+btec-nict-pos050832: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB វា/PRO បែប/NN ណា/PRO ?/? 
+btec-nict-pos050833: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB វា/PRO យ៉ាង_ដូច_ម្តេច/RB ?/? 
+btec-nict-pos050834: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB វា/PRO យ៉ាង_ដូច_ម្តេច/RB ដែរ/PA ?/? 
+btec-nict-pos050835: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB វា/PRO យ៉ាង_ម៉េច/RB ដែរ/PA ?/? 
+btec-nict-pos050836: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សក់/NN អ៊ុត/VB_JJ ទេ/PA ?/? 
+btec-nict-pos050837: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សមុទ្រ/NN ដោយ/IN របៀប/NN ណា/PRO ?/? 
+btec-nict-pos050838: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ស៊ុត/NN យ៉ាង_ណា/JJ ដែរ/PA ?/? 
+btec-nict-pos050839: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ស៊ុត/NN របស់/IN អ្នក/PRO បែប/NN ណា/PRO ?/? 
+btec-nict-pos050840: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សាច់ក្រក/NN ?/? 
+btec-nict-pos050841: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សាច់/NN គោ/NN នោះ/DT ទេ/PA ?/? 
+btec-nict-pos050842: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សាច់/NN គោ/NN អាំង/VB_JJ ម្រេច/NN ទេ/PA ?/? 
+btec-nict-pos050843: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សាច់/NN ជ្រូក/NN បី/CD ជាន់/NN ?/? 
+btec-nict-pos050844: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សាច់/NN របស់/IN អ្នក/PRO យ៉ាង_ម៉េច/JJ ដែរ/PA ?/? 
+btec-nict-pos050845: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សាច់/NN ទេ/PA ?/? 
+btec-nict-pos050846: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សាច់/NN មាន់/NN ឬ/IN សាច់/NN គោ/NN ?/? 
+btec-nict-pos050847: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សាច់/NN អាំង/VB_JJ ឬ/IN អត់/RB ?/? 
+btec-nict-pos050848: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB សូហ្សី/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050849: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ស្តាប់/VB ចំរៀង/NN ទេ/PA ?/? 
+btec-nict-pos050850: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ស្នាក់/VB នៅ/IN កន្លែង/NN ណា/PRO លោក/PRO នៅ_ជិត/IN ព្រលាន_យន្ត_ហោះ/NN ឬ/IN នៅ_ក្នុង/IN ទីក្រុង/NN ?/? 
+btec-nict-pos050851: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ស្រា_បៀ/NN ឬ/IN ស្រា/NN ទំពាំងបាយជូ/NN ?/? 
+btec-nict-pos050852: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ហ្សាស/PN ?/? 
+btec-nict-pos050853: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ហ្សាស/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050854: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ហាំបឺហ្គឺ/PN ?/? 
+btec-nict-pos050855: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ឡាន/NN ជប៉ុន/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050856: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ឡើង/VB ភ្នំ/NN ទេ/PA ?/? 
+btec-nict-pos050857: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ឡើង/VB ភ្នំ/NN ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050858: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាកាស_ធាតុ/NN យ៉ាង_ណា/JJ ដែរ/PA ?/? 
+btec-nict-pos050859: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាវ/NN ធំ/JJ បែប/NN អាវ/NN កន្លែង/NN ទ្រូង/NN មួយ/CD ឬ/IN ទ្រូង/NN ទ្វេ/JJ ?/? 
+btec-nict-pos050860: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាវ/NN នេះ/DT ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos050861: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាវ/NN ស្បែក/NN ទេ/PA ?/? 
+btec-nict-pos050862: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាហារ/NN ជប៉ុន/PN ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050863: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាហារ/NN ជប៉ុន/PN បាន/VCOM ទេ/PA ?/? 
+btec-nict-pos050864: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាហារ/NN ជប៉ុន/PN ឫ/IN អាហារ/NN បស្ចឹម/NN ប្រទេស/NN ?/? 
+btec-nict-pos050865: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាហារ/NN ណា/PRO ជាង/RB គេ/PRO ចំពោះ/IN អាហារ/NN ជប៉ុន/PN ឫ/IN អាហារ/NN បស្ចឹម/NN ប្រទេស/NN ?/? 
+btec-nict-pos050866: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាហារ/NN ប្រភេទ/NN ណា/PRO ?/? 
+btec-nict-pos050867: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាហារ/NN ប្រភេទ/NN អ្វី/PRO ?/? 
+btec-nict-pos050868: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាហារ/NN របស់/IN អ្នក/PRO ប៉ុណ្ណា/PRO ?/? 
+btec-nict-pos050869: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អាហារ/NN សមុទ្រ/NN ទេ/PA ?/? 
+btec-nict-pos050870: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្នក~ណា/PRO ជាង/RB គេ/PRO បង្អស់/RB ?/? 
+btec-nict-pos050871: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ឱ្យ/IN ពួក_គេ/PRO ដែរ/RB ឬ/IN ទេ/PA ?/? 
+btec-nict-pos050872: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO ទឹក/NN ប៉េងបោះ/NN ខ្ទឹម_បារាំង/NN ឬ/IN ស្ពៃ/NN ខៀវ/JJ ?/? 
+btec-nict-pos050873: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO ?/? 
+btec-nict-pos050874: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO ខ្លះ/DT នៅ_ក្នុង/IN រង្សសាល/NN 
+btec-nict-pos050875: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO ជា/IN ម្ហូប/NN ពិសេស/JJ របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos050876: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO ដែរ/PA ?/? 
+btec-nict-pos050877: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO ដែល/RPN ជា/VB ប្រភេទ/NN នៃ/IN ហ្សូហ្សី/PN ដែរ/RB ទេ/PA ?/? 
+btec-nict-pos050878: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO ដែល/RPN ជា/VB ប្រភេទ/NN នៃ/IN អាសនៈ/NN ?/? 
+btec-nict-pos050879: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO ផ្សេង/JJ ទៀត/RB ទេ/PA ?/? 
+btec-nict-pos050880: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO សម្រាប់/IN តុ/NN ពិសេស/JJ នេះ/DT ?/? 
+btec-nict-pos050881: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO សម្រាប់/IN អាហារ/NN ពេល_ល្ងាច/NN ?/? 
+btec-nict-pos050882: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អ្វី/PRO អំពី/IN ប្រទេស/NN ជប៉ុន/PN ?/? 
+btec-nict-pos050883: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB អំពី/IN របៀប/NN ដែល/RPN របស់/IN អ្នក/PRO ?/? 
+btec-nict-pos050884: តើ/QT អ្នក/PRO ចូល_ចិត្ត/VB ភេសជ្ជៈ/NN ផ្សេង/JJ ទេ/PA ?/? 
+btec-nict-pos050885: តើ/QT អ្នក/PRO ចូល/VB ទៅ_កាន់/IN សួន/NN សត្វ/NN នេះ/DT នៅ/IN ពេល_ណា/PRO ?/? 
+ខ្ញុំ/PRO នឹង/AUX នាំ_ទៅ/VB មើល/VB បន្ថែម/RB នូវ/IN ភាព~សប្បាយ_រីករាយ/NN នៅ/IN ទី_នោះ/NN 
+ខ្ញុំ/PRO មាន/VB ន័យ/NN ថា/IN អ្វី/PRO ដែល/RPN អ្នក/PRO ចង់_បាន/VB ដាក់/VB លើ/IN ហាំបឺហ្គ័រ/PN របស់/IN អ្នក/PRO ?/? 
+ខ្ញុំ/PRO មាន/VB ស្រា/NN ស្កុត/PN និង/CC វូតកា/PN 
+ខ្ញុំ/PRO អាច/VB ប្ដូរ/VB វា/PRO មួយ/CD គូ/NN ទៀត/RB ឬ/IN ខ្ញុំ/PRO អាច/VB ប្រគល់/VB ប្រាក់/NN ជូន/VB វិញ/RB 
+តើ/QT ផើ្ញរ/VB តាម/IN ផ្លូវ/NN យន្ដ_ហោះ/NN ឬ/IN តាម/IN អ៊ីម៉ែល/NN ?/? 
+តើ/QT មាន/VB កន្លែង/NN ណា/PRO មួយ/CD ដែល/RPN ខ្ញុំ/PRO មាន_អារម្មណ៍/VB ថា/IN តឹង/JJ ទេ/PA ?/? 
+តើ/QT មែន/RB ទេ/PA ?/? 
+តើ/QT វា/PRO មាន/VB អារម្មណ៍/NN ម៉េច/RB ដែរ/RB ?/? 
+តើ/QT វា/PRO សម/NN ទេ/PA ?/? 
+ពួក_យើង/PRO នឹង/AUX ប្រារព្វ/VB ពិធី/NN នៅ/IN ម៉ោង/NN ដប់/CD ពីរ/CD 
+ពួក_យើង/PRO មាន/VB ការ~ម៉ាស្សា/NN មុខ/NN ធម្មតា/JJ ជាមួយ/IN ម៉ាស/NN សារាយ/NN សមុទ្រ/NN ការ~ព្យាបាល/NN រាង_កាយ/NN ជាមួយ/IN កញ្ចប់/NN ប៉ារ៉ាហ្វិន/PN និង/CC សេវា^កម្ម/NN ទាំង_មូល/DT 
+យើង/PRO ចង់/VB ញ៉ាំ/VB នំ/NN ខេក/PN ផ្លែ_ឈើ/NN គ្រប់/JJ មុខ/NN និង/CC ការ៉េម/NN 
+វា/PRO រត់/VB បាន/VCOM ល្អ/JJ និង/CC ស៊ី/VB ប្រេង/NN តិច/JJ 
+សូម/VB បំពេញ/VB នៅ_ក្នុង/IN បែប_បទ/NN នេះ/DT 
+សូម/VB មេត្តា/VB បំពេញ/VB នៅ/IN ទី_នេះ/NN ហើយ/RB សុំ/VB ស៊ីញ៉េ/VB ផង/RB 
+សូម/VB ស្នាក់/VB នៅ/IN ឱ្យ/IN បាន/VCOM យូរ/JJ បន្តិច/JJ 
+ស្រា/NN ធម្មតា/JJ ស្រា/NN វីស្គី/PN ឬ/IN ស្រា_បៀរ/NN ?/? 

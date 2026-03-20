@@ -1,0 +1,64 @@
+story-wiki-kengkorng-snake-pos000001: រឿង/NN ពស់/NN កេងកង/PN 
+story-wiki-kengkorng-snake-pos000002: កាល_ពី/IN ព្រេង/NN នាយ/JJ នៅ_លើ/IN ដី/NN យើង/PRO នេះ/DT គ្រប់/DT ស្រុក/NN ទាំងអស់/DT មិន/RB មាន/VB ពស់/NN ពិស/NN និង/CC ពស់/NN ឥត/RB មាន/VB ពិស/NN ទេ/PA មាន/VB តែ/RB ពស់/NN កេងកង/PN 
+story-wiki-kengkorng-snake-pos000003: មាន/VB និទាន/NN ថា/IN :/SYM កាល/IN ដើម/NN ឡើយ/PA មាន/VB មនុស្ស/NN ២/CD នាក់/M ប្ដី/NN ប្រពន្ធ/NN ,/SYM ប្រពន្ធ/NN ឈ្មោះ/NN នាង/PRO នី/PN មាន/VB កូន_ស្រី/NN មួយ/CD ឈ្មោះ/NN នាង/PRO អេត/PN 
+story-wiki-kengkorng-snake-pos000004: ប្ដី/NN នោះ/DT ទៅ/VB ជួញ/VB អង្កាំ/NN បាត់/RB ជា_យូរ_អង្វែង/RB 
+story-wiki-kengkorng-snake-pos000005: ថ្ងៃ/NN មួយ/CD អស់/DT បង_ប្អូន/NN ជិត_ខាង/JJ គេ/PRO បបួល_គ្នា/VB ទៅ/VB រក/VB ឧស/NN 
+story-wiki-kengkorng-snake-pos000006: ឯ/IN នាង/PRO នី/PN ឮ/VB គេ/PRO ថា/IN បបួល_គ្នា/VB ក៏/RB ទៅ/VB ជាមួយ_នឹង/IN គេ/PRO ដែរ/RB 
+យក/VB នាង/PRO អេត/PN ជា/VB_JJ កូន/NN ទៅ/VB ផង/RB
+ លី/VB ដឹង/NN ចូល/VB ព្រៃ/NN បាន/AUX ឃើញ/VB ឧស/NN មួយ/CD ធំ/JJ 
+story-wiki-kengkorng-snake-pos000007: នាង/PRO នី/PN យក/VB ដឹង/NN ពុះ/VB ឧស/NN លុះ/IN ពុះ/VB យូរ/RB បន្តិច/JJ ទៅ/PA ដឹង/NN ក៏/RB រង្គោះ/VB ធ្លាក់/VB ទៅ_ក្នុង/IN រន្ធ/NN ពស់/NN 
+story-wiki-kengkorng-snake-pos000008: នាង/PRO នី/PN មើល_ទៅ/VB ឃើញ/VB ដឹង/NN និង/CC ពស់/NN កេងកង/PN ក៏/RB និយាយ/VB នឹង/IN ពស់/NN នោះ/DT ឲ្យ/IN ហុច/VB ដឹង/NN ឲ្យ/PA 
+story-wiki-kengkorng-snake-pos000009: ឯ/IN ពស់/NN កេងកង/PN ឆ្លើយ/VB ឡើង/PA ថា/IN «/LBR អើ/UH !/! បើ/CC នាង_ឯង/PRO ដោយ/VB អញ/PRO ធ្វើ/VB ប្រពន្ធ/NN អញ/PRO ទើប/RB អញ/PRO ឲ្យ/VB ដឹង/NN បើ/CC នាង_ឯង/PRO មិន/RB ដោយ/VB អញ/PRO មិន/RB ធ្វើ_ជា/VB ប្រពន្ធ/NN អញ/PRO ទេ/PA នោះ/DT អញ/PRO មិន/RB ឲ្យ/VB ដឹង/NN ទេ/PA »/RBR 
+story-wiki-kengkorng-snake-pos000010: នាង/PRO នី/PN ឮ/VB ពស់/NN កេងកង/PN ថា/IN ដូច្នោះ/RB ហើយ/CC ហេតុ_តែ/IN ជា/VB ស្រី/NN ខូច/JJ ក៏/RB ទទួល_ព្រម/VB ថា/IN អើ/UH !/! លែង_តែ/IN អ្នក/PRO ឲ្យ/VB ដឹង/NN មក/IN ខ្ញុំ/PRO ចុះ/PA ចាំ/RB ល្ងាច/NN សឹម/RB ខ្ញុំ/PRO ឲ្យ/VB មេ/NN អេត/PN មក/VB ហៅ/VB »/RBR 
+story-wiki-kengkorng-snake-pos000011: ពស់/NN កេងកង/PN ឮ/VB នាង/PRO នី/PN ថា/IN ដូច្នោះ/RB ក៏/RB ឲ្យ/VB ដឹង/NN មក/RB 
+story-wiki-kengkorng-snake-pos000012: នាង/PRO នី/PN ផ្ដាំ/VB ថា/IN «/LBR ដល់/IN ល្ងាច/NN សឹម/RB ឲ្យ/VB មេ/NN អេត/PN មក/VB ហៅ/VB »/RBR ហើយ/RB នាង/PRO នី/PN ក៏/RB ទូល/VB ឧស/NN ទៅ/IN ផ្ទះ/NN ជាមួយ_នឹង/IN នាង/PRO អេត/PN 
+story-wiki-kengkorng-snake-pos000013: លុះ/IN ដល់/IN ព្រលប់/NN នាង/PRO នី/PN ក៏/RB ប្រើ/VB មេ/NN អេត/PN ជា/VB_JJ កូន/NN ឲ្យ/IN ទៅ/VB ហៅ/VB ពស់/NN កេងកង/PN 
+story-wiki-kengkorng-snake-pos000014: នាង/PRO អេត/PN ទៅ_ដល់/VB ឈរ/VB នៅ/IN មាត់/NN រន្ធ/NN ពស់/NN ហៅ/VB_JJ ថា/IN «/LBR ពស់/NN កេងកង/PN អើយ/UH នាង/PRO នី/PN ឲ្យ/VB ហៅ/VB !/! »/RBR 
+story-wiki-kengkorng-snake-pos000015: ឯ/IN ពស់/NN កេងកង/PN ឮ/VB ហើយ/RB លូន/VB ចេញ_មក/VB 
+story-wiki-kengkorng-snake-pos000016: នាង/PRO អេត/PN ឃើញ/VB ពស់/NN ក៏/RB ភ័យ_ខ្លាច/VB ព្រឺ/JJ ស្ញើប/JJ អស់/DT ទាំង/DT ខ្លួន/NN ប៉ុន្តែ/IN ខ្លាច/VB ម្ដាយ/NN ព្រោះ/CC ម្ដាយ/NN ប្រើ/VB មក/VB ក៏/RB ខំ/VB សង្កត់_ចិត្ត/VB នាំ/VB ពស់/NN ទៅ/IN ផ្ទះ/NN 
+story-wiki-kengkorng-snake-pos000017: ពស់/NN នោះ/DT ធំ/JJ ណាស់/RB លូន/VB ទៅ_លើ/IN ស្មៅ/NN បាក់/VB រាប/VB អស់/RB
+ ដល់/IN ផ្ទះ/NN ហើយ_ក៏/RB ឡើង/VB ទៅ/VB ដេក/VB ជាមួយ_នឹង/IN នាង/PRO នី/PN 
+story-wiki-kengkorng-snake-pos000018: នាង/PRO នី/PN និយាយ/VB នឹង/IN ពស់/NN កេងកង/PN ថា/IN «/LBR ខ្ញុំ/PRO មាន/VB ប្ដី/NN ឥឡូវ_នេះ/RB គាត់/PRO ទៅ/VB ជួញ/VB អង្កាំ/NN ពីរ/CD បី/CD ឆ្នាំ/NN មក/VB ម្ដង/PRO ៗ/DBL »/RBR 
+story-wiki-kengkorng-snake-pos000019: ពស់/NN កេងកង/PN សួរ/VB ថា/IN «/LBR ប្ដី/NN នាង_ឯង/PRO ទៅ/VB ប៉ុន្មាន/PRO ថ្ងៃ/NN ប៉ុន្មាន/PRO ខែ/NN ទៀត/RB នឹង/AUX មក_ដល់/VB ?/? »/RBR នាង/PRO នី/PN ឆ្លើយ/VB ថា/IN «/LBR មិន/RB ដឹង/VB ជា/IN ប៉ុន្មាន/PRO ខែ/NN ប៉ុន្មាន/PRO ថ្ងៃ/NN ទៀត/RB នឹង/AUX មក_ដល់/VB ទេ/PA »/RBR 
+ពស់/NN កេងកង/PN និង/CC នាង/PRO នី/PN ក៏/RB ដេក_លក់/VB ជាមួយ_គ្នា/RB ទៅ_ដល់/IN ជិត/JJ ភ្លឺ/NN ទើប/RB ពស់/NN កេងកង/PN លា/VB នាង/PRO នី/PN ទៅ/VB រូង/NN វិញ/RB 
+story-wiki-kengkorng-snake-pos000020: នាង/PRO នី/PN ផ្ដាំ/VB ថា/IN «/LBR បើ/CC ប្ដី/NN ខ្ញុំ/PRO មក/VB ខ្ញុំ/PRO មិន/RB ឲ្យ/VB មេ/NN អេត/PN ទៅ/VB ហៅ/VB ទេ/PA អ្នក/PRO កុំ/RB មក/VB ,/SYM បើ/CC ប្ដី/NN ខ្ញុំ/PRO មិន/RB ទាន់/RB មក/VB នោះ/DT ខ្ញុំ/PRO ប្រើ/VB មេ/NN អេត/PN ឲ្យ/VB ទៅ/VB ហៅ/VB អ្នក/PRO សឹម/RB អ្នក/PRO មក/VB »/RBR 
+story-wiki-kengkorng-snake-pos000021: ពស់/NN កេងកង/PN ក៏/RB ទៅ/VB ឯ/IN រូង/NN ខ្លួន/NN វិញ/RB ទៅ/PA 
+story-wiki-kengkorng-snake-pos000022: រាល់_តែ/DT ល្ងាច/NN នាង/PRO នី/PN ប្រើ/VB មេ/NN អេត/PN ឲ្យ/VB ទៅ/VB ហៅ/VB ពស់/NN កេងកង/PN 
+story-wiki-kengkorng-snake-pos000023: នាង/PRO អេត/PN ខ្លាច/VB ម្ដាយ/NN ក៏/RB ទៅ/VB ហៅ/VB តាម/IN ពាក្យ/NN ម្ដាយ/NN ប្រើ/VB_JJ ប៉ុន្តែ/CC ក្នុង/IN ចិត្ត/NN ខ្លាច/VB ពស់/NN នោះ/DT ណាស់/RB ត្បិត/CC ពស់/NN នោះ/DT ធំ/JJ ណាស់/RB ហើយ/CC វែង/JJ ផង/RB 
+story-wiki-kengkorng-snake-pos000024: មួយ/CD ទៀត/RB ខឹង/VB ក្នុង/IN ចិត្ត/NN ត្បិត/CC ម្ដាយ/NN សហាយ/VB នឹង/IN ពស់/NN 
+story-wiki-kengkorng-snake-pos000025: នាង/PRO អេត/PN ទៅ_ដល់/VB មាត់/NN រូង/NN ហើយ/RB ហៅ/VB ថា/IN «/LBR ពស់/NN កេងកង/PN អើយ/UH នាង/PRO នី/PN ឲ្យ/VB ហៅ/VB »/RBR 
+ពស់/NN កេងកង/PN ឮ/VB ក៏/RB លូន/VB ចេញ_មក/VB ហើយ/RB ឆ្លើយ/VB ថា/IN «/LBR អេត/PN អើយ/UH !/! ថា/IN អញ/PRO មិន/RB ទៅ/VB ឪពុក/NN អេត/PN នៅ/VB កាត់/VB ក្បាល/NN អញ/PRO ដាច់/RB »/RBR 
+នាង/PRO អេត/PN ឆ្លើយ/VB ថា/IN «/LBR ឪពុក/NN អញ/PRO ទៅ/VB ជួញ/VB អង្កាំ/NN ពីរ/CD បី/CD ឆ្នាំ/NN មិន/RB ទាន់/RB មក_ដល់/VB »/RBR 
+story-wiki-kengkorng-snake-pos000026: ពស់/NN កេងកង/PN ឮ/VB នាង/PRO អេត/PN ប្រាប់/VB ដូច្នោះ/RB ក៏/RB លូន/VB ចេញ/PA អំពី/IN រន្ធ/NN មក/PA ហើយ/RB ចេះ_តែ/RB ទៅ/VB មក/VB ៗ/DBL តែ/RB សព្វ/DT ថ្ងៃ/NN 
+story-wiki-kengkorng-snake-pos000027: នាង/PRO នី/PN សហាយ/VB នឹង/IN ពស់/NN កេងកង/PN ទាល់_តែ/CC ផើម/VB 
+story-wiki-kengkorng-snake-pos000028: លុះ/IN យូរ/JJ បន្តិច/JJ ទៅ/PA ប្ដី/NN នាង/PRO នី/PN មក_ពី/VB ជួញ/VB អង្កាំ/NN វិញ/RB ឃើញ/VB នាង/PRO នី/PN ពោះ/NN ធំ/JJ នឹក_សង្ស័យ/VB ក៏/RB សួរ/VB នាង/PRO អេត/PN ជា/VB_IN កូន/NN 
+story-wiki-kengkorng-snake-pos000029: នាង/PRO អេត/PN ប្រាប់/VB ឪពុក/NN ថា/IN «/LBR ម៉ែ/NN គាត់/PRO សហាយ/VB នឹង/IN ពស់/NN កេងកង/PN តែ/DT វេលា/NN ព្រលប់/NN កាល_ណា/PRO ឲ្យ/VB ខ្ញុំ/PRO ទៅ/VB ហៅ/VB តែ/DT សព្វ/DT ថ្ងៃ/NN »/RBR 
+story-wiki-kengkorng-snake-pos000030: ឪពុក/NN ឮ/VB នាង/PRO អេត/PN ប្រាប់/VB ដូច្នោះ/RB ក៏/RB និយាយ/VB នឹង/IN នាង/PRO អេត/PN ថា/IN «/LBR ដល់/IN ល្ងាច/NN ហង_ឯង/PRO ទៅ/VB ហៅ/VB ពស់/NN នោះ/DT ទៀត/RB អញ/PRO ចាំ/VB កាប់/VB វា/PRO នៅ/IN មាត់_ទ្វារ/NN ហើយ/RB ហង_ឯង/PRO កុំ/RB ឲ្យ/VB ម្ដាយ/NN ហង_ឯង/PRO ដឹង/VB »/RBR 
+story-wiki-kengkorng-snake-pos000031: ឯ/IN នាង/PRO អេត/PN លុះ/IN ដល់/IN ព្រលប់/NN ក៏/RB ទៅ/VB ហៅ/VB ពស់/NN កេងកង/PN ថា/IN «/LBR ពស់/NN កេងកង/PN ៗ/DBL !/! នាង/PRO នី/PN ឲ្យ/VB ហៅ/VB »/RBR 
+story-wiki-kengkorng-snake-pos000032: ពស់/NN កេងកង/PN ឮ/VB ហើយ/RB ឆ្លើយ/VB ថា/IN «/LBR អេត/PN អេត/PN អើយ/UH !/! ថា/IN អញ/PRO មិន/RB ទៅ/VB ឪពុក/NN អេត/PN នៅ/VB កាត់/VB ក/NN អញ/PRO ដាច់/RB »/RBR 
+story-wiki-kengkorng-snake-pos000033: នាង/PRO អេត/PN ឆ្លើយ/VB ថា/IN «/LBR ឪពុក/NN អញ/PRO ទៅ/VB ជួញ/VB អង្កាំ/NN ពីរ/CD បី/CD ឆ្នាំ/NN មិន/RB ទាន់/RB មក_ដល់/VB »/RBR 
+story-wiki-kengkorng-snake-pos000034: ពស់/NN កេងកង/PN ឮ/VB នាង/PRO អេត/PN ប្រាប់/VB ដូច្នោះ/RB ស្មាន/VB ថា/IN ឪពុក/NN នាង/PRO មិន/RB ទាន់/RB មក_ពី/VB ជួញ/VB អង្កាំ/NN មែន/RB ក៏/RB ទៅ/VB ដូច/JJ សព្វ/DT ថ្ងៃ/NN 
+story-wiki-kengkorng-snake-pos000035: ឯ/IN ឪពុក/NN នាង/PRO អេត/PN កាន់/VB ដាវ/NN ពួន/VB នៅ/IN មាត់_ទ្វារ/NN ចាំ/VB កាប់/VB 
+story-wiki-kengkorng-snake-pos000036: ពស់/NN កេងកង/PN លូន/VB ចូល/PA ក្នុង/IN ទ្វារ/NN បន្តិច/JJ ឪពុក/NN នាង/PRO អេត/PN កាត់/VB ក/NN ដាច់/RB ហើយ/RB កាត់/VB មួយ/CD កំណាត់/NN ខាង/NN កន្ទុយ/NN យក_ទៅ/VB ដាក់/VB លើ/IN ស្កាក/NN មួយ/CD កំណាត់/NN ខាង/NN ក្បាល/NN យក_ទៅ/VB ដាក់/VB លើ/IN មែក/NN ពុទ្រា/NN ឯ/IN កណ្ដាល/NN ខ្លួន/NN យក_ទៅ/VB ពន្លះពន្លាត់/VB ស្បែក/NN ចោល/VCOM ហើយ/RB ផ្ដាំ/VB នាង/PRO អេត/PN ថា/IN «/LBR កុំ/RB ឲ្យ/VB ម្ដាយ/NN ហង_ឯង/PRO ដឹង/VB តែ/RB ត្រូវ/VB ទុក/VB សាច់/NN ស្ល/VB ឲ្យ/IN ម្ដាយ/NN ហង_ឯង/PRO ស៊ី/VB »/RBR 
+story-wiki-kengkorng-snake-pos000037: ឪពុក/NN នាង/PRO អេត/PN ក៏/RB លាង/VB ឈាម/NN ពស់/NN ជ្រះ/JJ អស់/RB មិន/RB ឲ្យ/VB មាន/VB សល់/VB 
+story-wiki-kengkorng-snake-pos000038: ឯ/IN នាង/PRO នី/PN ពុំ/RB បាន/AUX ដឹង/VB ជា/IN ប្ដី/NN កាប់/VB ពស់/NN សហាយ/NN ស្លាប់/JJ ទេ/PA ព្រោះ/CC ពេល/NN នោះ/DT នាង/PRO នី/PN មិន/RB នៅ/VB ទៅ/VB សួរ/VB បង_ប្អូន/NN នៅ/IN ផ្ទះ/NN ឆ្ងាយ/JJ 
+story-wiki-kengkorng-snake-pos000039: លុះ/IN ព្រឹក_ឡើង/NN នាង/PRO អេត/PN យក/VB សាច់/NN ពស់/NN មក/VB ស្ល/VB ទុក_ឲ្យ/IN នាង/PRO នី/PN ជា/VB_IN ម្ដាយ/NN ស៊ី/VB 
+story-wiki-kengkorng-snake-pos000040: នាង/PRO នី/PN ឃើញ/VB សម្ល/NN ខ្លាញ់/NN រលើប/JJ ទាំង/DT ចាន/NN ទាំង/DT ឆ្នាំង/NN ក៏/RB សួរ/VB នាង/PRO អេត/PN ថា/IN «/LBR បាន/VB សាច់/NN អ្វី/PRO ស្ល/VB មី/PRO អេត/PN !/! »/RBR 
+story-wiki-kengkorng-snake-pos000041: នាង/PRO អេត/PN ប្រាប់/VB ថា/IN «/LBR សាច់/NN ជ្រូក/NN »/RBR 
+story-wiki-kengkorng-snake-pos000042: នាង/PRO នី/PN គិត_ស្មាន/VB ថា/IN សាច់/NN ជ្រូក/NN មែន/RB ក៏/RB ឲ្យ/VB មី/PRO អេត/PN ដួស/VB សម្ល/NN យក_មក/VB ស៊ី/VB បាយ/NN 
+story-wiki-kengkorng-snake-pos000043: កាល/IN នាង/PRO អេត/PN ដួស/VB សម្ល/NN មក_ឲ្យ/RB នាង/PRO នី/PN ជា/VB_JJ ម្ដាយ/NN ស៊ី/VB ពេល/NN នោះ/DT មាន/VB ក្អែក/NN មួយ/CD វា/PRO ឃើញ/VB ក្បាល/NN ពស់/NN ដាក់/VB លើ/IN មែក/NN ពុទ្រា/NN វា/PRO ចង់/VB ស៊ី/VB សាច់/NN ពស់/NN វា/PRO បូល/VB ថា/IN «/LBR កឡូវ/UH ៗ/DBL ក្លេម/UH ក្លម/UH លេប/VB សាច់/NN ប្ដី/NN ឯង/PRO »/RBR 
+story-wiki-kengkorng-snake-pos000044: នាង/PRO នី/PN កំពុង/AUX ស៊ី/VB បាយ/NN ឮ/VB ក្អែក/NN បូល/VB ដូច្នោះ/RB ក៏/RB មើល_ទៅ/VB លើ/IN មែក/NN ពុទ្រា/NN ឃើញ/VB ក្បាល/NN ពស់/NN កេងកង/PN លើ/IN មែក/NN ឈើ/NN ហើយ/RB នាង/PRO នី/PN នឹក/VB អាណិត/VB ស្រក់/VB ទឹក_ភ្នែក/NN តែ/CC នាង/PRO ពុំ/RB ហ៊ាន/VB យំ/VB ព្រោះ/CC ខ្លាច/VB ប្ដី/NN ដែល/RPN អង្គុយ/VB ស៊ី/VB បាយ/NN ជាមួយ_គ្នា/RB 
+story-wiki-kengkorng-snake-pos000045: ប្ដី/NN ឃើញ/VB នាង/PRO នី/PN ស្រក់/VB ទឹក_ភ្នែក/NN ក៏/RB សួរ/VB ថា/IN «/LBR ហេតុ/NN ដូច_ម្ដេច/JJ បាន_ជា/RB ស្រក់/VB ទឹក_ភ្នែក/NN ?/? »/RBR 
+story-wiki-kengkorng-snake-pos000046: នាង/PRO នី/PN ឆ្លើយ/VB ថា/IN «/LBR ស៊ី/VB បាយ/NN ក្ដៅ/JJ សម្ល/NN ក្ដៅ/JJ រឭក/VB កូន/NN ចៅ/NN រលោង/VB ទឹក_ភ្នែក/NN »/RBR 
+story-wiki-kengkorng-snake-pos000047: ឯ/IN ក្អែក/NN នោះ/DT ចេះ_តែ/RB បូល/VB ថា/IN «/LBR កឡូវ/UH ៗ/DBL ក្លេម/UH ក្លម/UH លេប/VB សាច់/NN ប្ដី/NN ឯង/PRO ក្បាល/NN ដាក់/VB លើ/IN ដើម/NN ពុទ្រា/NN កន្ទុយ/NN ដាក់/VB លើ/IN ស្កាក/NN »/RBR 
+story-wiki-kengkorng-snake-pos000048: នាង/PRO នី/PN មើល_ទៅ/VB លើ/IN ស្កាក/NN ឃើញ/VB កន្ទុយ/NN ពស់/NN កេងកង/PN លើ/IN នោះ/DT 
+story-wiki-kengkorng-snake-pos000049: ឯ/IN ប្ដី/NN នាង/PRO នី/PN ដឹង/VB ថា/IN ប្រពន្ធ/NN សហាយ/VB នឹង/IN ពស់/NN កេងកង/PN ពិត_ប្រាកដ/RB ហើយ_ក៏/RB នឹក_ភ្នក/VB ក្នុង/IN ចិត្ត/NN ខឹង/VB ចង់/VB សម្លាប់/VB នាង/PRO នី/PN ប៉ុន្តែ/CC ធ្វើ/VB មិន/RB ឲ្យ/VB នាង/PRO នី/PN ដឹង/VB ខ្លួន/NN 
+story-wiki-kengkorng-snake-pos000050: ដល់/IN នាង/PRO នី/PN ផើម/VB ចាស់/JJ ផ្ទៃ/NN ជិត_នឹង/RB សម្រាល/VB ប្ដី/NN បបួល/VB ទៅ/VB កក់/VB សក់/NN នៅ/IN មាត់/NN បឹង/NN លុះ/IN ដើរ/VB ទៅ_ដល់/VB មាត់/NN បឹង/NN ប្រាប់/VB ប្រពន្ធ/NN ថា/IN «/LBR ទៅ/VB ទៀត/RB ឲ្យ/IN ឆ្ងាយ/JJ ពី/IN ស្រុក/NN គេ/PRO យើង/PRO នឹង/AUX កក់/VB សក់/NN លេង/VB ឲ្យ/IN សប្បាយ/JJ តែ/RB ពីរ/CD នាក់/M ម្ដង/PRO »/RBR 
+story-wiki-kengkorng-snake-pos000051: នាង/PRO នី/PN មិន/RB ដឹង/VB ខ្លួន_ឯង/PRO ថា/IN ប្ដី/NN សម្លាប់/VB ស្មាន/VB ថា/IN ប្ដី/NN នាំ/VB ទៅ/VB កក់/VB សក់/NN មែន/RB ក៏/RB ដើរ/VB ចូល/VB ទៅ_ក្នុង/IN ព្រៃ/NN ឆ្ងាយ/JJ ទៅ/PA 
+story-wiki-kengkorng-snake-pos000052: លុះ/IN ឃើញ/VB កំពង់/NN មួយ/CD រាប/JJ ស្អាត/JJ វាល/JJ ល្អ/JJ ប្ដី/NN ប្រាប់/VB ប្រពន្ធ/NN ថា/IN «/LBR កំពង់/NN នេះ/DT រាប/JJ សប្បាយ/JJ យើង/PRO ឈប់/VB កក់/VB សក់/NN នៅ/IN នោះ/DT ចុះ/PA »/RBR 
+ឯ/IN នាង/PRO នី/PN មិន/RB ដឹង_ខ្លួន/VB ជា/IN ប្ដី/NN គិត/VB សម្លាប់/VB ក៏/RB អង្គុយ/VB កក់/VB សក់/NN នៅ/IN មាត់/NN ច្រាំង/NN 
+story-wiki-kengkorng-snake-pos000053: ប្ដី/NN នោះ/DT ក៏/RB ហូត/VB ដាវ/NN កាប់/VB នាង/PRO នី/PN ពី_ក្រោយ/IN ខ្នង/NN មិន/RB ឲ្យ/VB ដឹង_ខ្លួន/VB ដាច់/VB ពាក់កណ្ដាល/JJ ខ្លួន/NN ស្លាប់/JJ ទៅ/PA 
+story-wiki-kengkorng-snake-pos000054: ពេល/NN នោះ/DT ឃើញ/VB សុទ្ធ_តែ/RB កូន/NN ពស់/NN លូន/VB ចេញ_មក/VB អំពី/IN ពោះ/NN នាង/PRO នី/PN មក/PA 
+story-wiki-kengkorng-snake-pos000055: ប្ដី/NN នាង/PRO នី/PN ក៏/RB កាប់/VB កូន/NN ពស់/NN នឹង/IN ដាវ/NN ខ្លះ/DT កាប់/VB មិន/RB ទាន់/RB ក៏/RB លូន/VB ចូល/PA ទៅ_ក្នុង/IN ក្រហែង/NN ដី/NN ខ្លះ/DT មុជ/VB ក្នុង/IN ទឹក/NN ខ្លះ/DT ចូល/VB ទៅ_ក្នុង/IN ព្រៃ/NN 
+story-wiki-kengkorng-snake-pos000056: ព្រោះ/CC ហេតុ/NN នេះ/DT បាន_ជា/RB មាន/VB ពស់/NN ច្រើន/JJ បែប/NN ច្រើន/JJ យ៉ាង/NN មក_ដល់/IN ឥឡូវ_នេះ/RB 
+story-wiki-kengkorng-snake-pos000057: ឃ្លាត/VB ឆ្ងាយ/JJ ណាយ/VB ចិត្ត/NN 
